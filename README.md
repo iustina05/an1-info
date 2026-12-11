@@ -4,7 +4,7 @@ Tot ce am lucrat și strâns în primul an de facultate la Informatică: cursuri
 
 ## Ce găsești pe aici
 
-* **Semestrul 1 & Semestrul 2** — cursurile, laboratoarele și rezolvările de la materii (inclusiv *Project Oriented Programming*)
+* **Semestrul 1 & Semestrul 2** — cursurile, laboratoarele și rezolvările de la materii
 * **Proiecte extra** — mici aplicații și exerciții făcute separat pentru practică
 * **Materiale de pregătire** — notițe și exerciții utile pentru examene
 
