@@ -1,0 +1,15 @@
+asdfgh,10,asdfghjk,asdfgh
+grafuri,3,facultativ,Popescu
+sisteme,8,optional,Ionescu
+retele,5,obligatoriu,Georgescu
+baze_date,4,facultativ,Marin
+statistica,2,optional,Popescu
+logica,7,obligatoriu,Iliescu
+fizica,3,facultativ,Marin
+psihologie,6,optional,Ionescu
+analiza,9,obligatoriu,Popescu
+microcontrolere,4,facultativ,Georgescu
+etica,2,optional,Iliescu
+sdkfjdbs,12,df'kn,drfgpo;m
+algebra,1,facultativ,Ionescu
+modelare,5,optional,Marin

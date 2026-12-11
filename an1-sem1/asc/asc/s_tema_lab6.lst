@@ -1,0 +1,66 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                  ; ...
+    14                                  ;Se dau doua siruri de octeti s1 si s2. Sa se construiasca sirul de octeti d, care contine pentru fiecare octet din s2 pozitia sa in s1, sau 0 in caz contrar.
+    15                                  ;pos: 1, 2, 3, 4, 5 
+    16                                  ;s1: 7, 33, 55, 19, 46
+    17                                  ;s2: 33, 21, 7, 13, 27, 19, 55, 1, 46 
+    18                                  ;d: 2, 0, 1, 0, 0, 4, 3, 0, 5
+    19                                  
+    20 00000000 072137132E                  s1 db 7, 33, 55, 19, 46
+    21                                      l1 equ $-s1 ;lungimea sirului s1
+    22 00000005 2115070D1B1337012E          s2 db 33, 21, 7, 13, 27, 19, 55, 1, 46
+    23                                      l2 equ $-s2 ;lungimea sirului s2
+    24 0000000E 00<rept>                    d times l2 db 0 ;sirul d declarat aceeasi lungime ca s2
+    25                                      
+    26                                  ; our code starts here
+    27                                  segment code use32 class=code
+    28                                  start:
+    29 00000000 B909000000                  MOV ECX,l2  ;punem in ECX lungimea sirului s2 pentru a-l parcurge
+    30 00000005 E334                        JECXZ final
+    31 00000007 BE[05000000]                MOV ESI, s2 ;punem in ESI offset-ul sirului s2
+    32 0000000C BB[0E000000]                MOV EBX, d  ;punem in EBX offset-ul sirului d
+    33 00000011 FC                          CLD         ;setam directia de parcurgere spre dreapta
+    34                                      incepe_cautarea:
+    35 00000012 AC                              LODSB   ;punem in AL primul octet din s2
+    36 00000013 51                              PUSH ECX;pastram pe stiva valoarea din ECX
+    37 00000014 BF[00000000]                    MOV EDI, s1 ;punem in EDI offsetul sirului s1
+    38 00000019 B905000000                      MOV ECX, l1 ;pune in ECX lungimea sirului s1
+    39                                          caut:
+    40 0000001E AE                                  SCASB   ;compar valoarea din AL cu primul octet de la stanga din s1
+    41 0000001F 7402                                JE gasit;daca sunt egale valorile iese din loop
+    42 00000021 E2FB                            LOOP caut
+    43                                          gasit:
+    44                                          
+    45                                          ;ADD EAX, l1-ECX+1        
+    46 00000023 B805000000                      MOV EAX, l1 ;calculeaza pozitia la care se afla in sir valoarea cautata
+    47 00000028 29C8                            SUB EAX, ECX
+    48 0000002A 40                              INC EAX     ;incrementam pentru a include indexarea de la 1
+    49                                                      ;pos: 1, 2, 3, 4, 5 
+    50                                          
+    51                                          ;COMPAR EAX CU L1 IF_EQUAL MAKE IT ZERO
+    52 0000002B 83F806                          CMP EAX, (l1+1) ;adunam +1 la l1 pentru a lua in considerare si indexarea de la 1
+    53 0000002E 7505                            JNE skip    ;daca nu sunt egale trece peste
+    54 00000030 B800000000                      MOV EAX, 0  ;daca sunt egale o face 0
+    55                                          skip:
+    56                                          
+    57                                          ;PUN PE URM POZITIE DIN D POZITIA GASITA IN S1 A VALORII DIN S2
+    58 00000035 8803                            MOV [EBX], AL
+    59 00000037 43                              INC EBX
+    60 00000038 59                              POP ECX
+    61 00000039 E2D7                        LOOP incepe_cautarea
+    62                                      final:
+    63                                      
+    64                                      ; exit(0)
+    65 0000003B 6A00                        push    dword 0      ; push the parameter for exit onto the stack
+    66 0000003D FF15[00000000]              call    [exit]       ; call exit to terminate the program

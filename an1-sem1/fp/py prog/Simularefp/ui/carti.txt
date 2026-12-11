@@ -1,0 +1,11 @@
+01,Morometii,Marin Preda,10
+02,Carte2,Autor2,5
+03,Carte3,Marin Preda,3
+04,carte4,altautor,6
+05,carte5,Marin Preda,10
+06,carte6,Marin Preda,7
+07,carte7,Rick Riordan,8
+08,carte8,altceva,9
+09,carte9,Eminescu,5
+10,carte10,Ion Creanga,3
+

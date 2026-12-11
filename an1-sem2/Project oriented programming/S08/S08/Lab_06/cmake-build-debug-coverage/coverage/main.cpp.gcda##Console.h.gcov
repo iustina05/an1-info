@@ -1,0 +1,80 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Console.h
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef CONSOLE_H
+        -:    2:#define CONSOLE_H
+        -:    3:
+        -:    4:#include "Controller.h"
+        -:    5:#include "Biblioteca.h"
+        -:    6:
+        -:    7:class UI {
+        -:    8:private:
+        -:    9:    Service& serv;
+        -:   10:    void adaugare_UI();
+        -:   11:    /*Adauga o carte in lista cartilor
+        -:   12:    param: none
+        -:   13:    return: none, afiseaza mesajul corespunzator operatiei*/
+        -:   14:
+        -:   15:    void stergere_UI();
+        -:   16:    /*Sterge o carte din lista cartilor
+        -:   17:    param: none
+        -:   18:    return: none, afiseaza mesajul corespunzator operatiei*/
+        -:   19:
+        -:   20:    void modificare_UI();
+        -:   21:    /*Modifica o carte din lista cartilor
+        -:   22:    param: none
+        -:   23:    return: none, afiseaza mesajul corespunzator operatiei*/
+        -:   24:
+        -:   25:    void cautare_UI();
+        -:   26:    /*Cauta o carte in lista cartilor
+        -:   27:    param: none
+        -:   28:    return: none, afiseaza mesajul corespunzator operatiei*/
+        -:   29:
+        -:   30:    void afisare_UI(const vector<Carte>& carti);
+        -:   31:    /*Afiseaza lista cartilor sau mesajul corespunzator daca aceasta este vida
+        -:   32:    param: none
+        -:   33:    return: none*/
+        -:   34:
+        -:   35:    void filtrare_UI(const vector<Carte>& carti);
+        -:   36:    /*Filtreaza lista cartilor dupa titlu sau anul aparitiei
+        -:   37:    param: none
+        -:   38:    return: none, afiseaza lista cartilor filtrata dupa cerinte sau un mesaj daca aceasta este vida*/
+        -:   39:
+        -:   40:    void sortare_UI(const vector<Carte>& carti);
+        -:   41:    /*Sorteaza lista cartilor dupa titlu/autor/an aparitie si gen
+        -:   42:    param: none
+        -:   43:    return: none, afiseaza lista cartilor sortata dupa cerinte sau un mesaj daca aceasta este vida*/
+        -:   44:
+        -:   45:    void meniu_cos();
+        -:   46:
+        -:   47:    void adaugare_cos_UI();
+        -:   48:    /*Adauga o carte in lista cosului de cumparaturi
+        -:   49:    param: none
+        -:   50:    return: none, afiseaza mesajul corespunzator efectuarii operatiei*/
+        -:   51:
+        -:   52:    void golire_cos_UI();
+        -:   53:    /*Goleste lista cosului de cumparaturi
+        -:   54:    param: none
+        -:   55:    return: none, afiseaza mesajul corespunzator efectuarii operatiei*/
+        -:   56:
+        -:   57:    void generare_UI();
+        -:   58:    /*Genereaza aleator un numar dat de carti pentru cosul de cumparaturi
+        -:   59:    param: none
+        -:   60:    return: none, afiseaza mesajul corespunzator efectuarii operatiei*/
+        -:   61:
+        -:   62:    void export_UI();
+        -:   63:    /*Exporta lista cosului de cumparaturi in fisier csv dat
+        -:   64:    param: none
+        -:   65:    return: none, afiseaza mesajul corespunzator efectuarii operatiei*/
+        -:   66:
+        -:   67:public:
+function _ZN2UIC2ER7Service called 1 returned 100% blocks executed 100%
+        1:   68:    UI(Service& serv):serv{serv}{}
+        -:   69:    UI(const UI& ui)=delete;
+        -:   70:    void meniu();
+        -:   71:    void run();
+        -:   72:    ~UI()=default;
+        -:   73:};
+        -:   74:
+        -:   75:#endif //CONSOLE_H

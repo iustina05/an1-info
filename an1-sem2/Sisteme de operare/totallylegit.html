@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ursus Vara 2025 Giveaway 🎁</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: sans-serif;
+      background: white;
+      text-align: center;
+      padding: 5%;
+      transition: background 0.2s;
+    }
+
+    .wheel {
+      margin: 30px auto;
+      width: 200px;
+      height: 200px;
+      border: 10px solid gold;
+      border-radius: 50%;
+      background: conic-gradient(gold 0deg 120deg, silver 120deg 240deg, red 240deg 360deg);
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 20px;
+      background: gold;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .glitch-screen {
+      display: none;
+      height: 100vh;
+      width: 100vw;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: black;
+      color: lime;
+      font-size: 30px;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 20%;
+      z-index: 9999;
+      animation: flicker 0.2s infinite;
+    }
+
+    .glitch-line {
+      width: 100%;
+      height: 5px;
+      background: white;
+      margin: 10px 0;
+      animation: glitchline 0.1s infinite;
+    }
+
+    @keyframes flicker {
+      0%, 100% { background: black; }
+      50% { background: white; color: black; }
+    }
+
+    @keyframes glitchline {
+      0% { transform: translateX(0); }
+      50% { transform: translateX(-5px); }
+      100% { transform: translateX(5px); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Câștigă un cooler Ursus! 🍺</h1>
+  <p>Apasă pe roată pentru a participa:</p>
+
+  <div class="wheel" id="wheel"></div>
+  <button onclick="spinAndRedirect()">Participă</button>
+
+  <!-- Glitch screen -->
+  <div id="glitch" class="glitch-screen">
+    <p>GL1TCH DETECTED...</p>
+    <div class="glitch-line"></div>
+    <div class="glitch-line"></div>
+    <div class="glitch-line"></div>
+    <p>R3D1R3CT1NG...</p>
+  </div>
+
+  <script>
+    // TRACKING via Webhook.site
+    fetch('https://webhook.site/6907cc5f-24a0-4685-8465-efa7a3b7ec25', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        time: new Date().toISOString(),
+        userAgent: navigator.userAgent,
+        language: navigator.language,
+        platform: navigator.platform,
+        url: window.location.href
+      })
+    });
+
+    function spinAndRedirect() {
+      // Hide content
+      document.body.innerHTML = '';
+      
+      // Show glitch screen
+      const glitchDiv = document.getElementById('glitch');
+      glitchDiv.style.display = 'block';
+      document.body.appendChild(glitchDiv);
+
+      // Redirect after 3.5 seconds
+      setTimeout(() => {
+        const pages = ['fuckyou1.html', 'fuckyou2.html', 'fuckyou3.html'];
+        const random = pages[Math.floor(Math.random() * pages.length)];
+        window.location.href = random;
+      }, 3500);
+    }
+  </script>
+
+</body>
+</html>

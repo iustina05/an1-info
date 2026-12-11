@@ -1,0 +1,128 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Lista.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/main.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:
+        -:    3:template <typename TElem>
+        -:    4:class IteratorVectorDinamic;
+        -:    5:
+        -:    6:template <typename TElem>
+        -:    7:class VectorDinamic {
+        -:    8:private:
+        -:    9:    int cp;
+        -:   10:    int n;
+        -:   11:    TElem* e;
+        -:   12:
+        -:   13:    void redim(){
+        -:   14:        TElem* aux = new TElem[this->cp * 2];
+        -:   15:        for (int i = 0; i < this->n; i++) {
+        -:   16:            aux[i] = this->e[i];
+        -:   17:        }
+        -:   18:        delete[] this->e;
+        -:   19:        this->e = aux;
+        -:   20:        this->cp *= 2;
+        -:   21:    }
+        -:   22:
+        -:   23:public:
+function _ZN13VectorDinamicI5CarteEC2Ev called 1 returned 100% blocks executed 89%
+        1:   24:    VectorDinamic() {
+        1:   25:        this->cp = 2;
+        1:   26:        this->n = 0;
+       3*:   27:        this->e = new TElem[cp];
+        1:   27-block  0
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        1:   27-block  1
+    %%%%%:   27-block  2
+        1:   27-block  3
+call    2 returned 1
+        2:   27-block  4
+call    3 returned 2
+        3:   27-block  5
+branch  4 taken 2
+branch  5 taken 1 (fallthrough)
+        1:   28:    }
+        -:   29:    VectorDinamic(const VectorDinamic& other) : cp(other.cp), n(other.n), e(new TElem[other.cp]) {
+        -:   30:        for (int i = 0; i < n; ++i)
+        -:   31:            e[i] = other.e[i];
+        -:   32:    }
+        -:   33:
+        -:   34:    VectorDinamic& operator=(const VectorDinamic& other) {
+        -:   35:        if (this == &other) return *this;
+        -:   36:        delete[] e;
+        -:   37:        cp = other.cp;
+        -:   38:        n = other.n;
+        -:   39:        e = new TElem[cp];
+        -:   40:        for (int i = 0; i < n; ++i)
+        -:   41:            e[i] = other.e[i];
+        -:   42:        return *this;
+        -:   43:    }
+        -:   44:    int dim() const{
+        -:   45:        return this->n;
+        -:   46:    }
+        -:   47:    TElem element(int i) const{
+        -:   48:        return this->e[i];
+        -:   49:    }
+        -:   50:    TElem modifica(int i, TElem e) {
+        -:   51:        TElem aux = this->e[i];
+        -:   52:        this->e[i] = e;
+        -:   53:        return aux;
+        -:   54:    }
+        -:   55:    void adaugaSfarsit(TElem e){
+        -:   56:        if (this->n == this->cp) {
+        -:   57:            TElem* aux = new TElem[this->cp * 2];
+        -:   58:            for (int i = 0; i < this->n; i++) {
+        -:   59:                aux[i] = this->e[i];
+        -:   60:            }
+        -:   61:            delete[] this->e;
+        -:   62:            this->e = aux;
+        -:   63:            this->cp *= 2;
+        -:   64:        }
+        -:   65:        this->e[this->n] = e;
+        -:   66:        this->n++;
+        -:   67:    }
+        -:   68:    void adauga(int i, TElem e){
+        -:   69:        if (this->n == this->cp) {
+        -:   70:            this->redim();
+        -:   71:        }
+        -:   72:        for (int j = this->n; j > i; j--) {
+        -:   73:            this->e[j] = this->e[j - 1];
+        -:   74:        }
+        -:   75:        this->e[i] = e;
+        -:   76:        this->n++;
+        -:   77:    }
+        -:   78:    TElem sterge(int i){
+        -:   79:        TElem aux = this->e[i];
+        -:   80:        for (int j = i; j < this->n - 1; j++) {
+        -:   81:            this->e[j] = this->e[j + 1];
+        -:   82:        }
+        -:   83:        this->n--;
+        -:   84:        return aux;
+        -:   85:    }
+        -:   86:    IteratorVectorDinamic<TElem> iterator(){
+        -:   87:        return IteratorVectorDinamic<TElem>(*this);
+        -:   88:    }
+function _ZN13VectorDinamicI5CarteED2Ev called 1 returned 100% blocks executed 100%
+        1:   89:    ~VectorDinamic() {
+        1:   90:        if (this->e != nullptr) {
+        1:   90-block  0
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        3:   91:            delete[] this->e;
+        1:   91-block  0
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        1:   91-block  1
+        3:   91-block  2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 1
+        2:   91-block  3
+call    4 returned 2
+        1:   91-block  4
+call    5 returned 1
+        1:   92:            this->e = nullptr;
+        1:   92-block  0
+        -:   93:        }
+        1:   94:    }
+        -:   95:};

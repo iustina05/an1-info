@@ -1,0 +1,3 @@
+1H, Material 1, 66
+B2, Material 2, 50
+C3, Material 3, 20

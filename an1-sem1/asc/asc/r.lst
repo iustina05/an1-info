@@ -1,0 +1,43 @@
+     1                                  ;Sa se citeasca de la tastatura doua numere a si b (in baza 10) si sa se calculeze a/b. Catul impartirii se va salva in memorie ;in variabila "rezultat" (definita in segmentul de date). Valorile se considera cu semn
+     2                                  
+     3                                  bits 32
+     4                                  global start
+     5                                  extern scanf,printf,exit
+     6                                  import exit msvcrt.dll
+     7                                  import scanf msvcrt.dll
+     8                                  import printf msvcrt.dll
+     9                                  
+    10                                  segment data use32 class=data
+    11 00000000 00000000                a dd 0
+    12 00000004 00000000                b dd 0
+    13 00000008 256400                  format db'%d',0
+    14 0000000B 00000000                rezultat dd 0 ;catul
+    15                                  
+    16                                  segment code use32 class=code
+    17                                  start:
+    18 00000000 B800000000              mov eax,0
+    19 00000005 BB00000000              mov ebx,0
+    20 0000000A 68[00000000]            push dword a
+    21 0000000F 68[08000000]            push dword format
+    22 00000014 FF15[00000000]          call [scanf]
+    23 0000001A 83C408                  add esp,8
+    24                                  
+    25 0000001D 68[04000000]            push dword b
+    26 00000022 68[08000000]            push dword format
+    27 00000027 FF15[00000000]          call [scanf]
+    28 0000002D 83C408                  add esp, 8
+    29                                  
+    30 00000030 A1[00000000]            mov eax, [a]
+    31 00000035 99                      cdq
+    32 00000036 8B1D[04000000]          mov ebx, [b]
+    33 0000003C F7FB                    idiv ebx 
+    34 0000003E A3[0B000000]            mov [rezultat],eax
+    35                                  
+    36                                  
+    37 00000043 FF35[0B000000]          push dword [rezultat]
+    38 00000049 68[08000000]            push dword format
+    39 0000004E FF15[00000000]          call [printf]
+    40 00000054 83C408                  add esp, 8
+    41                                  
+    42 00000057 6A00                    push dword 0 
+    43 00000059 FF15[00000000]          call [exit]

@@ -1,0 +1,49 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/Exception.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:#include <string>
+        -:    3:#include <vector>
+        -:    4:#include <stdexcept>
+        -:    5:#include <sstream>
+        -:    6:
+        -:    7:class ValidateException : public std::exception {
+        -:    8:private:
+        -:    9:    std::vector<std::string> msgs;
+        -:   10:public:
+        -:   11:    explicit ValidateException(std::vector<std::string> errors) : msgs{ std::move(errors) } {}
+        -:   12:
+        -:   13:    std::string getMessage() const {
+        -:   14:        std::ostringstream out;
+        -:   15:        for (const auto& msg : msgs) {
+        -:   16:            out << msg << "\n";
+        -:   17:        }
+        -:   18:        return out.str();
+        -:   19:    }
+        -:   20:
+        -:   21:    const char* what() const noexcept override {
+        -:   22:        return getMessage().c_str();
+        -:   23:    }
+        -:   24:};
+        -:   25:
+        -:   26:
+        -:   27:class RepoException : public std::runtime_error {
+        -:   28:public:
+function _ZN13RepoExceptionC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 8 returned 100% blocks executed 100%
+        8:   29:    explicit RepoException(const std::string& message)
+        8:   30:        : std::runtime_error(message) {}
+        8:   30-block  0
+call    0 returned 8
+        -:   31:};
+        -:   32:
+        -:   33:class ContractException : public std::exception {
+        -:   34:private:
+        -:   35:    std::string msg;
+        -:   36:public:
+        -:   37:    explicit ContractException(std::string m) : msg{ std::move(m) } {}
+        -:   38:
+        -:   39:    const char* what() const noexcept override {
+        -:   40:        return msg.c_str();
+        -:   41:    }
+        -:   42:};

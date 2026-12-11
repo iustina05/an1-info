@@ -1,0 +1,383 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Controller.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Controller.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Controller.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Controller.h"
+        -:    2:#include<string>
+        -:    3:
+function _ZNK7Service8adaugareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 0 returned 0% blocks executed 0%
+    #####:    4:void Service::adaugare(const string& titlu, const string& autor, const string& gen, const int& an_ap)const{
+    #####:    5:    const Carte carte{titlu, autor, gen, an_ap};
+    %%%%%:    5-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:    5-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:    5-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:    5-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:    5-block  4
+call   12 never executed
+call   13 never executed
+call   14 never executed
+    $$$$$:    5-block  5
+call   15 never executed
+    $$$$$:    5-block  6
+    $$$$$:    5-block  7
+call   16 never executed
+    $$$$$:    5-block  8
+    $$$$$:    5-block  9
+call   17 never executed
+    $$$$$:    5-block 10
+    #####:    6:    repo.adaugare(carte);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:    7:}
+    %%%%%:    7-block  0
+call    0 never executed
+    $$$$$:    7-block  1
+call    1 never executed
+        -:    8:
+function _ZNK7Service8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 0 returned 0% blocks executed 0%
+    #####:    9:void Service::stergere(const string& titlu, const string& autor)const {
+    #####:   10:    repo.stergere(titlu, autor);
+    %%%%%:   10-block  0
+call    0 never executed
+    #####:   11:}
+        -:   12:
+function _ZN7Service10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 0 returned 0% blocks executed 0%
+    #####:   13:void Service::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+    #####:   14:    repo.modificare(titlu, autor, gen, an_ap);
+    %%%%%:   14-block  0
+call    0 never executed
+    #####:   15:}
+        -:   16:
+function _ZNK7Service7cautareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 0 returned 0% blocks executed 0%
+    #####:   17:int Service::cautare(const string& titlu, const string& autor)const {
+    #####:   18:    return repo.cautare_poz(titlu, autor);
+    %%%%%:   18-block  0
+call    0 never executed
+        -:   19:}
+        -:   20:
+function _ZNK7Service7get_allEv called 0 returned 0% blocks executed 0%
+    #####:   21:const VectorDinamic<Carte>& Service::get_all()const {
+    #####:   22:    return repo.get_all();
+    %%%%%:   22-block  0
+call    0 never executed
+        -:   23:}
+        -:   24:
+function _ZN7Service14filtrare_titluERK13VectorDinamicI5CarteERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPiRi called 0 returned 0% blocks executed 0%
+    #####:   25:void Service::filtrare_titlu(const VectorDinamic<Carte>& carti, const string& titlu, int rez[], int &k) {
+    #####:   26:    k=0;
+    #####:   27:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:   27-block  0
+    %%%%%:   27-block  1
+    %%%%%:   27-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   28:        if (carti.element(i).get_titlu()==titlu) {
+    %%%%%:   28-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   28-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   28-block  2
+call    6 never executed
+call    7 never executed
+call    8 never executed
+branch  9 never executed (fallthrough)
+branch 10 never executed
+    $$$$$:   28-block  3
+call   11 never executed
+    $$$$$:   28-block  4
+    #####:   29:            rez[++k]=i;
+    %%%%%:   29-block  0
+        -:   30:        }
+        -:   31:    }
+    #####:   32:}
+    %%%%%:   32-block  0
+        -:   33:
+function _ZN7Service14filtrare_an_apERK13VectorDinamicI5CarteERKiPiRi called 0 returned 0% blocks executed 0%
+    #####:   34:void Service::filtrare_an_ap(const VectorDinamic<Carte>& carti, const int& an_ap, int rez[], int &k) {
+    #####:   35:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:   35-block  0
+    %%%%%:   35-block  1
+    %%%%%:   35-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   36:        if (carti.element(i).get_an_ap()==an_ap) {
+    %%%%%:   36-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   36-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   36-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   36-block  3
+call    9 never executed
+    #####:   37:            rez[++k]=i;
+    %%%%%:   37-block  0
+        -:   38:        }
+        -:   39:    }
+    #####:   40:}
+    %%%%%:   40-block  0
+        -:   41:
+function _Z9cmp_titluRK5CarteS1_ called 0 returned 0% blocks executed 0%
+    #####:   42:bool cmp_titlu(const Carte& c1, const Carte& c2) {
+    #####:   43:    return c1.get_titlu()>c2.get_titlu();
+    %%%%%:   43-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   43-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   43-block  2
+call    6 never executed
+call    7 never executed
+call    8 never executed
+call    9 never executed
+    %%%%%:   43-block  3
+    $$$$$:   43-block  4
+    $$$$$:   43-block  5
+call   10 never executed
+        -:   44:}
+        -:   45:
+function _Z9cmp_autorRK5CarteS1_ called 0 returned 0% blocks executed 0%
+    #####:   46:bool cmp_autor(const Carte& c1, const Carte& c2) {
+    #####:   47:    return c1.get_autor()>c2.get_autor();
+    %%%%%:   47-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   47-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   47-block  2
+call    6 never executed
+call    7 never executed
+call    8 never executed
+call    9 never executed
+    %%%%%:   47-block  3
+    $$$$$:   47-block  4
+    $$$$$:   47-block  5
+call   10 never executed
+        -:   48:}
+        -:   49:
+function _Z10cmp_an_genRK5CarteS1_ called 0 returned 0% blocks executed 0%
+    #####:   50:bool cmp_an_gen(const Carte& c1, const Carte& c2) {
+    #####:   51:    if (c1.get_an_ap()==c2.get_an_ap()) {
+    %%%%%:   51-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    #####:   52:        return c1.get_gen()>c2.get_gen();
+    %%%%%:   52-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   52-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   52-block  2
+call    6 never executed
+call    7 never executed
+call    8 never executed
+call    9 never executed
+    $$$$$:   52-block  3
+    $$$$$:   52-block  4
+call   10 never executed
+        -:   53:    }
+    #####:   54:    return c1.get_an_ap()>c2.get_an_ap();
+    %%%%%:   54-block  0
+call    0 never executed
+call    1 never executed
+        -:   55:}
+        -:   56:
+function _ZN7Service7sortareERK13VectorDinamicI5CarteEPiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 0 returned 0% blocks executed 0%
+    #####:   57:void Service::sortare(const VectorDinamic<Carte>& carti, int rez[], const string& prop) {
+    #####:   58:    int aux=0;
+    #####:   59:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:   59-block  0
+    %%%%%:   59-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   60:        rez[i]=i;
+    %%%%%:   60-block  0
+        -:   61:    }
+    #####:   62:    if (prop=="titlu") {
+    %%%%%:   62-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    #####:   63:        for (int i=0;i<carti.dim()-1;i++) {
+    %%%%%:   63-block  0
+    %%%%%:   63-block  1
+    %%%%%:   63-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   64:            for (int j=i+1;j<carti.dim();j++) {
+    %%%%%:   64-block  0
+    %%%%%:   64-block  1
+    %%%%%:   64-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   65:                if (cmp_titlu(carti.element(rez[i]),carti.element(rez[j]))) {
+    %%%%%:   65-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   65-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   65-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   65-block  3
+call    9 never executed
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed
+    $$$$$:   65-block  4
+call   13 never executed
+    $$$$$:   65-block  5
+    $$$$$:   65-block  6
+call   14 never executed
+    $$$$$:   65-block  7
+call   15 never executed
+    #####:   66:                    aux=rez[i];
+    #####:   67:                    rez[i]=rez[j];
+    #####:   68:                    rez[j]=aux;
+    %%%%%:   68-block  0
+        -:   69:                }
+        -:   70:            }
+        -:   71:        }
+        -:   72:    }
+    #####:   73:    else if (prop=="autor") {
+    %%%%%:   73-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    #####:   74:        for (int i=0;i<carti.dim()-1;i++) {
+    %%%%%:   74-block  0
+    %%%%%:   74-block  1
+    %%%%%:   74-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   75:            for (int j=i+1;j<carti.dim();j++) {
+    %%%%%:   75-block  0
+    %%%%%:   75-block  1
+    %%%%%:   75-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   76:                if (cmp_autor(carti.element(rez[i]),carti.element(rez[j]))) {
+    %%%%%:   76-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   76-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   76-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   76-block  3
+call    9 never executed
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed
+    $$$$$:   76-block  4
+call   13 never executed
+    $$$$$:   76-block  5
+    $$$$$:   76-block  6
+call   14 never executed
+    $$$$$:   76-block  7
+call   15 never executed
+    #####:   77:                    aux=rez[i];
+    #####:   78:                    rez[i]=rez[j];
+    #####:   79:                    rez[j]=aux;
+    %%%%%:   79-block  0
+        -:   80:                }
+        -:   81:            }
+        -:   82:        }
+        -:   83:    }
+        -:   84:    else {
+    #####:   85:        for (int i=0;i<carti.dim()-1;i++) {
+    %%%%%:   85-block  0
+    %%%%%:   85-block  1
+    %%%%%:   85-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   86:            for (int j=i+1;j<carti.dim();j++) {
+    %%%%%:   86-block  0
+    %%%%%:   86-block  1
+    %%%%%:   86-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   87:                if (cmp_an_gen(carti.element(rez[i]),carti.element(rez[j]))) {
+    %%%%%:   87-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   87-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   87-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   87-block  3
+call    9 never executed
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed
+    $$$$$:   87-block  4
+call   13 never executed
+    $$$$$:   87-block  5
+    $$$$$:   87-block  6
+call   14 never executed
+    #####:   88:                    aux=rez[i];
+    #####:   89:                    rez[i]=rez[j];
+    #####:   90:                    rez[j]=aux;
+    %%%%%:   90-block  0
+        -:   91:                }
+        -:   92:            }
+        -:   93:        }
+        -:   94:    }
+    #####:   95:}
+    %%%%%:   95-block  0

@@ -1,0 +1,3 @@
+/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/VectorDinamicCPP/VectorDinamicCPP/cmake-build-debug/CMakeFiles/VectorDinamicCPP.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/VectorDinamicCPP/VectorDinamicCPP/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/VectorDinamicCPP/VectorDinamicCPP/cmake-build-debug/CMakeFiles/rebuild_cache.dir

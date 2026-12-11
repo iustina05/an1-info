@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS=--coverage -DCMAKE_C_FLAGS=--coverage -G "Unix Makefiles" -S "/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06" -B "/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage"
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage

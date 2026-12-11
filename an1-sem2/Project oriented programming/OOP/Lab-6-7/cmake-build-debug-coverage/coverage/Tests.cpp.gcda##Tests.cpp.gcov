@@ -1,0 +1,2265 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/Tests.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Tests.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Tests.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Tests.h"
+        -:    2:#include "Disciplina.h"
+        -:    3:#include "Repository.h"
+        -:    4:#include "Service.h"
+        -:    5:#include "Contract.h"
+        -:    6:#include "Exception.h"
+        -:    7:#include <cassert>
+        -:    8:#include <stdexcept>
+        -:    9:#include <fstream>
+        -:   10:#include <iostream>
+function _Z14testDisciplinav called 1 returned 100% blocks executed 57%
+        1:   11:void testDisciplina() {
+        1:   11-block  0
+        5:   12:    Disciplina d{ "OOP", 5, "obligatoriu", "Popescu" };
+        1:   12-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   12-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   12-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:   12-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   12-block  4
+call   12 returned 1
+        1:   12-block  5
+call   13 returned 1
+        1:   12-block  6
+call   14 returned 1
+    $$$$$:   12-block  7
+call   15 never executed
+    $$$$$:   12-block  8
+    $$$$$:   12-block  9
+    $$$$$:   12-block 10
+call   16 never executed
+    $$$$$:   12-block 11
+    $$$$$:   12-block 12
+    $$$$$:   12-block 13
+call   17 never executed
+    $$$$$:   12-block 14
+    $$$$$:   12-block 15
+       1*:   13:    assert(d.getDenumire() == "OOP");
+        1:   13-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   13-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   13-block  2
+call    6 never executed
+       1*:   14:    assert(d.getOrePeSaptamana() == 5);
+        1:   14-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:   14-block  1
+call    3 never executed
+       1*:   15:    assert(d.getTip() == "obligatoriu");
+        1:   15-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   15-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   15-block  2
+call    6 never executed
+       1*:   16:    assert(d.getCadruDidactic() == "Popescu");
+        1:   16-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   16-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   16-block  2
+call    6 never executed
+        -:   17:
+        1:   18:    d.setDenumire("SDA");
+        1:   18-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   18-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   18-block  2
+call    6 returned 1
+    $$$$$:   18-block  3
+call    7 never executed
+    $$$$$:   18-block  4
+    $$$$$:   18-block  5
+        1:   19:    d.setOrePeSaptamana(3);
+        1:   19-block  0
+call    0 returned 1
+        2:   20:    d.setTip("optional");
+        1:   20-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   20-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   20-block  2
+call    6 returned 1
+        1:   20-block  3
+    $$$$$:   20-block  4
+call    7 never executed
+    $$$$$:   20-block  5
+    $$$$$:   20-block  6
+        1:   21:    d.setCadruDidactic("Ionescu");
+        1:   21-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   21-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   21-block  2
+call    6 returned 1
+    $$$$$:   21-block  3
+call    7 never executed
+    $$$$$:   21-block  4
+    $$$$$:   21-block  5
+        -:   22:
+       1*:   23:    assert(d.getDenumire() == "SDA");
+        1:   23-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   23-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   23-block  2
+call    6 never executed
+       1*:   24:    assert(d.getOrePeSaptamana() == 3);
+        1:   24-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:   24-block  1
+call    3 never executed
+       1*:   25:    assert(d.getTip() == "optional");
+        1:   25-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   25-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   25-block  2
+call    6 never executed
+       1*:   26:    assert(d.getCadruDidactic() == "Ionescu");
+        1:   26-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   26-block  1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:   26-block  2
+call    6 never executed
+        1:   27:}
+        1:   27-block  0
+call    0 returned 1
+    $$$$$:   27-block  1
+call    1 never executed
+function _Z14testRepositoryv called 0 returned 0% blocks executed 0%
+    #####:   28:void testRepository() {
+        -:   29:    // Test constructorul și adăugarea
+    #####:   30:    DisciplinaRepository repo;
+    %%%%%:   30-block  0
+call    0 never executed
+    #####:   31:    Disciplina d1{ "OOP", 5, "obligatoriu", "Popescu" };
+    %%%%%:   31-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   31-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   31-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   31-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:   31-block  4
+call   12 never executed
+    %%%%%:   31-block  5
+call   13 never executed
+    %%%%%:   31-block  6
+call   14 never executed
+    %%%%%:   31-block  7
+    $$$$$:   31-block  8
+call   15 never executed
+    $$$$$:   31-block  9
+    $$$$$:   31-block 10
+    $$$$$:   31-block 11
+call   16 never executed
+    $$$$$:   31-block 12
+    $$$$$:   31-block 13
+    $$$$$:   31-block 14
+call   17 never executed
+    $$$$$:   31-block 15
+    $$$$$:   31-block 16
+    #####:   32:    Disciplina d2{ "SDA", 3, "optional", "Ionescu" };
+    %%%%%:   32-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   32-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   32-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   32-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:   32-block  4
+call   12 never executed
+    %%%%%:   32-block  5
+call   13 never executed
+    %%%%%:   32-block  6
+call   14 never executed
+    $$$$$:   32-block  7
+call   15 never executed
+    $$$$$:   32-block  8
+    $$$$$:   32-block  9
+    $$$$$:   32-block 10
+call   16 never executed
+    $$$$$:   32-block 11
+    $$$$$:   32-block 12
+    $$$$$:   32-block 13
+call   17 never executed
+    $$$$$:   32-block 14
+    $$$$$:   32-block 15
+        -:   33:
+    #####:   34:    repo.adauga(d1);
+    %%%%%:   34-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   35:    repo.adauga(d2);
+    %%%%%:   35-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   36:    assert(repo.getAll().size() == 2);
+    %%%%%:   36-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    %%%%%:   36-block  1
+call    4 never executed
+    #####:   37:    assert(repo.getAll()[0].getDenumire() == "OOP");
+    %%%%%:   37-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   37-block  1
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    %%%%%:   37-block  2
+call    8 never executed
+    #####:   38:    assert(repo.getAll()[1].getDenumire() == "SDA");
+    %%%%%:   38-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   38-block  1
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    %%%%%:   38-block  2
+call    8 never executed
+        -:   39:
+        -:   40:    // Test adăugare duplicat
+        -:   41:    try {
+    #####:   42:        repo.adauga(d1);
+    %%%%%:   42-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   43:        assert(false); // Nu ar trebui să ajungă aici
+    %%%%%:   43-block  0
+call    0 never executed
+    =====:   44:    } catch (const std::runtime_error& e) {
+    $$$$$:   44-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   44-block  1
+call    2 never executed
+    =====:   45:        assert(std::string(e.what()) == "Disciplina cu această denumire există deja!");
+    $$$$$:   45-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    $$$$$:   45-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   45-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   45-block  3
+call    9 never executed
+    $$$$$:   45-block  4
+call   10 never executed
+    $$$$$:   45-block  5
+call   11 never executed
+    $$$$$:   45-block  6
+    $$$$$:   45-block  7
+    =====:   46:    }
+    $$$$$:   46-block  0
+call    0 never executed
+    $$$$$:   46-block  1
+call    1 never executed
+        -:   47:
+        -:   48:    // Test căutare
+    =====:   49:    assert(repo.cauta("SDA").getCadruDidactic() == "Ionescu");
+    $$$$$:   49-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   49-block  1
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   49-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   49-block  3
+call    9 never executed
+    $$$$$:   49-block  4
+call   10 never executed
+    $$$$$:   49-block  5
+    $$$$$:   49-block  6
+call   11 never executed
+branch 12 never executed (fallthrough)
+branch 13 never executed (throw)
+    $$$$$:   49-block  7
+call   14 never executed
+    $$$$$:   49-block  8
+    $$$$$:   49-block  9
+        -:   50:
+        -:   51:    // Test ștergere
+    =====:   52:    repo.sterge("OOP");
+    $$$$$:   52-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   52-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   52-block  2
+call    6 never executed
+    $$$$$:   52-block  3
+call    7 never executed
+    $$$$$:   52-block  4
+    $$$$$:   52-block  5
+    =====:   53:    assert(repo.getAll().size() == 1);
+    $$$$$:   53-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    $$$$$:   53-block  1
+call    4 never executed
+    =====:   54:    assert(repo.getAll()[0].getDenumire() == "SDA");
+    $$$$$:   54-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   54-block  1
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    $$$$$:   54-block  2
+call    8 never executed
+        -:   55:
+        -:   56:    // Test ștergere disciplină inexistentă
+        -:   57:    try {
+    =====:   58:        repo.sterge("OOP");
+    $$$$$:   58-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   58-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   58-block  2
+call    6 never executed
+    $$$$$:   58-block  3
+call    7 never executed
+    $$$$$:   58-block  4
+    $$$$$:   58-block  5
+    =====:   59:        assert(false); // Nu ar trebui să ajungă aici
+    $$$$$:   59-block  0
+call    0 never executed
+    =====:   60:    } catch (const std::runtime_error& e) {
+    $$$$$:   60-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   60-block  1
+call    2 never executed
+    =====:   61:        assert(std::string(e.what()) == "Disciplina nu există!");
+    $$$$$:   61-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    $$$$$:   61-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   61-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   61-block  3
+call    9 never executed
+    $$$$$:   61-block  4
+call   10 never executed
+    $$$$$:   61-block  5
+call   11 never executed
+    $$$$$:   61-block  6
+    $$$$$:   61-block  7
+    =====:   62:    }
+    $$$$$:   62-block  0
+call    0 never executed
+    $$$$$:   62-block  1
+call    1 never executed
+        -:   63:
+        -:   64:    // Test modificare
+    =====:   65:    Disciplina d3{ "SD", 4, "obligatoriu", "Marin" };
+    $$$$$:   65-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   65-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   65-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    $$$$$:   65-block  3
+call    9 never executed
+    $$$$$:   65-block  4
+call   10 never executed
+    $$$$$:   65-block  5
+call   11 never executed
+    $$$$$:   65-block  6
+    $$$$$:   65-block  7
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    $$$$$:   65-block  8
+call   15 never executed
+    $$$$$:   65-block  9
+    $$$$$:   65-block 10
+    $$$$$:   65-block 11
+call   16 never executed
+    $$$$$:   65-block 12
+    $$$$$:   65-block 13
+    $$$$$:   65-block 14
+call   17 never executed
+    $$$$$:   65-block 15
+    $$$$$:   65-block 16
+    =====:   66:    repo.modifica("SDA", d3);
+    $$$$$:   66-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   66-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   66-block  2
+call    6 never executed
+    $$$$$:   66-block  3
+    $$$$$:   66-block  4
+call    7 never executed
+    $$$$$:   66-block  5
+    $$$$$:   66-block  6
+    =====:   67:    assert(repo.cauta("SD").getCadruDidactic() == "Marin");
+    $$$$$:   67-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   67-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   67-block  2
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    $$$$$:   67-block  3
+branch 10 never executed (fallthrough)
+branch 11 never executed
+    $$$$$:   67-block  4
+call   12 never executed
+    $$$$$:   67-block  5
+call   13 never executed
+    $$$$$:   67-block  6
+    $$$$$:   67-block  7
+call   14 never executed
+    $$$$$:   67-block  8
+    $$$$$:   67-block  9
+        -:   68:
+        -:   69:    // Test modificare disciplină inexistentă
+        -:   70:    try {
+    =====:   71:        repo.modifica("SDA", d3);
+    $$$$$:   71-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   71-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    $$$$$:   71-block  2
+call    6 never executed
+    $$$$$:   71-block  3
+call    7 never executed
+    $$$$$:   71-block  4
+    $$$$$:   71-block  5
+    =====:   72:        assert(false); // Nu ar trebui să ajungă aici
+    $$$$$:   72-block  0
+call    0 never executed
+    =====:   73:    } catch (const std::runtime_error& e) {
+    $$$$$:   73-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   73-block  1
+call    2 never executed
+    =====:   74:        assert(std::string(e.what()) == "Disciplina nu există!");
+    $$$$$:   74-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    $$$$$:   74-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   74-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   74-block  3
+call    9 never executed
+    $$$$$:   74-block  4
+call   10 never executed
+    $$$$$:   74-block  5
+call   11 never executed
+    $$$$$:   74-block  6
+    $$$$$:   74-block  7
+    =====:   75:    }
+    $$$$$:   75-block  0
+call    0 never executed
+    $$$$$:   75-block  1
+call    1 never executed
+        -:   76:
+        -:   77:    // Test căutare disciplină inexistentă
+        -:   78:    try {
+    =====:   79:        repo.cauta("NonExistent");
+    $$$$$:   79-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   79-block  1
+call    3 never executed
+    $$$$$:   79-block  2
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   79-block  3
+call    7 never executed
+    $$$$$:   79-block  4
+    $$$$$:   79-block  5
+    =====:   80:        assert(false); // Nu ar trebui să ajungă aici
+    $$$$$:   80-block  0
+call    0 never executed
+    =====:   81:    } catch (const std::runtime_error& e) {
+    $$$$$:   81-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   81-block  1
+call    2 never executed
+    =====:   82:        assert(std::string(e.what()) == "Disciplina nu a fost găsită!");
+    $$$$$:   82-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    $$$$$:   82-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   82-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:   82-block  3
+call    9 never executed
+    $$$$$:   82-block  4
+call   10 never executed
+    $$$$$:   82-block  5
+call   11 never executed
+    $$$$$:   82-block  6
+    $$$$$:   82-block  7
+    =====:   83:    }
+    $$$$$:   83-block  0
+call    0 never executed
+    $$$$$:   83-block  1
+call    1 never executed
+    =====:   84:}
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+    $$$$$:   84-block  0
+call    4 never executed
+    $$$$$:   84-block  1
+call    5 never executed
+    $$$$$:   84-block  2
+call    6 never executed
+    $$$$$:   84-block  3
+call    7 never executed
+function _Z18testContractStudiiv called 1 returned 100% blocks executed 50%
+        1:   85:void testContractStudii() {
+        1:   86:    ContractStudii c;
+        1:   86-block  0
+        6:   87:    Disciplina d1{"X", 2, "tip", "prof"};
+        1:   87-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   87-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   87-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:   87-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   87-block  4
+call   12 returned 1
+        1:   87-block  5
+call   13 returned 1
+        1:   87-block  6
+call   14 returned 1
+        1:   87-block  7
+    $$$$$:   87-block  8
+call   15 never executed
+    $$$$$:   87-block  9
+    $$$$$:   87-block 10
+    $$$$$:   87-block 11
+call   16 never executed
+    $$$$$:   87-block 12
+    $$$$$:   87-block 13
+    $$$$$:   87-block 14
+call   17 never executed
+    $$$$$:   87-block 15
+    $$$$$:   87-block 16
+        5:   88:    Disciplina d2{"Y", 3, "tip", "prof"};
+        1:   88-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   88-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   88-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:   88-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   88-block  4
+call   12 returned 1
+        1:   88-block  5
+call   13 returned 1
+        1:   88-block  6
+call   14 returned 1
+    $$$$$:   88-block  7
+call   15 never executed
+    $$$$$:   88-block  8
+    $$$$$:   88-block  9
+    $$$$$:   88-block 10
+call   16 never executed
+    $$$$$:   88-block 11
+    $$$$$:   88-block 12
+    $$$$$:   88-block 13
+call   17 never executed
+    $$$$$:   88-block 14
+    $$$$$:   88-block 15
+        -:   89:
+        1:   90:    c.adauga(d1);
+        1:   90-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   91:    c.adauga(d2);
+        1:   91-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   92:
+       1*:   93:    assert(c.numarDiscipline() == 2);
+        1:   93-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   93-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    %%%%%:   93-block  2
+call    5 never executed
+        1:   94:    c.goleste();
+        1:   94-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:   95:    assert(c.numarDiscipline() == 0);
+        1:   95-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   95-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    %%%%%:   95-block  2
+call    5 never executed
+        -:   96:
+        4:   97:    std::vector<Disciplina> lista = {d1, d2};
+        1:   97-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   97-block  1
+        3:   97-block  2
+branch  3 taken 2 (fallthrough)
+branch  4 taken 1
+        2:   97-block  3
+call    5 returned 2
+    $$$$$:   97-block  4
+    $$$$$:   97-block  5
+    $$$$$:   97-block  6
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    $$$$$:   97-block  7
+call    8 never executed
+    $$$$$:   97-block  8
+        1:   98:    c.genereaza(2, lista);
+        1:   98-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:   99:    assert(c.numarDiscipline() == 2);
+        1:   99-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   99-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    %%%%%:   99-block  2
+call    5 never executed
+        -:  100:
+        2:  101:    c.exportCSV("test_contract.csv");
+        1:  101-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  101-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  101-block  2
+call    6 returned 1
+        1:  101-block  3
+    $$$$$:  101-block  4
+call    7 never executed
+    $$$$$:  101-block  5
+    $$$$$:  101-block  6
+        1:  102:    c.exportHTML("test_contract.html");
+        1:  102-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  102-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  102-block  2
+call    6 returned 1
+    $$$$$:  102-block  3
+call    7 never executed
+    $$$$$:  102-block  4
+    $$$$$:  102-block  5
+        -:  103:
+        1:  104:    std::ifstream f1("test_contract.csv");
+        1:  104-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  105:    std::ifstream f2("test_contract.html");
+        1:  105-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:  106:    assert(f1.is_open());
+        1:  106-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:  106-block  1
+call    3 never executed
+       1*:  107:    assert(f2.is_open());
+        1:  107-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:  107-block  1
+call    3 never executed
+        1:  108:    f1.close();
+        1:  108-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  109:    f2.close();
+        1:  109-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  110:}
+        1:  110-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  110-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  110-block  2
+        1:  110-block  3
+call    6 returned 1
+call    7 returned 1
+call    8 returned 1
+call    9 returned 1
+call   10 returned 1
+call   11 returned 1
+    $$$$$:  110-block  4
+branch 12 never executed (fallthrough)
+branch 13 never executed
+    $$$$$:  110-block  5
+    $$$$$:  110-block  6
+branch 14 never executed (fallthrough)
+branch 15 never executed
+    $$$$$:  110-block  7
+call   16 never executed
+    $$$$$:  110-block  8
+call   17 never executed
+    $$$$$:  110-block  9
+call   18 never executed
+    $$$$$:  110-block 10
+call   19 never executed
+    $$$$$:  110-block 11
+call   20 never executed
+    $$$$$:  110-block 12
+call   21 never executed
+    $$$$$:  110-block 13
+call   22 never executed
+        -:  111:
+function _Z8testUndov called 1 returned 100% blocks executed 53%
+        1:  112:void testUndo() {
+        1:  112-block  0
+        1:  113:    DisciplinaRepository repo("test.txt");
+        1:  113-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  113-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  113-block  2
+call    6 returned 1
+    $$$$$:  113-block  3
+call    7 never executed
+    $$$$$:  113-block  4
+    $$$$$:  113-block  5
+        1:  114:    Service srv(repo);
+        1:  114-block  0
+call    0 returned 1
+        -:  115:
+        5:  116:    srv.adaugaDisciplina("X", 2, "tipX", "profX");
+        1:  116-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  116-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  116-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  116-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  116-block  4
+call   12 returned 1
+        1:  116-block  5
+call   13 returned 1
+        1:  116-block  6
+call   14 returned 1
+    $$$$$:  116-block  7
+call   15 never executed
+    $$$$$:  116-block  8
+    $$$$$:  116-block  9
+    $$$$$:  116-block 10
+call   16 never executed
+    $$$$$:  116-block 11
+    $$$$$:  116-block 12
+    $$$$$:  116-block 13
+call   17 never executed
+    $$$$$:  116-block 14
+    $$$$$:  116-block 15
+        1:  117:    srv.undo(); // trebuie sa o stearga
+        1:  117-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  118:
+       1*:  119:    assert(srv.getAll().empty());
+        1:  119-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  119-block  1
+call    4 never executed
+        -:  120:
+        6:  121:    srv.adaugaDisciplina("A", 4, "tipA", "profA");
+        1:  121-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  121-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  121-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  121-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  121-block  4
+call   12 returned 1
+        1:  121-block  5
+call   13 returned 1
+        1:  121-block  6
+call   14 returned 1
+        1:  121-block  7
+    $$$$$:  121-block  8
+call   15 never executed
+    $$$$$:  121-block  9
+    $$$$$:  121-block 10
+    $$$$$:  121-block 11
+call   16 never executed
+    $$$$$:  121-block 12
+    $$$$$:  121-block 13
+    $$$$$:  121-block 14
+call   17 never executed
+    $$$$$:  121-block 15
+    $$$$$:  121-block 16
+        1:  122:    srv.stergeDisciplina("A");
+        1:  122-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  122-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  122-block  2
+call    6 returned 1
+    $$$$$:  122-block  3
+call    7 never executed
+    $$$$$:  122-block  4
+    $$$$$:  122-block  5
+        1:  123:    srv.undo(); // trebuie sa o adauge inapoi
+        1:  123-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  124:
+       1*:  125:    assert(srv.getAll().size() == 1);
+        1:  125-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  125-block  1
+call    4 never executed
+       1*:  126:    assert(srv.getAll()[0].getDenumire() == "A");
+        1:  126-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  126-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    %%%%%:  126-block  2
+call    8 never executed
+        -:  127:
+        7:  128:    srv.modificaDisciplina("A", "A", 10, "nou", "nou");
+        1:  128-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  128-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  128-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  128-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  128-block  4
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  128-block  5
+call   15 returned 1
+        1:  128-block  6
+call   16 returned 1
+        1:  128-block  7
+call   17 returned 1
+        1:  128-block  8
+call   18 returned 1
+    $$$$$:  128-block  9
+call   19 never executed
+    $$$$$:  128-block 10
+    $$$$$:  128-block 11
+    $$$$$:  128-block 12
+call   20 never executed
+    $$$$$:  128-block 13
+    $$$$$:  128-block 14
+    $$$$$:  128-block 15
+call   21 never executed
+    $$$$$:  128-block 16
+    $$$$$:  128-block 17
+    $$$$$:  128-block 18
+call   22 never executed
+    $$$$$:  128-block 19
+    $$$$$:  128-block 20
+        1:  129:    srv.undo(); // revine la valorile vechi
+        1:  129-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  130:
+       1*:  131:    assert(srv.getAll()[0].getOrePeSaptamana() == 4);
+        1:  131-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    %%%%%:  131-block  1
+call    5 never executed
+        -:  132:
+        -:  133:    try {
+        1:  134:        srv.undo(); // golim tot
+        1:  134-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  135:        srv.undo(); // nu mai avem ce
+        1:  135-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    #####:  136:        assert(false);
+    %%%%%:  136-block  0
+call    0 never executed
+        1:  137:    } catch (const std::runtime_error&) {
+        1:  137-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  137-block  1
+call    2 returned 1
+        -:  138:        assert(true);
+        1:  139:    }
+call    0 returned 1
+        1:  140:}
+call    0 returned 1
+call    1 returned 1
+    $$$$$:  140-block  0
+call    2 never executed
+    $$$$$:  140-block  1
+call    3 never executed
+        -:  141:
+function _Z11testServicev called 1 returned 100% blocks executed 63%
+        1:  142:void testService() {
+        1:  143:    DisciplinaRepository repo;
+        1:  143-block  0
+call    0 returned 1
+        1:  144:    Service service(repo);
+call    0 returned 1
+        -:  145:
+        6:  146:    service.adaugaDisciplina("POO", 6, "obligatoriu", "Marinescu");
+        1:  146-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  146-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  146-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  146-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  146-block  4
+call   12 returned 1
+        1:  146-block  5
+call   13 returned 1
+        1:  146-block  6
+call   14 returned 1
+        1:  146-block  7
+    $$$$$:  146-block  8
+call   15 never executed
+    $$$$$:  146-block  9
+    $$$$$:  146-block 10
+    $$$$$:  146-block 11
+call   16 never executed
+    $$$$$:  146-block 12
+    $$$$$:  146-block 13
+    $$$$$:  146-block 14
+call   17 never executed
+    $$$$$:  146-block 15
+    $$$$$:  146-block 16
+        5:  147:    service.adaugaDisciplina("SDA", 4, "obligatoriu", "Ionescu");
+        1:  147-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  147-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  147-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  147-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  147-block  4
+call   12 returned 1
+        1:  147-block  5
+call   13 returned 1
+        1:  147-block  6
+call   14 returned 1
+    $$$$$:  147-block  7
+call   15 never executed
+    $$$$$:  147-block  8
+    $$$$$:  147-block  9
+    $$$$$:  147-block 10
+call   16 never executed
+    $$$$$:  147-block 11
+    $$$$$:  147-block 12
+    $$$$$:  147-block 13
+call   17 never executed
+    $$$$$:  147-block 14
+    $$$$$:  147-block 15
+       1*:  148:    assert(service.getAll().size() == 2);
+        1:  148-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  148-block  1
+call    4 never executed
+        -:  149:
+        -:  150:    // Test adding duplicate discipline
+        -:  151:    try {
+       6*:  152:        service.adaugaDisciplina("POO", 6, "obligatoriu", "Marinescu");
+        1:  152-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  152-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  152-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  152-block  3
+call    9 returned 1
+branch 10 taken 0 (fallthrough)
+branch 11 taken 1 (throw)
+    %%%%%:  152-block  4
+call   12 never executed
+    %%%%%:  152-block  5
+call   13 never executed
+    %%%%%:  152-block  6
+call   14 never executed
+        1:  152-block  7
+call   15 returned 1
+        1:  152-block  8
+        1:  152-block  9
+        1:  152-block 10
+call   16 returned 1
+        1:  152-block 11
+        1:  152-block 12
+        1:  152-block 13
+call   17 returned 1
+        1:  152-block 14
+        1:  152-block 15
+    #####:  153:        assert(false);
+    %%%%%:  153-block  0
+call    0 never executed
+        1:  154:    } catch (const std::runtime_error& e) {
+        1:  154-block  0
+branch  0 taken 1
+branch  1 taken 0
+        1:  154-block  1
+call    2 returned 1
+        -:  155:        assert(true);
+        1:  156:    } catch (...) {
+call    0 returned 1
+    $$$$$:  156-block  0
+call    1 never executed
+    =====:  157:        assert(false);
+call    0 never executed
+        -:  158:    }
+        -:  159:
+        1:  160:    auto filtrate = service.filtreazaDupaOre(5);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  161:    assert(filtrate.size() == 1);
+        1:  161-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    $$$$$:  161-block  1
+call    3 never executed
+        1:  162:    assert(filtrate[0].getDenumire() == "POO");
+        1:  162-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:  162-block  1
+branch  5 taken 0 (fallthrough)
+branch  6 taken 1
+    $$$$$:  162-block  2
+call    7 never executed
+        -:  163:
+        1:  164:    filtrate = service.filtreazaDupaCadruDidactic("Ionescu");
+        1:  164-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  164-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  164-block  2
+call    6 returned 1
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  164-block  3
+call    9 never executed
+    $$$$$:  164-block  4
+    $$$$$:  164-block  5
+    $$$$$:  164-block  6
+        1:  165:    assert(filtrate.size() == 1);
+        1:  165-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    $$$$$:  165-block  1
+call    3 never executed
+        1:  166:    assert(filtrate[0].getDenumire() == "SDA");
+        1:  166-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:  166-block  1
+branch  5 taken 0 (fallthrough)
+branch  6 taken 1
+    $$$$$:  166-block  2
+call    7 never executed
+        -:  167:
+        1:  168:    auto sortate = service.sorteazaDupaDenumire();
+        1:  168-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  169:    assert(sortate[0].getDenumire() < sortate[1].getDenumire());
+        1:  169-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:  169-block  1
+call    8 never executed
+        -:  170:
+        1:  171:    sortate = service.sorteazaDupaOre();
+        1:  171-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  171-block  1
+call    3 returned 1
+call    4 returned 1
+    $$$$$:  171-block  2
+        1:  172:    assert(sortate[0].getOrePeSaptamana() < sortate[1].getOrePeSaptamana());
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:  172-block  0
+call    6 never executed
+        -:  173:
+        7:  174:    service.modificaDisciplina("SDA", "SD", 5, "optional", "Marinescu");
+        1:  174-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  174-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  174-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  174-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  174-block  4
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  174-block  5
+call   15 returned 1
+        1:  174-block  6
+call   16 returned 1
+        1:  174-block  7
+call   17 returned 1
+        1:  174-block  8
+call   18 returned 1
+    $$$$$:  174-block  9
+call   19 never executed
+    $$$$$:  174-block 10
+    $$$$$:  174-block 11
+    $$$$$:  174-block 12
+call   20 never executed
+    $$$$$:  174-block 13
+    $$$$$:  174-block 14
+    $$$$$:  174-block 15
+call   21 never executed
+    $$$$$:  174-block 16
+    $$$$$:  174-block 17
+    $$$$$:  174-block 18
+call   22 never executed
+    $$$$$:  174-block 19
+    $$$$$:  174-block 20
+        1:  175:    assert(service.getAll().size() == 2);
+        1:  175-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:  175-block  1
+call    4 never executed
+        1:  176:    assert(service.getAll()[1].getDenumire() == "SD");
+        1:  176-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  176-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:  176-block  2
+call    8 never executed
+        -:  177:
+        -:  178:    // Test modifying non-existent discipline
+        -:  179:    try {
+        8:  180:        service.modificaDisciplina("NonExistent", "NewName", 0, "tip", "prof");
+        1:  180-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  180-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  180-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  180-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  180-block  4
+call   12 returned 1
+branch 13 taken 0 (fallthrough)
+branch 14 taken 1 (throw)
+    $$$$$:  180-block  5
+call   15 never executed
+    $$$$$:  180-block  6
+call   16 never executed
+    $$$$$:  180-block  7
+call   17 never executed
+    $$$$$:  180-block  8
+call   18 never executed
+        1:  180-block  9
+call   19 returned 1
+        1:  180-block 10
+        1:  180-block 11
+        1:  180-block 12
+call   20 returned 1
+        1:  180-block 13
+        1:  180-block 14
+        1:  180-block 15
+call   21 returned 1
+        1:  180-block 16
+        1:  180-block 17
+        1:  180-block 18
+call   22 returned 1
+        1:  180-block 19
+        1:  180-block 20
+    =====:  181:        assert(false);
+    $$$$$:  181-block  0
+call    0 never executed
+        1:  182:    } catch (const std::runtime_error& e) {
+        1:  182-block  0
+branch  0 taken 1
+branch  1 taken 0
+        1:  182-block  1
+call    2 returned 1
+        -:  183:        assert(true);
+        1:  184:    } catch (...) {
+call    0 returned 1
+    $$$$$:  184-block  0
+call    1 never executed
+    =====:  185:        assert(false);
+call    0 never executed
+        -:  186:    }
+        -:  187:
+        1:  188:    service.stergeDisciplina("SD");
+        1:  188-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  188-block  1
+call    3 returned 1
+        1:  188-block  2
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+    $$$$$:  188-block  3
+call    7 never executed
+    $$$$$:  188-block  4
+    $$$$$:  188-block  5
+        1:  189:    assert(service.getAll().size() == 1);
+        1:  189-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:  189-block  1
+call    4 never executed
+        -:  190:
+        -:  191:    // Test deleting non-existent discipline
+        -:  192:    try {
+        2:  193:        service.stergeDisciplina("SD");
+        1:  193-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  193-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1 (throw)
+    $$$$$:  193-block  2
+call    6 never executed
+        1:  193-block  3
+call    7 returned 1
+        1:  193-block  4
+        1:  193-block  5
+    =====:  194:        assert(false);
+    $$$$$:  194-block  0
+call    0 never executed
+        1:  195:    } catch (const std::runtime_error& e) {
+        1:  195-block  0
+branch  0 taken 1
+branch  1 taken 0
+        1:  195-block  1
+call    2 returned 1
+        -:  196:        assert(true);
+        1:  197:    } catch (...) {
+call    0 returned 1
+    $$$$$:  197-block  0
+call    1 never executed
+    =====:  198:        assert(false);
+call    0 never executed
+        -:  199:    }
+        1:  200:}
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+    $$$$$:  200-block  0
+call    4 never executed
+    $$$$$:  200-block  1
+call    5 never executed
+    $$$$$:  200-block  2
+call    6 never executed
+    $$$$$:  200-block  3
+call    7 never executed
+function _Z12testRepoFilev called 1 returned 100% blocks executed 51%
+        1:  201:void testRepoFile() {
+        -:  202:    {
+        1:  203:        std::ofstream out("test.txt");
+        1:  203-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  204:        out << "D1,3,tip1,prof1\n";
+        1:  204-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  205:        out << "D2,5,tip2,prof2\n";
+        1:  205-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  206:        out.close();
+        1:  206-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  207:    }
+        1:  207-block  0
+call    0 returned 1
+    $$$$$:  207-block  1
+call    1 never executed
+        -:  208:
+        1:  209:    DisciplinaRepository repo("test.txt");
+        1:  209-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  209-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  209-block  2
+call    6 returned 1
+    $$$$$:  209-block  3
+call    7 never executed
+    $$$$$:  209-block  4
+    $$$$$:  209-block  5
+       1*:  210:    assert(repo.getAll().size() == 2);
+        1:  210-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  210-block  1
+call    4 never executed
+        -:  211:
+        5:  212:    repo.adauga(Disciplina("D3", 6, "tip3", "prof3"));
+        1:  212-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  212-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  212-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  212-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  212-block  4
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  212-block  5
+call   15 returned 1
+call   16 returned 1
+        1:  212-block  6
+call   17 returned 1
+        1:  212-block  7
+call   18 returned 1
+    $$$$$:  212-block  8
+call   19 never executed
+    $$$$$:  212-block  9
+call   20 never executed
+    $$$$$:  212-block 10
+    $$$$$:  212-block 11
+    $$$$$:  212-block 12
+call   21 never executed
+    $$$$$:  212-block 13
+    $$$$$:  212-block 14
+    $$$$$:  212-block 15
+call   22 never executed
+    $$$$$:  212-block 16
+    $$$$$:  212-block 17
+    $$$$$:  212-block 18
+       1*:  213:    assert(repo.getAll().size() == 3);
+        1:  213-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  213-block  1
+call    4 never executed
+        -:  214:
+        1:  215:    repo.sterge("D3");
+        1:  215-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  215-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  215-block  2
+call    6 returned 1
+    $$$$$:  215-block  3
+call    7 never executed
+    $$$$$:  215-block  4
+    $$$$$:  215-block  5
+       1*:  216:    assert(repo.getAll().size() == 2);
+        1:  216-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  216-block  1
+call    4 never executed
+        -:  217:
+        8:  218:    repo.modifica("D1", Disciplina("D1", 10, "nou", "nou"));
+        1:  218-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  218-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  218-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  218-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  218-block  4
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  218-block  5
+call   15 returned 1
+branch 16 taken 1 (fallthrough)
+branch 17 taken 0 (throw)
+        1:  218-block  6
+call   18 returned 1
+        1:  218-block  7
+call   19 returned 1
+call   20 returned 1
+        1:  218-block  8
+call   21 returned 1
+        1:  218-block  9
+call   22 returned 1
+        1:  218-block 10
+    $$$$$:  218-block 11
+call   23 never executed
+    $$$$$:  218-block 12
+    $$$$$:  218-block 13
+    $$$$$:  218-block 14
+call   24 never executed
+    $$$$$:  218-block 15
+call   25 never executed
+    $$$$$:  218-block 16
+    $$$$$:  218-block 17
+    $$$$$:  218-block 18
+call   26 never executed
+    $$$$$:  218-block 19
+    $$$$$:  218-block 20
+    $$$$$:  218-block 21
+call   27 never executed
+    $$$$$:  218-block 22
+    $$$$$:  218-block 23
+    $$$$$:  218-block 24
+       1*:  219:    assert(repo.cauta("D1").getOrePeSaptamana() == 10);
+        1:  219-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  219-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  219-block  2
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    %%%%%:  219-block  3
+call    9 never executed
+        1:  219-block  4
+call   10 returned 1
+    $$$$$:  219-block  5
+call   11 never executed
+    $$$$$:  219-block  6
+    $$$$$:  219-block  7
+        -:  220:
+        -:  221:    // Cleanup
+        1:  222:    std::remove("test.txt");
+        1:  222-block  0
+call    0 returned 1
+        1:  223:}
+call    0 returned 1
+    $$$$$:  223-block  0
+call    1 never executed
+function _Z23testRepositoryEdgeCasesv called 1 returned 100% blocks executed 63%
+        1:  224:void testRepositoryEdgeCases() {
+        1:  225:    DisciplinaRepository repo;
+        1:  225-block  0
+call    0 returned 1
+        -:  226:
+        -:  227:    // Test empty repository
+       1*:  228:    assert(repo.getAll().empty());
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    %%%%%:  228-block  0
+call    4 never executed
+        -:  229:
+        -:  230:    // Test searching in an empty repository
+        -:  231:    try {
+       2*:  232:        repo.cauta("NonExistent");
+        1:  232-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  232-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1 (throw)
+    %%%%%:  232-block  2
+call    6 never executed
+        1:  232-block  3
+call    7 returned 1
+        1:  232-block  4
+        1:  232-block  5
+    #####:  233:        assert(false);
+    %%%%%:  233-block  0
+call    0 never executed
+        1:  234:    } catch (const std::runtime_error& e) {
+        1:  234-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  234-block  1
+call    2 returned 1
+        1:  235:        assert(std::string(e.what()) == "Disciplina nu a fost găsită!");
+        1:  235-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  235-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  235-block  2
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  235-block  3
+call    9 never executed
+        1:  235-block  4
+call   10 returned 1
+    $$$$$:  235-block  5
+call   11 never executed
+    $$$$$:  235-block  6
+    $$$$$:  235-block  7
+        1:  236:    }
+        1:  236-block  0
+call    0 returned 1
+    $$$$$:  236-block  1
+call    1 never executed
+        -:  237:
+        -:  238:    // Test deleting from an empty repository
+        -:  239:    try {
+        2:  240:        repo.sterge("NonExistent");
+        1:  240-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    $$$$$:  240-block  1
+call    3 never executed
+        1:  240-block  2
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  240-block  3
+call    7 returned 1
+        1:  240-block  4
+        1:  240-block  5
+    =====:  241:        assert(false);
+    $$$$$:  241-block  0
+call    0 never executed
+        1:  242:    } catch (const std::runtime_error& e) {
+        1:  242-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  242-block  1
+call    2 returned 1
+        1:  243:        assert(std::string(e.what()) == "Disciplina nu există!");
+        1:  243-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  243-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  243-block  2
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  243-block  3
+call    9 never executed
+        1:  243-block  4
+call   10 returned 1
+    $$$$$:  243-block  5
+call   11 never executed
+    $$$$$:  243-block  6
+    $$$$$:  243-block  7
+        1:  244:    }
+        1:  244-block  0
+call    0 returned 1
+    $$$$$:  244-block  1
+call    1 never executed
+        1:  245:}
+call    0 returned 1
+    $$$$$:  245-block  0
+call    1 never executed
+function _Z20testServiceEdgeCasesv called 1 returned 100% blocks executed 60%
+        1:  246:void testServiceEdgeCases() {
+        1:  247:    DisciplinaRepository repo;
+        1:  247-block  0
+call    0 returned 1
+        1:  248:    Service service(repo);
+call    0 returned 1
+        -:  249:
+        -:  250:    // Test filtering on an empty list
+        1:  251:    auto filtrate = service.filtreazaDupaOre(5);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:  252:    assert(filtrate.empty());
+        1:  252-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:  252-block  1
+call    3 never executed
+        -:  253:
+        -:  254:    // Test sorting on an empty list
+        1:  255:    auto sortate = service.sorteazaDupaDenumire();
+        1:  255-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:  256:    assert(sortate.empty());
+        1:  256-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:  256-block  1
+call    3 never executed
+        -:  257:
+        -:  258:    // Test undo with no operations
+        -:  259:    try {
+        1:  260:        service.undo();
+        1:  260-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    #####:  261:        assert(false);
+    %%%%%:  261-block  0
+call    0 never executed
+        1:  262:    } catch (const std::runtime_error& e) {
+        1:  262-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  262-block  1
+call    2 returned 1
+        -:  263://        assert(std::string(e.what()) == "Nu există operații de undo!");
+        1:  264:    }
+call    0 returned 1
+        1:  265:}
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+    $$$$$:  265-block  0
+call    4 never executed
+    $$$$$:  265-block  1
+call    5 never executed
+    $$$$$:  265-block  2
+call    6 never executed
+    $$$$$:  265-block  3
+call    7 never executed
+function _Z17testUndoEdgeCasesv called 1 returned 100% blocks executed 62%
+        1:  266:void testUndoEdgeCases() {
+        1:  267:    DisciplinaRepository repo;
+        1:  267-block  0
+call    0 returned 1
+        1:  268:    Service srv(repo);
+call    0 returned 1
+        -:  269:
+        -:  270:    // Test undo with no operations
+        -:  271:    try {
+        1:  272:        srv.undo();
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    #####:  273:        assert(false);
+    %%%%%:  273-block  0
+call    0 never executed
+        1:  274:    } catch (const std::runtime_error& e) {
+        1:  274-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  274-block  1
+call    2 returned 1
+        -:  275://        assert(std::string(e.what()) == "Nu există operații de undo!");
+        1:  276:    }
+call    0 returned 1
+        1:  277:}
+call    0 returned 1
+call    1 returned 1
+    $$$$$:  277-block  0
+call    2 never executed
+    $$$$$:  277-block  1
+call    3 never executed
+function _Z21testContractEdgeCasesv called 1 returned 100% blocks executed 52%
+        1:  278:void testContractEdgeCases() {
+        1:  279:    ContractStudii c;
+        1:  279-block  0
+        5:  280:    Disciplina d1{"X", 2, "tip", "prof"};
+        1:  280-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  280-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  280-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  280-block  3
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  280-block  4
+call   12 returned 1
+        1:  280-block  5
+call   13 returned 1
+        1:  280-block  6
+call   14 returned 1
+    $$$$$:  280-block  7
+call   15 never executed
+    $$$$$:  280-block  8
+    $$$$$:  280-block  9
+    $$$$$:  280-block 10
+call   16 never executed
+    $$$$$:  280-block 11
+    $$$$$:  280-block 12
+    $$$$$:  280-block 13
+call   17 never executed
+    $$$$$:  280-block 14
+    $$$$$:  280-block 15
+        3:  281:    std::vector<Disciplina> lista = {d1};
+        1:  281-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  281-block  1
+        2:  281-block  2
+branch  3 taken 1 (fallthrough)
+branch  4 taken 1
+        1:  281-block  3
+call    5 returned 1
+    $$$$$:  281-block  4
+    $$$$$:  281-block  5
+    $$$$$:  281-block  6
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    $$$$$:  281-block  7
+call    8 never executed
+    $$$$$:  281-block  8
+        -:  282:
+        -:  283:    // Test generating more disciplines than available
+        -:  284:    try {
+        1:  285:        c.genereaza(5, lista);
+        1:  285-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    #####:  286:        assert(false);
+    %%%%%:  286-block  0
+call    0 never executed
+        1:  287:    } catch (const std::runtime_error& e) {
+        1:  287-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  287-block  1
+call    2 returned 1
+        -:  288:///        assert(std::string(e.what()) == "Număr insuficient de discipline disponibile!");
+        1:  289:    }
+call    0 returned 1
+        -:  290:
+        -:  291:    // Test exporting to an invalid file path
+        -:  292:    try {
+        2:  293:        c.exportCSV("/invalid_path/test.csv");
+        1:  293-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    $$$$$:  293-block  1
+call    3 never executed
+        1:  293-block  2
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  293-block  3
+call    7 returned 1
+        1:  293-block  4
+        1:  293-block  5
+    =====:  294:        assert(false);
+    $$$$$:  294-block  0
+call    0 never executed
+        1:  295:    } catch (const std::runtime_error&) {
+        1:  295-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  295-block  1
+call    2 returned 1
+        -:  296:        assert(true);
+        1:  297:    }
+call    0 returned 1
+        2:  298:}
+        1:  298-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  298-block  1
+    $$$$$:  298-block  2
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    $$$$$:  298-block  3
+    $$$$$:  298-block  4
+branch  5 never executed (fallthrough)
+branch  6 never executed
+    $$$$$:  298-block  5
+call    7 never executed
+call    8 returned 1
+call    9 returned 1
+call   10 returned 1
+    $$$$$:  298-block  6
+call   11 never executed
+    $$$$$:  298-block  7
+call   12 never executed
+    $$$$$:  298-block  8
+call   13 never executed
+function _Z17testUndoNoActionsv called 0 returned 0% blocks executed 0%
+    #####:  299:void testUndoNoActions() {
+    #####:  300:    DisciplinaRepository repo;
+    %%%%%:  300-block  0
+call    0 never executed
+    #####:  301:    Service srv(repo);
+call    0 never executed
+        -:  302:
+        -:  303:    try {
+    #####:  304:        srv.undo();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  305:        assert(false); // Should not reach here
+    %%%%%:  305-block  0
+call    0 never executed
+    =====:  306:    } catch (const RepoException& e) {
+    $$$$$:  306-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:  306-block  1
+call    2 never executed
+    =====:  307:        assert(std::string(e.what()) == "Nu mai exista actiuni de undo!");
+    $$$$$:  307-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    $$$$$:  307-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:  307-block  2
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    $$$$$:  307-block  3
+call    9 never executed
+    $$$$$:  307-block  4
+call   10 never executed
+    $$$$$:  307-block  5
+call   11 never executed
+    $$$$$:  307-block  6
+    $$$$$:  307-block  7
+    =====:  308:    }
+    $$$$$:  308-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:  308-block  1
+call    3 never executed
+    =====:  309:}
+    $$$$$:  309-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:  309-block  1
+call    2 never executed
+    $$$$$:  309-block  2
+call    3 never executed
+function _ZN15DisciplinaTests11runAllTestsEv called 1 returned 100% blocks executed 100%
+        1:  310:void DisciplinaTests::runAllTests()
+        -:  311:{
+        1:  312:    testDisciplina();
+        1:  312-block  0
+call    0 returned 1
+        1:  313:    testService();
+call    0 returned 1
+        1:  314:    testUndo();
+call    0 returned 1
+        1:  315:    testRepoFile();
+call    0 returned 1
+        1:  316:    testContractStudii();
+call    0 returned 1
+        1:  317:    testContractEdgeCases();
+call    0 returned 1
+        1:  318:    testRepositoryEdgeCases();
+call    0 returned 1
+        1:  319:    testServiceEdgeCases();
+call    0 returned 1
+        1:  320:    testUndoEdgeCases();
+call    0 returned 1
+        1:  321:    std::cout << "Toate testele au trecut cu succes!" << '\n';
+call    0 returned 1
+call    1 returned 1
+        1:  322:}

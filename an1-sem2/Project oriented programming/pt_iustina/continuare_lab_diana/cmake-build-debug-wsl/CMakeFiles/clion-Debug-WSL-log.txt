@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S "/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana" -B "/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl"
+-- Configuring done (0.2s)
+-- Generating done (0.4s)
+-- Build files have been written to: /mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl

@@ -1,0 +1,55 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Biblioteca.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Repository.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Repository.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef BIBLIOTECA_H
+        -:    2:#define BIBLIOTECA_H
+        -:    3:
+        -:    4:#include<iostream>
+        -:    5:#include<string>
+        -:    6:using std::string;
+        -:    7:
+        -:    8:class Carte {
+        -:    9:private:
+        -:   10:    string titlu,autor,gen;
+        -:   11:    int an_ap;
+        -:   12:
+        -:   13:public:
+        -:   14:    string get_titlu() const;
+        -:   15:    string get_autor() const;
+        -:   16:    string get_gen() const;
+        -:   17:    int get_an_ap() const;
+        -:   18:    void set_gen(const string& gen_nou);
+        -:   19:    void set_an_ap(const int& an_ap_nou);
+function _ZN5CarteC2Ev called 0 returned 0% blocks executed 0%
+    #####:   20:    Carte()=default;
+    %%%%%:   20-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+        -:   21:    Carte(const string titlu,const string autor,const string gen,const int an_ap):titlu{titlu},autor{autor},gen{gen},an_ap{an_ap}{}
+function _ZN5CarteC2ERKS_ called 0 returned 0% blocks executed 0%
+    #####:   22:    Carte(const Carte& c):titlu{c.titlu},autor{c.autor},gen{c.gen},an_ap{c.an_ap}{}
+    %%%%%:   22-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   22-block  1
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    %%%%%:   22-block  2
+    $$$$$:   22-block  3
+call    7 never executed
+    $$$$$:   22-block  4
+call    8 never executed
+function _ZN5CarteD2Ev called 0 returned 0% blocks executed 0%
+    #####:   23:    ~Carte()=default;
+    %%%%%:   23-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+        -:   24:};
+        -:   25:
+        -:   26:#endif //BIBLIOTECA_H

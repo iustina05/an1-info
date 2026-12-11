@@ -1,0 +1,22 @@
+{
+  "markerEndpoint": "localhost:8000",
+  "pythonEndpoint": "localhost:8001",
+  "createFolder": true,
+  "deleteOriginal": true,
+  "extractContent": "all",
+  "writeMetadata": false,
+  "movePDFtoFolder": true,
+  "createAssetSubfolder": true,
+  "apiEndpoint": "mistralai",
+  "apiKey": "",
+  "datalabApiKey": "",
+  "mistralaiApiKey": "tUfpHiKdZ15jUgxl9cCQfwgwv1QYfFFQ",
+  "langs": "en",
+  "forceOCR": false,
+  "paginate": false,
+  "stripExistingOCR": false,
+  "useLLM": false,
+  "skipCache": false,
+  "imageLimit": 0,
+  "imageMinSize": 0
+}

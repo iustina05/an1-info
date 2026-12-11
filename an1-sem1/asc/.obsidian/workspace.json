@@ -1,0 +1,185 @@
+{
+  "main": {
+    "id": "6dcb39982f67ae46",
+    "type": "split",
+    "children": [
+      {
+        "id": "99a2ae8da036a962",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e35bcee39aa389bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Little Endian.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Little Endian"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "983142a016c39201",
+    "type": "split",
+    "children": [
+      {
+        "id": "4959aff2b2716bc2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "095e5e7810337d92",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e0663bac6792c9b4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8c9efb14f498441c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2d8b7a249877d109",
+    "type": "split",
+    "children": [
+      {
+        "id": "d7f77d5b24ce588f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4651cfff174f02be",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "cursuri_asc/Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw"
+            }
+          },
+          {
+            "id": "c2f2a3f836bdbedc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "cursuri_asc/Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw"
+            }
+          },
+          {
+            "id": "3b8831b65b6e3b73",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "85db09384832bcb6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "cursuri_asc/Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "095e5e7810337d92",
+  "lastOpenFiles": [
+    "Introduction to Assembly.md",
+    "Implementing Sub-Routine Calls.md",
+    "Flags.md",
+    "Files.md",
+    "Exam questions.md",
+    "Converting to a Higher Datatype.md",
+    "Conditionals. Jumps.md",
+    "byte to word conversion (1).md",
+    "Arhitectura_x86_Registri_Flaguri.pdf",
+    "Exercises.md",
+    "cursuri_asc/Implementing Sub-Routine Calls 2025-02-01 19.49.50.excalidraw.md"
+  ]
+}

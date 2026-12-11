@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/lab2-4/cmake-build-debug/CMakeFiles/Project_oriented_programming.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/lab2-4/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/lab2-4/cmake-build-debug/CMakeFiles/rebuild_cache.dir

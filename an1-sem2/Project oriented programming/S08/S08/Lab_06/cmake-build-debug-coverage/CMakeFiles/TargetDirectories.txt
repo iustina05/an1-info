@@ -1,0 +1,3 @@
+/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir
+/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/edit_cache.dir
+/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/rebuild_cache.dir

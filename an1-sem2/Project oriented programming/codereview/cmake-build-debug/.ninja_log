@@ -1,0 +1,11 @@
+# ninja log v6
+1	74	7646306207675753	CMakeFiles/codereview.dir/main.c.obj	8ecd1a412ff1529d
+11	102	7646306207773630	CMakeFiles/codereview.dir/Cheltuiala.c.obj	22ce36ba46d98a73
+5	119	7646306207715830	CMakeFiles/codereview.dir/UI.c.obj	654d4407a571ff31
+15	170	7646306207813700	CMakeFiles/codereview.dir/Controller.c.obj	9a2a01bf056453bf
+170	270	7646306209358346	codereview.exe	5aa2f30c2e9de928
+10	137	7647134813846861	CMakeFiles/codereview.dir/main.c.obj	90abd149d5ce1c75
+21	170	7647134813959049	CMakeFiles/codereview.dir/Cheltuiala.c.obj	13fc3187f35bd231
+16	209	7647134813901849	CMakeFiles/codereview.dir/UI.c.obj	6b8ab8fbcb73d638
+27	271	7647134814024020	CMakeFiles/codereview.dir/Controller.c.obj	d7d9235c552a4dff
+272	483	7647134816465450	codereview.exe	5aa2f30c2e9de928

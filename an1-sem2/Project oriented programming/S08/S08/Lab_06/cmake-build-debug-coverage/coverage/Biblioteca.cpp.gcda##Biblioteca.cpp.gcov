@@ -1,0 +1,44 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Biblioteca.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Biblioteca.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Biblioteca.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Biblioteca.h"
+        -:    2:
+function _ZNK5Carte9get_titluB5cxx11Ev called 202 returned 100% blocks executed 100%
+      202:    3:string Carte::get_titlu() const{
+      202:    4:    return titlu;
+      202:    4-block  0
+call    0 returned 202
+        -:    5:}
+        -:    6:
+function _ZNK5Carte9get_autorB5cxx11Ev called 103 returned 100% blocks executed 100%
+      103:    7:string Carte::get_autor() const {
+      103:    8:    return autor;
+      103:    8-block  0
+call    0 returned 103
+        -:    9:}
+        -:   10:
+function _ZNK5Carte7get_genB5cxx11Ev called 25 returned 100% blocks executed 100%
+       25:   11:string Carte::get_gen() const {
+       25:   12:    return gen;
+       25:   12-block  0
+call    0 returned 25
+        -:   13:}
+        -:   14:
+function _ZNK5Carte9get_an_apEv called 71 returned 100% blocks executed 100%
+       71:   15:int Carte::get_an_ap() const {
+       71:   16:    return an_ap;
+       71:   16-block  0
+        -:   17:}
+        -:   18:
+function _ZN5Carte7set_genENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 3 returned 100% blocks executed 100%
+        3:   19:void Carte::set_gen(const string gen_nou){
+        3:   20:    this->gen=gen_nou;
+        3:   20-block  0
+call    0 returned 3
+        3:   21:}
+        -:   22:
+function _ZN5Carte9set_an_apEi called 3 returned 100% blocks executed 100%
+        3:   23:void Carte::set_an_ap(const int an_ap_nou){
+        3:   24:    this->an_ap=an_ap_nou;
+        3:   25:}

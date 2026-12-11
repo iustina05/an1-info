@@ -1,0 +1,243 @@
+1.cum restaurati stdout dupa o redirectionare temporara cu dup2? 
+2. open() pentru citire;un proces incearca sa deschida un FIFO pentru citire,Ce se intampla daca niciun alt proces nu a deschis acel fifo pentru scriere, se blocheaza..
+3.explicati programul de mai jos si explicate cum puteti schimba numarul cabinelor de vot:
+
+sem_t mutex;
+void * voteaza (void *args){
+int i = *(int*) args;
+printf("votant %d a ajuns la cabina de vot\n",i);
+sem_wait(&mutex);
+printf("votant %d a intrat in cabina de vot\n",i);
+sleep(2);
+printf("votantul %d a votat\n",i);
+sem_post(&mutex);
+return NULL;
+}
+
+int main (){
+int nr_votanti= 5 ;
+pthread_t thread_votanti[nr_vtanti];
+int thread_ids[nr_votanti];
+for(int i=0;i<nr_votanti;i++){
+		threads_ids[i]=i;
+pthread_create(&thread_votati[i], NULL, voteaza , &thread_ids[i]);
+}
+for (int i=0;i<nr_votanti;i++){
+pthread_create(&thread_votanti[i],NULL);
+}
+sem_destroy (&mutex);
+return 0;
+4. Ce face functie pthread_cond__wait cu mutexul primit ca argument 
+5.Scrietiun apel exec care executa programul si argumentle date ca argumente programului de mai jos (ex:./a ls -l /etc/passwd)
+int main (int argc, char** argv ){
+}
+6. se considera un fisier text care contine pe fiecare linie cuvinte (secvente nevide de litere mari sau mici ) separate prin SPATII , Scrieti doua comenzi SED care sa sterga Doar PRIMA  litera mica din cel de al doilea cuvant de pe fiecare linie a acestui fisier   
+7.Scrieti un script Shell care ia dintr -un  fisier a.txt perechi de nume de fisiere si il redenumeste pe primul intr-al doilea doar daca al doilea fisier nu exista .
+8.Scrieti in doua moduri o linie de comanda in care programul  B se executa doar daca programul A nu s-a executat cu succes.
+9.Scrieti partru comenzi grep care afiseaza toate liniile unui fisier
+10.Considerand ca apelul fork se executa cu succes, cate procese v a creea programul de mai jos , excluzand procesul parinte initial? Justificati raspunsul .
+int main () {
+while (wait(NULL)< 0)
+if fork()>0{
+exit(0);
+	}
+}
+return 0;
+}
+11.Protejati sectiunea critica din programul de mai jos:
+int n=0;
+pthread_mutex_t mtx;
+voit* f(void* v){
+pthread_mutex_lock(&mtx);
+if(n<500){
+n++;
+}
+if(n<600){
+n=0;
+}
+pthred_mutex_unlock(&mtx);
+retrun NULL;
+}
+int main (){
+pthread_t t;
+pthread_create(&t,NULL,f,NULL);
+pthread_join (t,NULL);
+return 0;
+}
+12. Scrieti o comanda awk  care afiseaza suma tuturor campurilor numerice  care sunt mai mari de 50 , de pe toate liniile.
+
+ajsf
+## 12.06.2025
+1. Give a regular expression that accepts strings containing only the characters 1 and 0 and that contain the sequence 0110 or the sequence 1001.
+2. Write two GREP commands that count blank lines in a text file.
+3. Consider a text file that contains words (non-empty sequences of uppercase or lowercase letters) separated by SPACES on each line. Write two SED commands that swap the first word with the last word on each line of this file.
+4. Write an AWK command that displays the product of the first and last field of each line if both fields are integers.
+5. Write in two ways a command line in which program B is executed only if program A has executed successfully.
+6. Write a Shell script that reads from file a.txt pairs of file names and copies the first into the second.
+7. Considering that the fork call is executed successfully, how many child processes will be created by the program below? Justify your answer.
+	c
+	    int main() {
+	        while(wait(NULL) < 0)
+	            if(fork() == 0) {
+	                exit(0);
+	            }
+	        }
+	        return 0;
+	    }
+	
+8. Write an exec call that executes the program and arguments given as arguments to program ./a below (i.e. ./a ls -l /etc/passwd)
+	c
+	    int main(int argc, char** argv) {
+	        ...
+	    }
+	
+9. Send the string "Hello\nWorld\n" to the wc -l command using popen in write mode.
+10. Add the necessary source code to the code fragment below so that "Hello from child!" is written to the pipe by the child process, and the parent process reads and prints this message to the console.
+	c
+	#include <stdio.h>
+	#include <stdlib.h>
+	#include <unistd.h>
+	#include <sys/wait.h>
+	#include <string.h>
+	
+	int main() {
+	    int p[2]; // p[0] for read, p[1] for write
+	    pipe(p);
+	
+	    pid_t pid = fork();
+	
+	    if (pid == -1) {
+	        perror("fork");
+	        exit(EXIT_FAILURE);
+	    }
+	
+	    if (pid == 0) { // Child process
+	        // Adauga cod aici / Add code here
+	    } else { // Parent process
+	        // Adauga cod aici / Add code here
+	    }
+	
+	    return 0;
+	}
+
+11. Discuss the duration of the program below as a function of the abc file type and other relevant aspects.
+	c
+	    int main() {
+	        int f;
+	        char c;
+	        f = open("abc", O_RDONLY);
+	        if(f >= 0) {
+	            read(f, &c, 1);
+	            close(f);
+	        }
+	        return 0;
+	    }
+	
+12. Protect the critical section in the program below.
+	c
+	int n = 0;
+	
+	void* f(void* v){
+	        if(n < 500) {
+	            n++;
+	        }
+	        return NULL;
+	}
+	
+	int main(){ 
+	    pthread_t t;
+	    pthread_create(&t, NULL, f, NULL);
+	    pthread_join(t, NULL);
+	    return 0;
+	}
+	
+13. Insure that at most 3 persons vote simultaneously. 
+	c
+	void* person(void* args){
+		printf("voting ...\n”);
+		return NULL;
+	}
+	
+	int main(){
+		pthread_t t[100];
+		for(int i=0;i<100;i++){
+			pthread_create(&t[i], NULL, person, NULL);
+		}
+	    for(int i=0;i<100;i++){
+			pthread_join(t[i], NULL);
+	    }
+		return 0;
+	}
+	
+14. What does pthread_cond_wait do with the mutex it gets as an argument?
+15. How would affect the functioning of a program the replacement of all mutexes with rwlocks and all calls to mutex_lock with rwlock_wrlock? Justify your answer.
+16. Give distinct values for T, N1, N2, N3 (all strictly positive) for which the program below finishes correctly.
+	c
+	#include <pthread.h>
+	
+	pthread_barrier_t b1, b2, b3;
+	
+	void* f1(void* a) { pthread_barrier_wait(&b1); return NULL; }
+	void* f2(void* a) { pthread_barrier_wait(&b2); return NULL; }
+	void* f3(void* a) { pthread_barrier_wait(&b3); return NULL; }
+	
+	int main() {
+	    int T, N1, N2, N3;
+	
+	    pthread_t t[T][3];
+	
+	    pthread_barrier_init(&b1, NULL, N1);
+	    pthread_barrier_init(&b2, NULL, N2);
+	    pthread_barrier_init(&b3, NULL, N3);
+	
+	    for(int i=0; i<T; i++) {
+	        pthread_create(&t[i][0], NULL, f1, NULL);
+	        pthread_create(&t[i][1], NULL, f2, NULL);
+	        pthread_create(&t[i][2], NULL, f3, NULL);
+	    }
+	
+	    for(int i=0; i<T; i++) {
+	        pthread_join(t[i][0], NULL);
+	        pthread_join(t[i][1], NULL);
+	        pthread_join(t[i][2], NULL);
+	    }
+	
+	    pthread_barrier_destroy(&b1);
+	    pthread_barrier_destroy(&b2);
+	    pthread_barrier_destroy(&b3);
+	    return 0;
+	}
+	
+17. What can you do as a software developer to prevent deadlocks? Justify your answer.
+18. What is the difference between the SJF and STCF scheduling policies?
+19. CA process has the following list of unallocated memory zones: 32, 44, 98. What will the list be after two malloc(33) requests given that it uses the Worst Fit algorithm?
+20. What are the differences between a hard link and a symbolic link?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

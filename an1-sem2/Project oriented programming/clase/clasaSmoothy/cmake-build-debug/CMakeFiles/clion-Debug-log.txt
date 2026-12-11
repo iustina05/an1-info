@@ -1,0 +1,1 @@
+CMakeLists.txt not found in C:\Users\Admin\Desktop\an1-sem2\Project oriented programming\clasaSmoothy Select CMakeLists.txt

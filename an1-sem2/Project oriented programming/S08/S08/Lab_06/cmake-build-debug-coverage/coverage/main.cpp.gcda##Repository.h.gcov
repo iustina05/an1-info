@@ -1,0 +1,137 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Repository.h
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef REPOSITORY_H
+        -:    2:#define REPOSITORY_H
+        -:    3:
+        -:    4:#include<vector>
+        -:    5:#include<string>
+        -:    6:
+        -:    7:#include "Biblioteca.h"
+        -:    8:
+        -:    9:using std::vector;
+        -:   10:using std::ostream;
+        -:   11:
+        -:   12:class Repo{
+        -:   13:private:
+        -:   14:    vector<Carte> carti;
+        -:   15:
+        -:   16:public:
+        -:   17:    Repo()=default;
+        -:   18:    Repo(const Repo& r)=delete;
+        -:   19:    bool exista(const Carte& carte);
+        -:   20:    virtual void adaugare(const Carte& c);
+        -:   21:    /*Adauga o carte la lista cartilor
+        -:   22:    param c: cartea care va fi adaugata, de tip Carte
+        -:   23:    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor*/
+        -:   24:
+        -:   25:    virtual void stergere(const string& titlu, const string& autor);
+        -:   26:    /*Sterge o carte din lista cartilor
+        -:   27:    param titlu: titlul cartii de tip string
+        -:   28:    param autor: autorul cartii de tip string
+        -:   29:    return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor*/
+        -:   30:
+        -:   31:    virtual void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   32:    /*Modifica o carte din lista cartilor
+        -:   33:    param titlu: titlul cartii de tip string
+        -:   34:    param autor: autorul cartii de tip string
+        -:   35:    param gen: noul gen al cartii de tip string
+        -:   36:    param an_ap: noul an al aparitiei cartii de tip int
+        -:   37:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus*/
+        -:   38:
+        -:   39:    virtual const Carte& cautare(const string& titlu, const string& autor);
+        -:   40:    /*Cauta o carte in lista cartilor
+        -:   41:    param titlu: titlul cartii de tip string
+        -:   42:    param autor: autorul cartii de tip string
+        -:   43:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus*/
+        -:   44:
+        -:   45:    virtual int cautare_poz(const string& titlu, const string& autor)const;
+        -:   46:    /*Returneaa pozitia unei carti din lista cartilor
+        -:   47:    param titlu: titlul cartii de tip string
+        -:   48:    param autor: autorul cartii de tip string
+        -:   49:    return: pozitia cartii i lista cartilor daca aceasta exista, -1 altfel*/
+        -:   50:
+        -:   51:    virtual const vector<Carte>&get_all() const noexcept;
+        -:   52:    /* Returneaza lista cartilor
+        -:   53:   return: lista cartilor*/
+        -:   54:
+       4*:   55:    virtual ~Repo()=default;
+------------------
+_ZN4RepoD0Ev:
+function _ZN4RepoD0Ev called 0 returned 0% blocks executed 0%
+    #####:   55:    virtual ~Repo()=default;
+    %%%%%:   55-block  0
+call    0 never executed
+call    1 never executed
+------------------
+_ZN4RepoD2Ev:
+function _ZN4RepoD2Ev called 4 returned 100% blocks executed 100%
+        4:   55:    virtual ~Repo()=default;
+        4:   55-block  0
+call    0 returned 4
+------------------
+        -:   56:};
+        -:   57:
+        -:   58:class ExceptieRepo {
+        -:   59:    string mesajEroare;
+        -:   60:
+        -:   61:public:
+        -:   62:    ExceptieRepo(string mesaj) :mesajEroare{ mesaj } {}
+        -:   63:    friend ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+        -:   64:    string getMesaj() { return this->mesajEroare; }
+        -:   65:    ~ExceptieRepo()=default;
+        -:   66:};
+        -:   67:
+        -:   68:ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+        -:   69:
+        -:   70:class File: public Repo {
+        -:   71:private:
+        -:   72:    string filename;
+        -:   73:    void save_to_file();
+        -:   74:    /* Salveaza in fisier lista cartilor
+        -:   75:    param: none
+        -:   76:    return: none, exceptie daca fisierul nu poate fi deschis*/
+        -:   77:
+        -:   78:public:
+        -:   79:    explicit File(const string& filename);
+        -:   80:    void adaugare(const Carte& carte)override;
+        -:   81:    /*Adauga o carte la lista cartilor
+        -:   82:    param c: cartea care va fi adaugata, de tip Carte
+        -:   83:    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor*/
+        -:   84:
+        -:   85:    void stergere(const string& titlu, const string& autor)override;
+        -:   86:    /*Sterge o carte din lista cartilor
+        -:   87:   param titlu: titlul cartii de tip string
+        -:   88:   param autor: autorul cartii de tip string
+        -:   89:   return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor*/
+        -:   90:
+        -:   91:    void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap)override;
+        -:   92:    /*Modifica o carte din lista cartilor
+        -:   93:    param titlu: titlul cartii de tip string
+        -:   94:    param autor: autorul cartii de tip string
+        -:   95:    param gen: noul gen al cartii de tip string
+        -:   96:    param an_ap: noul an al aparitiei cartii de tip int
+        -:   97:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus*/
+        -:   98:
+       2*:   99:    ~File()=default;
+------------------
+_ZN4FileD0Ev:
+function _ZN4FileD0Ev called 0 returned 0% blocks executed 0%
+    #####:   99:    ~File()=default;
+    %%%%%:   99-block  0
+call    0 never executed
+call    1 never executed
+------------------
+_ZN4FileD2Ev:
+function _ZN4FileD2Ev called 2 returned 100% blocks executed 100%
+        2:   99:    ~File()=default;
+        2:   99-block  0
+call    0 returned 2
+call    1 returned 2
+------------------
+        -:  100:    File(const File&)=delete;
+        -:  101:    File& operator=(const File&)=delete;
+        -:  102:};
+        -:  103:
+        -:  104:#endif //REPOSITORY_H

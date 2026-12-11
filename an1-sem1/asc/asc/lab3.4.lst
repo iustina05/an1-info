@@ -1,0 +1,46 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                      ; ...x-(a*100+b)/(b+c-1)
+    14 00000000 0300                    a dw 3
+    15 00000002 FC                      b db -4
+    16 00000003 0700                    c dw 7
+    17 00000005 E803000000000000        x dq 1000
+    18                                  ; our code starts here
+    19                                  segment code use32 class=code
+    20                                      start:
+    21                                          ; ...
+    22 00000000 66A1[00000000]              mov ax ,[a]
+    23                                      imul 100 ;dx:ax are rez
+    23          ******************       error: invalid combination of opcode and operands
+    24 00000006 6689C3                      mov bx ,ax
+    25 00000009 A0[02000000]                mov al , [b]
+    26 0000000E 6698                        cbw
+    27 00000010 6601D8                      add ax , bx ; avem a*100+b in ax
+    28 00000013 66BB0000                    mov bx ,0
+    29 00000017 668B1D[03000000]            mov bx , [c]
+    30 0000001E 6601C3                      add bx , ax ;in bx avem b+c
+    31 00000021 664B                        dec bx 
+    32 00000023 6689D8                      mov ax,bx
+    33 00000026 6699                        cwd
+    34 00000028 66F7FB                      idiv bx
+    35 0000002B 8B1D[05000000]              mov ebx , [x]
+    36 00000031 8B0D[09000000]              mov ecx , [x+4]
+    37 00000037 6652                        push dx
+    38 00000039 6650                        push ax 
+    39 0000003B 58                          pop eax
+    40 0000003C 99                          cdq
+    41 0000003D 29C3                        sub ebx , eax 
+    42 0000003F 19D1                        sbb ecx, edx
+    43                                          ; exit(0)
+    44 00000041 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    45 00000043 FF15[00000000]                  call    [exit]       ; call exit to terminate the program

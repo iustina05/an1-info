@@ -1,0 +1,2665 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Teste.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Repository.h"
+        -:    2:#include "Controller.h"
+        -:    3:#include "Biblioteca.h"
+        -:    4:#include "Teste.h"
+        -:    5:#include<assert.h>
+        -:    6:#include<fstream>
+        -:    7:
+function _Z9test_repov called 1 returned 100% blocks executed 55%
+        1:    8:void test_repo() {
+        2:    9:    File repo("Teste.txt");
+        1:    9-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:    9-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+call    7 returned 1
+    $$$$$:    9-block  2
+    $$$$$:    9-block  3
+        2:   10:    Carte c1{"a","a","a",1111};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   10-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   10-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   10-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   10-block  3
+    $$$$$:   10-block  4
+    $$$$$:   10-block  5
+    $$$$$:   10-block  6
+    $$$$$:   10-block  7
+    $$$$$:   10-block  8
+        2:   11:    Carte c2{"b","b","b",2222};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   11-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   11-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   11-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   11-block  3
+    $$$$$:   11-block  4
+    $$$$$:   11-block  5
+    $$$$$:   11-block  6
+    $$$$$:   11-block  7
+    $$$$$:   11-block  8
+        2:   12:    Carte c3{"c","c","c",3333};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   12-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   12-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   12-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   12-block  3
+    $$$$$:   12-block  4
+    $$$$$:   12-block  5
+    $$$$$:   12-block  6
+    $$$$$:   12-block  7
+    $$$$$:   12-block  8
+        -:   13:
+        -:   14:    try {
+       3*:   15:        repo.stergere(c1.get_titlu(),c1.get_autor());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   15-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   15-block  1
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1 (throw)
+    %%%%%:   15-block  2
+call    9 never executed
+call   10 never executed
+        1:   15-block  3
+call   11 returned 1
+        1:   15-block  4
+        1:   15-block  5
+call   12 returned 1
+        1:   15-block  6
+    #####:   16:        assert(false);
+call    0 never executed
+        -:   17:    }
+        1:   18:    catch (const ExceptieRepo&) {
+        1:   18-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:   18-block  1
+call    2 returned 1
+        -:   19:        assert(true);
+        1:   20:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   21:    repo.adaugare(c1);
+        1:   21-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   22:    assert(repo.get_all().size()==1);
+        1:   22-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:   22-block  1
+call    4 never executed
+        -:   23:
+        -:   24:    try {
+        1:   25:        std::ifstream fin("Teste.txt");
+        1:   25-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   26:        assert(fin.is_open());
+        1:   26-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   26-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    $$$$$:   26-block  2
+call    5 never executed
+        1:   27:        std::string line;
+        1:   27-block  0
+call    0 returned 1
+        1:   28:        assert(std::getline(fin,line));
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   28-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   28-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:   28-block  2
+call    8 never executed
+        1:   29:        assert(line=="a,a,a,1111");
+        1:   29-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    $$$$$:   29-block  1
+call    3 never executed
+        1:   30:        assert(!std::getline(fin,line));
+        1:   30-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   30-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   30-block  2
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:   30-block  3
+call    8 never executed
+        1:   31:        fin.close();
+        1:   31-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   32:    }catch (ExceptieRepo&) {
+        1:   32-block  0
+call    0 returned 1
+call    1 returned 1
+    $$$$$:   32-block  1
+call    2 never executed
+    $$$$$:   32-block  2
+call    3 never executed
+    $$$$$:   32-block  3
+branch  4 never executed
+branch  5 never executed
+    $$$$$:   32-block  4
+call    6 never executed
+    =====:   33:        assert(false);
+call    0 never executed
+        -:   34:    }
+        -:   35:
+        -:   36:    try {
+        1:   37:        repo.adaugare(c1);
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    =====:   38:        assert(false);
+    $$$$$:   38-block  0
+call    0 never executed
+        -:   39:    }
+        1:   40:    catch (const ExceptieRepo&) {
+        1:   40-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:   40-block  1
+call    2 returned 1
+        -:   41:        assert(true);
+        1:   42:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   43:    assert(repo.get_all().size()==1);
+        1:   43-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:   43-block  1
+call    4 never executed
+        1:   44:    repo.adaugare(c2);
+        1:   44-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   45:    assert(repo.get_all().size()==2);
+        1:   45-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:   45-block  1
+call    4 never executed
+        1:   46:    repo.stergere(c2.get_titlu(), c2.get_autor());
+        1:   46-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   46-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   46-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:   46-block  3
+call    9 returned 1
+call   10 returned 1
+    $$$$$:   46-block  4
+call   11 never executed
+    $$$$$:   46-block  5
+    $$$$$:   46-block  6
+call   12 never executed
+    $$$$$:   46-block  7
+        1:   47:    assert(repo.get_all().size()==1);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:   47-block  0
+call    4 never executed
+        1:   48:    repo.adaugare(c3);
+        1:   48-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   49:    assert(repo.get_all().size()==2);
+        1:   49-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 0 (fallthrough)
+branch  3 taken 1
+    $$$$$:   49-block  1
+call    4 never executed
+        -:   50:    try {
+        1:   51:        repo.adaugare(c3);
+        1:   51-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    =====:   52:        assert(false);
+    $$$$$:   52-block  0
+call    0 never executed
+        -:   53:    }
+        1:   54:    catch (ExceptieRepo&) {
+        1:   54-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:   54-block  1
+call    2 returned 1
+        -:   55:        assert(true);
+        1:   56:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   57:    repo.modificare("a","a","z",9999);
+        1:   57-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   57-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   57-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   57-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   57-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   57-block  5
+call   21 never executed
+    $$$$$:   57-block  6
+    $$$$$:   57-block  7
+call   22 never executed
+    $$$$$:   57-block  8
+    $$$$$:   57-block  9
+call   23 never executed
+    $$$$$:   57-block 10
+    $$$$$:   57-block 11
+call   24 never executed
+    $$$$$:   57-block 12
+    $$$$$:   57-block 13
+call   25 never executed
+    $$$$$:   57-block 14
+    $$$$$:   57-block 15
+call   26 never executed
+    $$$$$:   57-block 16
+    $$$$$:   57-block 17
+        1:   58:    auto carti=repo.get_all();
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   59:    assert(carti[0].get_gen()=="z");
+        1:   59-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   59-block  1
+call    4 returned 1
+branch  5 taken 0 (fallthrough)
+branch  6 taken 1
+    $$$$$:   59-block  2
+call    7 never executed
+        1:   59-block  3
+call    8 returned 1
+        1:   60:    assert(carti[0].get_an_ap()==9999);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   60-block  0
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:   60-block  1
+call    6 never executed
+        1:   61:    repo.modificare("c","c","z",9999);
+        1:   61-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   61-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   61-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   61-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   61-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   61-block  5
+call   21 never executed
+    $$$$$:   61-block  6
+    $$$$$:   61-block  7
+call   22 never executed
+    $$$$$:   61-block  8
+    $$$$$:   61-block  9
+call   23 never executed
+    $$$$$:   61-block 10
+    $$$$$:   61-block 11
+call   24 never executed
+    $$$$$:   61-block 12
+    $$$$$:   61-block 13
+call   25 never executed
+    $$$$$:   61-block 14
+    $$$$$:   61-block 15
+call   26 never executed
+    $$$$$:   61-block 16
+    $$$$$:   61-block 17
+        1:   62:    assert(repo.get_all()[1].get_gen()=="z");
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:   62-block  0
+call    5 returned 1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:   62-block  1
+call    8 never executed
+        1:   62-block  2
+call    9 returned 1
+        1:   63:    assert(repo.get_all()[1].get_an_ap()==9999);
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:   63-block  0
+branch  5 taken 0 (fallthrough)
+branch  6 taken 1
+    $$$$$:   63-block  1
+call    7 never executed
+        -:   64:    try {
+        7:   65:        repo.modificare("f","f","f",5555);
+        1:   65-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   65-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   65-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   65-block  3
+call   12 returned 1
+branch 13 taken 0 (fallthrough)
+branch 14 taken 1 (throw)
+    $$$$$:   65-block  4
+call   15 never executed
+call   16 never executed
+call   17 never executed
+call   18 never executed
+call   19 never executed
+call   20 never executed
+        1:   65-block  5
+call   21 returned 1
+        1:   65-block  6
+        1:   65-block  7
+call   22 returned 1
+        1:   65-block  8
+        1:   65-block  9
+call   23 returned 1
+        1:   65-block 10
+        1:   65-block 11
+call   24 returned 1
+        1:   65-block 12
+        1:   65-block 13
+call   25 returned 1
+        1:   65-block 14
+        1:   65-block 15
+call   26 returned 1
+        1:   65-block 16
+        1:   65-block 17
+    =====:   66:        assert(false);
+call    0 never executed
+        -:   67:    }
+        1:   68:    catch (ExceptieRepo&) {
+        1:   68-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:   68-block  1
+call    2 returned 1
+        -:   69:        assert(true);
+        1:   70:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   71:    //assert(repo.get_all().empty());
+        -:   72:    // for (int i=0;i<repo.get_all().size();i++) {
+        -:   73:    //     std::cout<<repo.get_all()[i].get_titlu()<<' '<<repo.get_all()[i].get_autor();
+        -:   74:    // }
+        -:   75:    //repo.stergere("a","a");
+        -:   76:    //repo.stergere("c","c");
+        1:   77:}
+        1:   77-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+call    4 returned 1
+    $$$$$:   77-block  1
+call    5 never executed
+    $$$$$:   77-block  2
+call    6 never executed
+    $$$$$:   77-block  3
+call    7 never executed
+    $$$$$:   77-block  4
+call    8 never executed
+    $$$$$:   77-block  5
+call    9 never executed
+        -:   78:
+function _Z9test_servv called 1 returned 100% blocks executed 50%
+        1:   79:void test_serv() {
+        1:   80:    Repo repo;
+        1:   80-block  0
+call    0 returned 1
+        1:   81:    Service serv{repo};
+call    0 returned 1
+        2:   82:    Carte c1{"a","a","a",1111};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   82-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   82-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   82-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   82-block  3
+    $$$$$:   82-block  4
+    $$$$$:   82-block  5
+    $$$$$:   82-block  6
+    $$$$$:   82-block  7
+    $$$$$:   82-block  8
+        2:   83:    Carte c2{"b","b","b",2222};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   83-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   83-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   83-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   83-block  3
+    $$$$$:   83-block  4
+    $$$$$:   83-block  5
+    $$$$$:   83-block  6
+    $$$$$:   83-block  7
+    $$$$$:   83-block  8
+        2:   84:    Carte c3{"c","c","c",1333};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   84-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   84-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   84-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:   84-block  3
+    $$$$$:   84-block  4
+    $$$$$:   84-block  5
+    $$$$$:   84-block  6
+    $$$$$:   84-block  7
+    $$$$$:   84-block  8
+        -:   85:
+        -:   86:    try {
+        1:   87:        serv.undo();
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1 (throw)
+    #####:   88:        assert(false);
+    %%%%%:   88-block  0
+call    0 never executed
+        1:   89:    }catch (ExceptieRepo&) {
+        1:   89-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:   89-block  1
+call    2 returned 1
+        -:   90:        assert(true);
+        1:   91:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   92:
+        1:   93:    serv.adaugare("a","a","a",1111);
+        1:   93-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   93-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   93-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   93-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   93-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   93-block  5
+call   21 never executed
+    $$$$$:   93-block  6
+    $$$$$:   93-block  7
+call   22 never executed
+    $$$$$:   93-block  8
+    $$$$$:   93-block  9
+call   23 never executed
+    $$$$$:   93-block 10
+    $$$$$:   93-block 11
+call   24 never executed
+    $$$$$:   93-block 12
+    $$$$$:   93-block 13
+call   25 never executed
+    $$$$$:   93-block 14
+    $$$$$:   93-block 15
+call   26 never executed
+    $$$$$:   93-block 16
+    $$$$$:   93-block 17
+        1:   94:    serv.adaugare("z","z","z",9999);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   94-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   94-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   94-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   94-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   94-block  4
+call   21 never executed
+    $$$$$:   94-block  5
+    $$$$$:   94-block  6
+call   22 never executed
+    $$$$$:   94-block  7
+    $$$$$:   94-block  8
+call   23 never executed
+    $$$$$:   94-block  9
+    $$$$$:   94-block 10
+call   24 never executed
+    $$$$$:   94-block 11
+    $$$$$:   94-block 12
+call   25 never executed
+    $$$$$:   94-block 13
+    $$$$$:   94-block 14
+call   26 never executed
+    $$$$$:   94-block 15
+    $$$$$:   94-block 16
+        1:   95:    serv.adaugare("b","b","b",2222);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   95-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   95-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   95-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   95-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   95-block  4
+call   21 never executed
+    $$$$$:   95-block  5
+    $$$$$:   95-block  6
+call   22 never executed
+    $$$$$:   95-block  7
+    $$$$$:   95-block  8
+call   23 never executed
+    $$$$$:   95-block  9
+    $$$$$:   95-block 10
+call   24 never executed
+    $$$$$:   95-block 11
+    $$$$$:   95-block 12
+call   25 never executed
+    $$$$$:   95-block 13
+    $$$$$:   95-block 14
+call   26 never executed
+    $$$$$:   95-block 15
+    $$$$$:   95-block 16
+        1:   96:    serv.adaugare("y","y","y",8888);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   96-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   96-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   96-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   96-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   96-block  4
+call   21 never executed
+    $$$$$:   96-block  5
+    $$$$$:   96-block  6
+call   22 never executed
+    $$$$$:   96-block  7
+    $$$$$:   96-block  8
+call   23 never executed
+    $$$$$:   96-block  9
+    $$$$$:   96-block 10
+call   24 never executed
+    $$$$$:   96-block 11
+    $$$$$:   96-block 12
+call   25 never executed
+    $$$$$:   96-block 13
+    $$$$$:   96-block 14
+call   26 never executed
+    $$$$$:   96-block 15
+    $$$$$:   96-block 16
+        1:   97:    serv.adaugare("c","c","c",3333);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   97-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   97-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:   97-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:   97-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:   97-block  4
+call   21 never executed
+    $$$$$:   97-block  5
+    $$$$$:   97-block  6
+call   22 never executed
+    $$$$$:   97-block  7
+    $$$$$:   97-block  8
+call   23 never executed
+    $$$$$:   97-block  9
+    $$$$$:   97-block 10
+call   24 never executed
+    $$$$$:   97-block 11
+    $$$$$:   97-block 12
+call   25 never executed
+    $$$$$:   97-block 13
+    $$$$$:   97-block 14
+call   26 never executed
+    $$$$$:   97-block 15
+    $$$$$:   97-block 16
+        1:   98:    assert(serv.get_all().size()==5);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   98-block  0
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:   98-block  1
+call    6 never executed
+        -:   99:
+        1:  100:    serv.undo();
+        1:  100-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  101:    assert(serv.get_all().size()==4);
+        1:  101-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  101-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:  101-block  2
+call    6 never executed
+        1:  102:    serv.undo();
+        1:  102-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  103:    assert(serv.get_all().size()==3);
+        1:  103-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  103-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:  103-block  2
+call    6 never executed
+        1:  104:    serv.adaugare("y","y","y",8888);
+        1:  104-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  104-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  104-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  104-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  104-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  104-block  5
+call   21 never executed
+    $$$$$:  104-block  6
+    $$$$$:  104-block  7
+call   22 never executed
+    $$$$$:  104-block  8
+    $$$$$:  104-block  9
+call   23 never executed
+    $$$$$:  104-block 10
+    $$$$$:  104-block 11
+call   24 never executed
+    $$$$$:  104-block 12
+    $$$$$:  104-block 13
+call   25 never executed
+    $$$$$:  104-block 14
+    $$$$$:  104-block 15
+call   26 never executed
+    $$$$$:  104-block 16
+    $$$$$:  104-block 17
+        1:  105:    serv.adaugare("c","c","c",3333);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  105-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  105-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  105-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  105-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  105-block  4
+call   21 never executed
+    $$$$$:  105-block  5
+    $$$$$:  105-block  6
+call   22 never executed
+    $$$$$:  105-block  7
+    $$$$$:  105-block  8
+call   23 never executed
+    $$$$$:  105-block  9
+    $$$$$:  105-block 10
+call   24 never executed
+    $$$$$:  105-block 11
+    $$$$$:  105-block 12
+call   25 never executed
+    $$$$$:  105-block 13
+    $$$$$:  105-block 14
+call   26 never executed
+    $$$$$:  105-block 15
+    $$$$$:  105-block 16
+        -:  106:
+        -:  107:    try {
+        4:  108:        serv.adaugare(c3.get_titlu(), c3.get_autor(), c3.get_gen(), c3.get_an_ap());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  108-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  108-block  1
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  108-block  2
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  108-block  3
+call   12 returned 1
+branch 13 taken 0 (fallthrough)
+branch 14 taken 1 (throw)
+    $$$$$:  108-block  4
+call   15 never executed
+call   16 never executed
+call   17 never executed
+        1:  108-block  5
+call   18 returned 1
+        1:  108-block  6
+        1:  108-block  7
+call   19 returned 1
+        1:  108-block  8
+        1:  108-block  9
+call   20 returned 1
+        1:  108-block 10
+        1:  108-block 11
+    =====:  109:        assert(false);
+call    0 never executed
+        -:  110:    }
+        1:  111:    catch (ExceptieRepo&) {
+        1:  111-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  111-block  1
+call    2 returned 1
+        -:  112:        assert(true);
+        1:  113:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  114:    Carte c6=serv.cautare("a","a");
+        1:  114-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  114-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  114-block  2
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+    $$$$$:  114-block  3
+    $$$$$:  114-block  4
+    $$$$$:  114-block  5
+    $$$$$:  114-block  6
+        1:  115:    assert(c6.get_titlu()==c1.get_titlu());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  115-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  115-block  1
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  115-block  2
+call    9 never executed
+        1:  115-block  3
+call   10 returned 1
+call   11 returned 1
+    $$$$$:  115-block  4
+call   12 never executed
+    $$$$$:  115-block  5
+        1:  116:    assert(c6.get_autor()==c1.get_autor());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  116-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  116-block  1
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  116-block  2
+call    9 never executed
+        1:  116-block  3
+call   10 returned 1
+call   11 returned 1
+    $$$$$:  116-block  4
+call   12 never executed
+    $$$$$:  116-block  5
+        1:  117:    assert(c6.get_gen()==c1.get_gen());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  117-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  117-block  1
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  117-block  2
+call    9 never executed
+        1:  117-block  3
+call   10 returned 1
+call   11 returned 1
+    $$$$$:  117-block  4
+call   12 never executed
+    $$$$$:  117-block  5
+        1:  118:    assert(c6.get_an_ap()==c1.get_an_ap());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  118-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  118-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:  118-block  2
+call    8 never executed
+        -:  119:    try {
+        5:  120:        c6=serv.cautare("w","w");
+        1:  120-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  120-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  120-block  2
+call    8 returned 1
+branch  9 taken 0 (fallthrough)
+branch 10 taken 1 (throw)
+    $$$$$:  120-block  3
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+    $$$$$:  120-block  4
+call   14 never executed
+call   15 never executed
+call   16 never executed
+call   17 never executed
+call   18 never executed
+    $$$$$:  120-block  5
+call   19 never executed
+    $$$$$:  120-block  6
+        1:  120-block  7
+call   20 returned 1
+        1:  120-block  8
+        1:  120-block  9
+call   21 returned 1
+        1:  120-block 10
+        1:  120-block 11
+call   22 returned 1
+        1:  120-block 12
+        1:  120-block 13
+call   23 returned 1
+        1:  120-block 14
+    =====:  121:        assert(false);
+call    0 never executed
+        -:  122:    }
+        1:  123:    catch (ExceptieRepo&) {
+        1:  123-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  123-block  1
+call    2 returned 1
+        -:  124:        assert(true);
+        1:  125:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  126:
+        1:  127:    int rez[1000],k=0;
+        1:  128:    serv.filtrare_an_ap(1111,rez,k);
+        1:  128-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+    $$$$$:  128-block  1
+        1:  129:    assert(rez[1]==0);
+        1:  129-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  129-block  1
+call    2 never executed
+        1:  130:    k=0;
+        1:  131:    serv.filtrare_an_ap(4444,rez,k);
+        1:  131-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+    $$$$$:  131-block  1
+        1:  132:    assert(k==0);
+        1:  132-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  132-block  1
+call    2 never executed
+        1:  133:    k=0;
+        1:  134:    serv.filtrare_titlu("b",rez,k);
+        1:  134-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  134-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  134-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  134-block  3
+call    9 never executed
+    $$$$$:  134-block  4
+    $$$$$:  134-block  5
+call   10 never executed
+    $$$$$:  134-block  6
+        1:  135:    assert(rez[1]==2);
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  135-block  0
+call    2 never executed
+        1:  136:    k=0;
+        1:  137:    serv.filtrare_titlu("l",rez,k);
+        1:  137-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  137-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  137-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  137-block  3
+call    9 never executed
+    $$$$$:  137-block  4
+    $$$$$:  137-block  5
+call   10 never executed
+    $$$$$:  137-block  6
+        1:  138:    assert(k==0);
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  138-block  0
+call    2 never executed
+        -:  139:
+        1:  140:    serv.modificare("c","c","d",9999);
+        1:  140-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  140-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  140-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  140-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  140-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  140-block  5
+call   21 never executed
+    $$$$$:  140-block  6
+    $$$$$:  140-block  7
+call   22 never executed
+    $$$$$:  140-block  8
+    $$$$$:  140-block  9
+call   23 never executed
+    $$$$$:  140-block 10
+    $$$$$:  140-block 11
+call   24 never executed
+    $$$$$:  140-block 12
+    $$$$$:  140-block 13
+call   25 never executed
+    $$$$$:  140-block 14
+    $$$$$:  140-block 15
+call   26 never executed
+    $$$$$:  140-block 16
+    $$$$$:  140-block 17
+        1:  141:    assert(serv.get_all()[4].get_gen()=="d");
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  141-block  0
+call    3 returned 1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  141-block  1
+call    7 returned 1
+branch  8 taken 0 (fallthrough)
+branch  9 taken 1
+    $$$$$:  141-block  2
+call   10 never executed
+        1:  141-block  3
+call   11 returned 1
+        1:  142:    assert(serv.get_all()[4].get_an_ap()==9999);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  142-block  0
+call    3 returned 1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  142-block  1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1
+    $$$$$:  142-block  2
+call    9 never executed
+        -:  143:    try {
+        7:  144:        serv.modificare("w", "w", "w", 5555);
+        1:  144-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  144-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  144-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  144-block  3
+call   12 returned 1
+branch 13 taken 0 (fallthrough)
+branch 14 taken 1 (throw)
+    $$$$$:  144-block  4
+call   15 never executed
+call   16 never executed
+call   17 never executed
+call   18 never executed
+call   19 never executed
+call   20 never executed
+        1:  144-block  5
+call   21 returned 1
+        1:  144-block  6
+        1:  144-block  7
+call   22 returned 1
+        1:  144-block  8
+        1:  144-block  9
+call   23 returned 1
+        1:  144-block 10
+        1:  144-block 11
+call   24 returned 1
+        1:  144-block 12
+        1:  144-block 13
+call   25 returned 1
+        1:  144-block 14
+        1:  144-block 15
+call   26 returned 1
+        1:  144-block 16
+        1:  144-block 17
+    =====:  145:        assert(false);
+call    0 never executed
+        -:  146:    }
+        1:  147:    catch (ExceptieRepo&) {
+        1:  147-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  147-block  1
+call    2 returned 1
+        -:  148:        assert(true);
+        1:  149:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  150:
+        1:  151:    serv.sortare("titlu",rez);
+        1:  151-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  151-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  151-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  151-block  3
+call    9 never executed
+    $$$$$:  151-block  4
+    $$$$$:  151-block  5
+call   10 never executed
+    $$$$$:  151-block  6
+        1:  152:    assert(rez[0]==0);
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  152-block  0
+call    2 never executed
+        1:  153:    assert(rez[1]==2);
+        1:  153-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  153-block  1
+call    2 never executed
+        1:  154:    assert(rez[2]==4);
+        1:  154-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  154-block  1
+call    2 never executed
+        1:  155:    assert(rez[3]==3);
+        1:  155-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  155-block  1
+call    2 never executed
+        1:  156:    assert(rez[4]==1);
+        1:  156-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  156-block  1
+call    2 never executed
+        1:  157:    serv.sortare("autor",rez);
+        1:  157-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  157-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  157-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  157-block  3
+call    9 never executed
+    $$$$$:  157-block  4
+    $$$$$:  157-block  5
+call   10 never executed
+    $$$$$:  157-block  6
+        1:  158:    assert(rez[0]==0);
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  158-block  0
+call    2 never executed
+        1:  159:    assert(rez[1]==2);
+        1:  159-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  159-block  1
+call    2 never executed
+        1:  160:    assert(rez[2]==4);
+        1:  160-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  160-block  1
+call    2 never executed
+        1:  161:    assert(rez[3]==3);
+        1:  161-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  161-block  1
+call    2 never executed
+        1:  162:    assert(rez[4]==1);
+        1:  162-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  162-block  1
+call    2 never executed
+        1:  163:    serv.sortare("an aparitie si gen",rez);
+        1:  163-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  163-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  163-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  163-block  3
+call    9 never executed
+    $$$$$:  163-block  4
+    $$$$$:  163-block  5
+call   10 never executed
+    $$$$$:  163-block  6
+        1:  164:    assert(rez[0]==0);
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  164-block  0
+call    2 never executed
+        1:  165:    assert(rez[1]==2);
+        1:  165-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  165-block  1
+call    2 never executed
+        1:  166:    assert(rez[2]==3);
+        1:  166-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  166-block  1
+call    2 never executed
+        1:  167:    assert(rez[3]==4);
+        1:  167-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  167-block  1
+call    2 never executed
+        1:  168:    assert(rez[4]==1);
+        1:  168-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    $$$$$:  168-block  1
+call    2 never executed
+        1:  169:    serv.stergere(c1.get_titlu(), c1.get_autor());
+        1:  169-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  169-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  169-block  2
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  169-block  3
+call    9 returned 1
+call   10 returned 1
+    $$$$$:  169-block  4
+call   11 never executed
+    $$$$$:  169-block  5
+    $$$$$:  169-block  6
+call   12 never executed
+    $$$$$:  169-block  7
+        1:  170:    serv.stergere(c2.get_titlu(), c2.get_autor());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  170-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  170-block  1
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  170-block  2
+call    9 returned 1
+call   10 returned 1
+    $$$$$:  170-block  3
+call   11 never executed
+    $$$$$:  170-block  4
+    $$$$$:  170-block  5
+call   12 never executed
+    $$$$$:  170-block  6
+        1:  171:    serv.stergere(c3.get_titlu(), c3.get_autor());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  171-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  171-block  1
+call    6 returned 1
+branch  7 taken 1 (fallthrough)
+branch  8 taken 0 (throw)
+        1:  171-block  2
+call    9 returned 1
+call   10 returned 1
+    $$$$$:  171-block  3
+call   11 never executed
+    $$$$$:  171-block  4
+    $$$$$:  171-block  5
+call   12 never executed
+    $$$$$:  171-block  6
+        1:  172:    serv.stergere("y","y");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  172-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  172-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  172-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  172-block  3
+call   15 never executed
+    $$$$$:  172-block  4
+    $$$$$:  172-block  5
+call   16 never executed
+    $$$$$:  172-block  6
+    $$$$$:  172-block  7
+call   17 never executed
+    $$$$$:  172-block  8
+    $$$$$:  172-block  9
+call   18 never executed
+    $$$$$:  172-block 10
+        1:  173:    serv.stergere("z","z");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  173-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  173-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  173-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  173-block  3
+call   15 never executed
+    $$$$$:  173-block  4
+    $$$$$:  173-block  5
+call   16 never executed
+    $$$$$:  173-block  6
+    $$$$$:  173-block  7
+call   17 never executed
+    $$$$$:  173-block  8
+    $$$$$:  173-block  9
+call   18 never executed
+    $$$$$:  173-block 10
+        1:  174:    assert(serv.get_all().empty());
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  174-block  0
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:  174-block  1
+call    6 never executed
+        -:  175:    try {
+        3:  176:        serv.stergere(c3.get_titlu(), c3.get_autor());
+        1:  176-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  176-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  176-block  2
+call    6 returned 1
+branch  7 taken 0 (fallthrough)
+branch  8 taken 1 (throw)
+    $$$$$:  176-block  3
+call    9 never executed
+call   10 never executed
+        1:  176-block  4
+call   11 returned 1
+        1:  176-block  5
+        1:  176-block  6
+call   12 returned 1
+        1:  176-block  7
+    =====:  177:        assert(false);
+call    0 never executed
+        -:  178:    }
+        1:  179:    catch (ExceptieRepo&) {
+        1:  179-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  179-block  1
+call    2 returned 1
+        -:  180:        assert(true);
+        1:  181:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  182:}
+        1:  182-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+call    4 returned 1
+call    5 returned 1
+    $$$$$:  182-block  1
+call    6 never executed
+    $$$$$:  182-block  2
+call    7 never executed
+    $$$$$:  182-block  3
+call    8 never executed
+    $$$$$:  182-block  4
+call    9 never executed
+    $$$$$:  182-block  5
+call   10 never executed
+    $$$$$:  182-block  6
+call   11 never executed
+        -:  183:
+function _Z8test_cosv called 1 returned 100% blocks executed 47%
+        1:  184:void test_cos() {
+        1:  185:    Repo repo;
+        1:  185-block  0
+call    0 returned 1
+        1:  186:    Service serv{repo};
+call    0 returned 1
+        2:  187:    Carte c1{"a","a","a",1111};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  187-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  187-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  187-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:  187-block  3
+    $$$$$:  187-block  4
+    $$$$$:  187-block  5
+    $$$$$:  187-block  6
+    $$$$$:  187-block  7
+    $$$$$:  187-block  8
+        2:  188:    Carte c2{"b","b","b",2222};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  188-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  188-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  188-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:  188-block  3
+    $$$$$:  188-block  4
+    $$$$$:  188-block  5
+    $$$$$:  188-block  6
+    $$$$$:  188-block  7
+    $$$$$:  188-block  8
+        2:  189:    Carte c3{"c","c","c",1333};
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  189-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  189-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  189-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+    $$$$$:  189-block  3
+    $$$$$:  189-block  4
+    $$$$$:  189-block  5
+    $$$$$:  189-block  6
+    $$$$$:  189-block  7
+    $$$$$:  189-block  8
+        1:  190:    serv.adaugare("a","a","a",1111);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  190-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  190-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  190-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  190-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  190-block  4
+call   21 never executed
+    $$$$$:  190-block  5
+    $$$$$:  190-block  6
+call   22 never executed
+    $$$$$:  190-block  7
+    $$$$$:  190-block  8
+call   23 never executed
+    $$$$$:  190-block  9
+    $$$$$:  190-block 10
+call   24 never executed
+    $$$$$:  190-block 11
+    $$$$$:  190-block 12
+call   25 never executed
+    $$$$$:  190-block 13
+    $$$$$:  190-block 14
+call   26 never executed
+    $$$$$:  190-block 15
+    $$$$$:  190-block 16
+        1:  191:    serv.adaugare("z","z","z",9999);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  191-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  191-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  191-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  191-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  191-block  4
+call   21 never executed
+    $$$$$:  191-block  5
+    $$$$$:  191-block  6
+call   22 never executed
+    $$$$$:  191-block  7
+    $$$$$:  191-block  8
+call   23 never executed
+    $$$$$:  191-block  9
+    $$$$$:  191-block 10
+call   24 never executed
+    $$$$$:  191-block 11
+    $$$$$:  191-block 12
+call   25 never executed
+    $$$$$:  191-block 13
+    $$$$$:  191-block 14
+call   26 never executed
+    $$$$$:  191-block 15
+    $$$$$:  191-block 16
+        1:  192:    serv.adaugare("b","b","b",2222);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  192-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  192-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  192-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  192-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  192-block  4
+call   21 never executed
+    $$$$$:  192-block  5
+    $$$$$:  192-block  6
+call   22 never executed
+    $$$$$:  192-block  7
+    $$$$$:  192-block  8
+call   23 never executed
+    $$$$$:  192-block  9
+    $$$$$:  192-block 10
+call   24 never executed
+    $$$$$:  192-block 11
+    $$$$$:  192-block 12
+call   25 never executed
+    $$$$$:  192-block 13
+    $$$$$:  192-block 14
+call   26 never executed
+    $$$$$:  192-block 15
+    $$$$$:  192-block 16
+        1:  193:    serv.adaugare("y","y","y",8888);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  193-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  193-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  193-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  193-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  193-block  4
+call   21 never executed
+    $$$$$:  193-block  5
+    $$$$$:  193-block  6
+call   22 never executed
+    $$$$$:  193-block  7
+    $$$$$:  193-block  8
+call   23 never executed
+    $$$$$:  193-block  9
+    $$$$$:  193-block 10
+call   24 never executed
+    $$$$$:  193-block 11
+    $$$$$:  193-block 12
+call   25 never executed
+    $$$$$:  193-block 13
+    $$$$$:  193-block 14
+call   26 never executed
+    $$$$$:  193-block 15
+    $$$$$:  193-block 16
+        1:  194:    serv.adaugare("c","c","c",3333);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  194-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  194-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  194-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  194-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  194-block  4
+call   21 never executed
+    $$$$$:  194-block  5
+    $$$$$:  194-block  6
+call   22 never executed
+    $$$$$:  194-block  7
+    $$$$$:  194-block  8
+call   23 never executed
+    $$$$$:  194-block  9
+    $$$$$:  194-block 10
+call   24 never executed
+    $$$$$:  194-block 11
+    $$$$$:  194-block 12
+call   25 never executed
+    $$$$$:  194-block 13
+    $$$$$:  194-block 14
+call   26 never executed
+    $$$$$:  194-block 15
+    $$$$$:  194-block 16
+       1*:  195:    assert(serv.get_all().size()==5);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  195-block  0
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:  195-block  1
+call    6 never executed
+        -:  196:
+        -:  197:    try {
+        1:  198:        serv.export_cos("test_empty.csv");
+        1:  198-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  198-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  198-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  198-block  3
+call    9 never executed
+    $$$$$:  198-block  4
+    $$$$$:  198-block  5
+call   10 never executed
+    $$$$$:  198-block  6
+        1:  199:        std::ifstream fin("test_empty.csv");
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:  200:        assert(fin.is_open());
+        1:  200-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  200-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    %%%%%:  200-block  2
+call    5 never executed
+        1:  201:        std::string line;
+        1:  201-block  0
+call    0 returned 1
+       1*:  202:        assert(!std::getline(fin, line)); // File should be empty
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  202-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  202-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    %%%%%:  202-block  2
+call    8 never executed
+        1:  203:        fin.close();
+        1:  203-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  204:    } catch (ExceptieRepo&) {
+        1:  204-block  0
+call    0 returned 1
+call    1 returned 1
+    $$$$$:  204-block  1
+call    2 never executed
+    $$$$$:  204-block  2
+call    3 never executed
+    $$$$$:  204-block  3
+branch  4 never executed
+branch  5 never executed
+    $$$$$:  204-block  4
+call    6 never executed
+    =====:  205:        assert(false);
+call    0 never executed
+        -:  206:    }
+        -:  207:
+        1:  208:    serv.generare_cos(3);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+    $$$$$:  208-block  0
+       1*:  209:    assert(serv.get_cos().size()==3);
+        1:  209-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  209-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:  209-block  2
+call    6 never executed
+        1:  209-block  3
+call    7 returned 1
+        1:  210:    serv.generare_cos(10);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+    $$$$$:  210-block  0
+       1*:  211:    assert(serv.get_cos().size()==5);
+        1:  211-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  211-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:  211-block  2
+call    6 never executed
+        1:  211-block  3
+call    7 returned 1
+        1:  212:    serv.golire_cos();
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+       1*:  213:    assert(serv.get_cos().empty());
+        1:  213-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  213-block  1
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    %%%%%:  213-block  2
+call    6 never executed
+        1:  213-block  3
+call    7 returned 1
+        -:  214:    try {
+       7*:  215:        serv.adaugare_cos("l","l","l",1111);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  215-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  215-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  215-block  2
+call   12 returned 1
+branch 13 taken 0 (fallthrough)
+branch 14 taken 1 (throw)
+    %%%%%:  215-block  3
+call   15 never executed
+call   16 never executed
+call   17 never executed
+call   18 never executed
+call   19 never executed
+call   20 never executed
+        1:  215-block  4
+call   21 returned 1
+        1:  215-block  5
+        1:  215-block  6
+call   22 returned 1
+        1:  215-block  7
+        1:  215-block  8
+call   23 returned 1
+        1:  215-block  9
+        1:  215-block 10
+call   24 returned 1
+        1:  215-block 11
+        1:  215-block 12
+call   25 returned 1
+        1:  215-block 13
+        1:  215-block 14
+call   26 returned 1
+        1:  215-block 15
+        1:  215-block 16
+    #####:  216:        assert(false);
+call    0 never executed
+        1:  217:    }catch (ExceptieRepo&) {
+        1:  217-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+        1:  217-block  1
+call    2 returned 1
+        -:  218:        assert(true);
+        1:  219:    }
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  220:    serv.adaugare_cos("c","c","c",3333);
+        1:  220-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  220-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  220-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  220-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  220-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  220-block  5
+call   21 never executed
+    $$$$$:  220-block  6
+    $$$$$:  220-block  7
+call   22 never executed
+    $$$$$:  220-block  8
+    $$$$$:  220-block  9
+call   23 never executed
+    $$$$$:  220-block 10
+    $$$$$:  220-block 11
+call   24 never executed
+    $$$$$:  220-block 12
+    $$$$$:  220-block 13
+call   25 never executed
+    $$$$$:  220-block 14
+    $$$$$:  220-block 15
+call   26 never executed
+    $$$$$:  220-block 16
+    $$$$$:  220-block 17
+        1:  221:    assert(serv.get_cos().size()==1);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  221-block  0
+call    3 returned 1
+branch  4 taken 0 (fallthrough)
+branch  5 taken 1
+    $$$$$:  221-block  1
+call    6 never executed
+        1:  221-block  2
+call    7 returned 1
+        -:  222:
+        -:  223:    try {
+        1:  224:        serv.export_cos("test_one.csv");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  224-block  0
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  224-block  1
+call    7 returned 1
+call    8 returned 1
+    $$$$$:  224-block  2
+call    9 never executed
+    $$$$$:  224-block  3
+    $$$$$:  224-block  4
+call   10 never executed
+    $$$$$:  224-block  5
+        1:  225:        std::ifstream fin("test_one.csv");
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  226:        assert(fin.is_open());
+        1:  226-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  226-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 1
+    $$$$$:  226-block  2
+call    5 never executed
+        1:  227:        std::string line;
+        1:  227-block  0
+call    0 returned 1
+        1:  228:        assert(std::getline(fin, line));
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  228-block  0
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  228-block  1
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:  228-block  2
+call    8 never executed
+        1:  229:        assert(line == "c,c,c,3333");
+        1:  229-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    $$$$$:  229-block  1
+call    3 never executed
+        1:  230:        assert(!std::getline(fin, line)); // Only one line
+        1:  230-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  230-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:  230-block  2
+branch  6 taken 0 (fallthrough)
+branch  7 taken 1
+    $$$$$:  230-block  3
+call    8 never executed
+        1:  231:        fin.close();
+        1:  231-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  232:    }catch (ExceptieRepo&) {
+        1:  232-block  0
+call    0 returned 1
+call    1 returned 1
+    $$$$$:  232-block  1
+call    2 never executed
+    $$$$$:  232-block  2
+call    3 never executed
+    $$$$$:  232-block  3
+branch  4 never executed
+branch  5 never executed
+    $$$$$:  232-block  4
+call    6 never executed
+    =====:  233:        assert(false);
+call    0 never executed
+        -:  234:    }
+        -:  235:
+        1:  236:    serv.golire_cos();
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  237:    serv.stergere("a","a");
+        1:  237-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  237-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  237-block  2
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  237-block  3
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  237-block  4
+call   15 never executed
+    $$$$$:  237-block  5
+    $$$$$:  237-block  6
+call   16 never executed
+    $$$$$:  237-block  7
+    $$$$$:  237-block  8
+call   17 never executed
+    $$$$$:  237-block  9
+    $$$$$:  237-block 10
+call   18 never executed
+    $$$$$:  237-block 11
+        1:  238:    serv.stergere("b","b");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  238-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  238-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  238-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  238-block  3
+call   15 never executed
+    $$$$$:  238-block  4
+    $$$$$:  238-block  5
+call   16 never executed
+    $$$$$:  238-block  6
+    $$$$$:  238-block  7
+call   17 never executed
+    $$$$$:  238-block  8
+    $$$$$:  238-block  9
+call   18 never executed
+    $$$$$:  238-block 10
+        1:  239:    serv.stergere("c","c");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  239-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  239-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  239-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  239-block  3
+call   15 never executed
+    $$$$$:  239-block  4
+    $$$$$:  239-block  5
+call   16 never executed
+    $$$$$:  239-block  6
+    $$$$$:  239-block  7
+call   17 never executed
+    $$$$$:  239-block  8
+    $$$$$:  239-block  9
+call   18 never executed
+    $$$$$:  239-block 10
+        1:  240:    serv.stergere("z","z");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  240-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  240-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  240-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  240-block  3
+call   15 never executed
+    $$$$$:  240-block  4
+    $$$$$:  240-block  5
+call   16 never executed
+    $$$$$:  240-block  6
+    $$$$$:  240-block  7
+call   17 never executed
+    $$$$$:  240-block  8
+    $$$$$:  240-block  9
+call   18 never executed
+    $$$$$:  240-block 10
+        1:  241:    serv.stergere("y","y");
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  241-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  241-block  1
+call    8 returned 1
+branch  9 taken 1 (fallthrough)
+branch 10 taken 0 (throw)
+        1:  241-block  2
+call   11 returned 1
+call   12 returned 1
+call   13 returned 1
+call   14 returned 1
+    $$$$$:  241-block  3
+call   15 never executed
+    $$$$$:  241-block  4
+    $$$$$:  241-block  5
+call   16 never executed
+    $$$$$:  241-block  6
+    $$$$$:  241-block  7
+call   17 never executed
+    $$$$$:  241-block  8
+    $$$$$:  241-block  9
+call   18 never executed
+    $$$$$:  241-block 10
+        1:  242:}
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+call    3 returned 1
+call    4 returned 1
+    $$$$$:  242-block  0
+call    5 never executed
+    $$$$$:  242-block  1
+call    6 never executed
+    $$$$$:  242-block  2
+call    7 never executed
+    $$$$$:  242-block  3
+call    8 never executed
+    $$$$$:  242-block  4
+call    9 never executed
+        -:  243:
+function _Z5testev called 1 returned 100% blocks executed 100%
+        1:  244:void teste() {
+        1:  245:    test_repo();
+        1:  245-block  0
+call    0 returned 1
+        1:  246:    test_serv();
+call    0 returned 1
+        1:  247:    test_cos();
+call    0 returned 1
+        1:  248:}

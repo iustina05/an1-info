@@ -1,0 +1,82 @@
+#ifndef REPOSITORY_H
+#define REPOSITORY_H
+
+#include<vector>
+#include<string>
+
+#include "Biblioteca.h"
+#include "Lista.h"
+
+using std::vector;
+using std::ostream;
+
+class Repo{
+private:
+    VectorDinamic<Carte> carti;
+    bool exista(const Carte& carte);
+
+public:
+    Repo()=default;
+    Repo(const Repo& r)=delete;
+    void adaugare(const Carte& c);
+    /*
+    Adauga o carte la lista cartilor
+    param c: cartea care va fi adaugata, de tip Carte
+    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor
+    */
+
+    void stergere(const string& titlu, const string& autor);
+    /*
+    Sterge o carte din lista cartilor
+    param titlu: titlul cartii de tip string
+    param autor: autorul cartii de tip string
+    return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor
+    */
+
+    void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+    /*
+    Modifica o carte din lista cartilor
+    param titlu: titlul cartii de tip string
+    param autor: autorul cartii de tip string
+    param gen: noul gen al cartii de tip string
+    param an_ap: noul an al aparitiei cartii de tip int
+    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+    */
+
+    const Carte& cautare(const string& titlu, const string& autor);
+    /*
+    Cauta o carte in lista cartilor
+    param titlu: titlul cartii de tip string
+    param autor: autorul cartii de tip string
+    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+    */
+
+    int cautare_poz(const string& titlu, const string& autor)const;
+    /*
+    Returneaa pozitia unei carti din lista cartilor
+    param titlu: titlul cartii de tip string
+    param autor: autorul cartii de tip string
+    return: pozitia cartii i lista cartilor daca aceasta exista, -1 altfel
+    */
+
+    const VectorDinamic<Carte>&get_all() const noexcept;
+    /*
+   Returneaza lista cartilor
+   return: lista cartilor
+   */
+    ~Repo()=default;
+};
+
+class ExceptieRepo {
+    string mesajEroare;
+
+public:
+    ExceptieRepo(string mesaj) :mesajEroare{ mesaj } {}
+    friend ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+    string getMesaj() { return this->mesajEroare; }
+    ~ExceptieRepo()=default;
+};
+
+ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+
+#endif //REPOSITORY_H

@@ -1,0 +1,1236 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/UI.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/UI.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/UI.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "UI.h"
+        -:    2:#include <iostream>
+        -:    3:#include "Service.h"
+        -:    4:#include "Disciplina.h"
+        -:    5:#include "Undo.h"
+        -:    6:#include <stdexcept>
+        -:    7:#include <string>
+        -:    8:#include <algorithm> // Pentru std::sort, std::copy_if
+        -:    9:
+function _ZN2UI5startEv called 1 returned 100% blocks executed 20%
+        1:   10:void UI::start() {
+        1:   10-block  0
+        -:   11:    while (true) {
+        1:   12:        meniuPrincipal();
+        1:   12-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   13:        std::string opt;
+        1:   13-block  0
+call    0 returned 1
+        1:   14:        std::getline(std::cin, opt);
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   15:        if (opt == "0") break;
+        1:   15-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   15-block  1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0
+        1:   15-block  2
+        -:   16:        try {
+    #####:   17:                 if (opt == "1") adaugaDisciplina();
+    %%%%%:   17-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   17-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   17-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   18:            else if (opt == "2") stergeDisciplina();
+    %%%%%:   18-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   18-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   18-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   19:            else if (opt == "3") modificaDisciplina();
+    %%%%%:   19-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   19-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   19-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   20:            else if (opt == "4") cautaDisciplina();
+    %%%%%:   20-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   20-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   20-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   21:            else if (opt == "5") filtrare();
+    %%%%%:   21-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   21-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   21-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   22:            else if (opt == "6") sortare();
+    %%%%%:   22-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   22-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   22-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   23:            else if (opt == "7") afiseazaToate();
+    %%%%%:   23-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   23-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   23-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   24:            else if (opt == "8") meniuContract();
+    %%%%%:   24-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   24-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   24-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   25:            else if (opt == "9") undo();
+    %%%%%:   25-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   25-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   25-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+        -:   26:
+    #####:   27:            else std::cout << "Optiune invalida!\n";
+    %%%%%:   27-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   28:        }
+    =====:   29:        catch (const std::exception& ex) {
+    $$$$$:   29-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   29-block  1
+call    2 never executed
+    =====:   30:            std::cout << "Eroare: " << ex.what() << "\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   30-block  0
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   30-block  1
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    =====:   31:        }
+    $$$$$:   31-block  0
+call    0 never executed
+    $$$$$:   31-block  1
+call    1 never executed
+       1*:   32:    }
+    %%%%%:   32-block  0
+        1:   32-block  1
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    %%%%%:   32-block  2
+    $$$$$:   32-block  3
+call    3 never executed
+        1:   33:}
+        1:   33-block  0
+        -:   34:
+        -:   35:// --------------- Meniuri ---------------
+function _ZN2UI14meniuPrincipalEv called 1 returned 100% blocks executed 100%
+        1:   36:void UI::meniuPrincipal() {
+        1:   37:    std::cout << "\n=== Meniu Principal ===\n";
+        1:   37-block  0
+call    0 returned 1
+        -:   38:    std::cout << "1. Adauga disciplina\n2. Sterge disciplina\n3. Modifica disciplina\n"
+        -:   39:              << "4. Cauta disciplina\n5. Filtrare\n6. Sortare\n7. Afiseaza toate\n"
+        1:   40:              << "8. Meniu Contract Studii\n9. UNDO\n0. Iesire\nOptiune: ";
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+        1:   41:}
+        -:   42:
+function _ZN2UI13meniuContractEv called 0 returned 0% blocks executed 0%
+    #####:   43:void UI::meniuContract() {
+    %%%%%:   43-block  0
+        -:   44:    while (true) {
+    #####:   45:        std::cout << "\n--- Meniu Contract Studii ---\n";
+    %%%%%:   45-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   46:        std::cout << "1. Goleste contract\n2. Adauga in contract\n3. Genereaza contract\n"
+    #####:   47:                  << "4. Export contract\n5. Afiseaza contract\n0. Inapoi\nOptiune: ";
+    %%%%%:   47-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   47-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   48:        std::string opt;
+    %%%%%:   48-block  0
+call    0 never executed
+    #####:   49:        std::getline(std::cin, opt);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   50:        if (opt == "0") break;
+    %%%%%:   50-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   50-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   50-block  2
+        -:   51:        try {
+    #####:   52:                 if (opt == "1") contractGoleste();
+    %%%%%:   52-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   52-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   52-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   53:            else if (opt == "2") contractAdauga();
+    %%%%%:   53-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   53-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   53-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   54:            else if (opt == "3") contractGenereaza();
+    %%%%%:   54-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   54-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   54-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   55:            else if (opt == "4") contractExport();
+    %%%%%:   55-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   55-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   55-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   56:            else if (opt == "5") contractAfiseaza();
+    %%%%%:   56-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   56-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:   56-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    #####:   57:            else std::cout << "Optiune invalida!\n";
+    %%%%%:   57-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   58:        }
+    =====:   59:        catch (const std::exception& ex) {
+    $$$$$:   59-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   59-block  1
+call    2 never executed
+    =====:   60:            std::cout << "Eroare: " << ex.what() << "\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:   60-block  0
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:   60-block  1
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    =====:   61:        }
+    $$$$$:   61-block  0
+call    0 never executed
+    $$$$$:   61-block  1
+call    1 never executed
+    #####:   62:    }
+    %%%%%:   62-block  0
+    %%%%%:   62-block  1
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    %%%%%:   62-block  2
+    $$$$$:   62-block  3
+call    3 never executed
+    #####:   63:}
+    %%%%%:   63-block  0
+        -:   64:
+        -:   65:// --------------- Operatii discipline ---------------
+function _ZN2UI16adaugaDisciplinaEv called 0 returned 0% blocks executed 0%
+    #####:   66:void UI::adaugaDisciplina() {
+    #####:   67:    std::string den, tip, cadru;
+    %%%%%:   67-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+        -:   68:    int ore;
+    #####:   69:    std::cout << "Denumire: "; std::getline(std::cin, den);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   69-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   70:    std::cout << "Tip: ";      std::getline(std::cin, tip);
+    %%%%%:   70-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   70-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   71:    std::cout << "Cadru: ";    std::getline(std::cin, cadru);
+    %%%%%:   71-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   71-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   72:    std::cout << "Ore: ";      std::cin >> ore; std::cin.ignore();
+    %%%%%:   72-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   72-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   72-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    #####:   73:    srv.adaugaDisciplina(den, ore, tip, cadru); // Ordinea corectă a parametrilor
+    %%%%%:   73-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   74:    std::cout << "Disciplina adaugata!\n";
+    %%%%%:   74-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   75:}
+    %%%%%:   75-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:   75-block  1
+call    3 never executed
+    $$$$$:   75-block  2
+call    4 never executed
+    $$$$$:   75-block  3
+call    5 never executed
+        -:   76:
+function _ZN2UI16stergeDisciplinaEv called 0 returned 0% blocks executed 0%
+    #####:   77:void UI::stergeDisciplina() {
+    #####:   78:    std::string den;
+    %%%%%:   78-block  0
+call    0 never executed
+    #####:   79:    std::cout << "Denumire: "; std::getline(std::cin, den);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   79-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   80:    srv.stergeDisciplina(den);
+    %%%%%:   80-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   81:    std::cout << "Disciplina stearsa!\n";
+    %%%%%:   81-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   82:}
+    %%%%%:   82-block  0
+call    0 never executed
+    $$$$$:   82-block  1
+call    1 never executed
+        -:   83:
+function _ZN2UI18modificaDisciplinaEv called 0 returned 0% blocks executed 0%
+    #####:   84:void UI::modificaDisciplina() {
+    #####:   85:    std::string denVeche, denNoua, tipNou, cadruNou;
+    %%%%%:   85-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+        -:   86:    int oreNou;
+    #####:   87:    std::cout << "Denumire veche: "; std::getline(std::cin, denVeche);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   87-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   88:    std::cout << "Denumire noua: ";  std::getline(std::cin, denNoua);
+    %%%%%:   88-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   88-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   89:    std::cout << "Tip nou: ";        std::getline(std::cin, tipNou);
+    %%%%%:   89-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   89-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   90:    std::cout << "Cadru nou: ";      std::getline(std::cin, cadruNou);
+    %%%%%:   90-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   90-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   91:    std::cout << "Ore noi: ";        std::cin >> oreNou; std::cin.ignore();
+    %%%%%:   91-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   91-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   91-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    #####:   92:    srv.modificaDisciplina(denVeche, denNoua, oreNou, tipNou, cadruNou); // Parametrii corecti
+    %%%%%:   92-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   93:    std::cout << "Disciplina modificata!\n";
+    %%%%%:   93-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   94:}
+    %%%%%:   94-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+    $$$$$:   94-block  1
+call    4 never executed
+    $$$$$:   94-block  2
+call    5 never executed
+    $$$$$:   94-block  3
+call    6 never executed
+    $$$$$:   94-block  4
+call    7 never executed
+        -:   95:
+function _ZN2UI15cautaDisciplinaEv called 0 returned 0% blocks executed 0%
+    #####:   96:void UI::cautaDisciplina() {
+    #####:   97:    std::string den;
+    %%%%%:   97-block  0
+call    0 never executed
+    #####:   98:    std::cout << "Denumire: "; std::getline(std::cin, den);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   98-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:   99:    const auto& d = srv.cauta(den); // Presupunem că există o funcție Service::cauta()
+    %%%%%:   99-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  100:    std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+    %%%%%:  100-block  0
+call    0 never executed
+    #####:  101:              << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  101-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  101-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  101-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  101-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  101-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  101-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  101-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+    #####:  102:}
+    %%%%%:  102-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:  102-block  1
+call    2 never executed
+    $$$$$:  102-block  2
+call    3 never executed
+        -:  103:// --------------- Undo ---------------
+function _ZN2UI4undoEv called 0 returned 0% blocks executed 0%
+    #####:  104:void UI::undo() {
+        -:  105:    try {
+    #####:  106:        srv.undo();
+    %%%%%:  106-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  107:        std::cout << "Undo realizat cu succes!\n";
+    %%%%%:  107-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  108:    }
+    =====:  109:    catch (const std::exception& ex) {
+    $$$$$:  109-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:  109-block  1
+call    2 never executed
+    =====:  110:        std::cout << "Eroare la undo: " << ex.what() << "\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:  110-block  0
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    $$$$$:  110-block  1
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    =====:  111:    }
+    $$$$$:  111-block  0
+call    0 never executed
+    $$$$$:  111-block  1
+call    1 never executed
+    #####:  112:}
+    %%%%%:  112-block  0
+        -:  113:
+        -:  114:// --------------- Filtrare și sortare ---------------
+function _ZN2UI8filtrareEv called 0 returned 0% blocks executed 0%
+    #####:  115:void UI::filtrare() {
+    #####:  116:    std::string criteriu;
+    %%%%%:  116-block  0
+call    0 never executed
+    #####:  117:    std::cout << "Filtrare dupa (cadru/ore): ";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  118:    std::getline(std::cin, criteriu);
+    %%%%%:  118-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  119:
+    #####:  120:    if (criteriu == "cadru") {
+    %%%%%:  120-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  120-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  121:        std::string cadru;
+    %%%%%:  121-block  0
+call    0 never executed
+    #####:  122:        std::cout << "Cadru didactic: ";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  123:        std::getline(std::cin, cadru);
+    %%%%%:  123-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  124:        const auto& filtered = srv.filtreazaDupaCadruDidactic(cadru); // Folosește algoritmul corect
+    %%%%%:  124-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  125:        for (const auto& d : filtered) {
+    %%%%%:  125-block  0
+call    0 never executed
+call    1 never executed
+    %%%%%:  125-block  1
+call    2 never executed
+    %%%%%:  125-block  2
+call    3 never executed
+    %%%%%:  125-block  3
+call    4 never executed
+branch  5 never executed
+branch  6 never executed (fallthrough)
+    #####:  126:            std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+call    0 never executed
+    #####:  127:                      << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  127-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  127-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  127-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  127-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  127-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  127-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  127-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+        -:  128:        }
+    #####:  129:    }
+    %%%%%:  129-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:  129-block  1
+call    2 never executed
+    $$$$$:  129-block  2
+call    3 never executed
+    #####:  130:    else if (criteriu == "ore") {
+    %%%%%:  130-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  130-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+        -:  131:        int ore;
+    #####:  132:        std::cout << "Ore minim: ";
+    %%%%%:  132-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  133:        std::cin >> ore;
+    %%%%%:  133-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  134:        std::cin.ignore();
+    %%%%%:  134-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  135:        const auto& filtered = srv.filtreazaDupaOre(ore); // Folosește algoritmul corect
+    %%%%%:  135-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  136:        for (const auto& d : filtered) {
+    %%%%%:  136-block  0
+call    0 never executed
+call    1 never executed
+    %%%%%:  136-block  1
+call    2 never executed
+    %%%%%:  136-block  2
+call    3 never executed
+    %%%%%:  136-block  3
+call    4 never executed
+branch  5 never executed
+branch  6 never executed (fallthrough)
+    #####:  137:            std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+call    0 never executed
+    #####:  138:                      << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  138-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  138-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  138-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  138-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  138-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  138-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  138-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+        -:  139:        }
+    #####:  140:    }
+    %%%%%:  140-block  0
+call    0 never executed
+    $$$$$:  140-block  1
+call    1 never executed
+        -:  141:    else {
+    #####:  142:        std::cout << "Criteriu invalid!\n";
+    %%%%%:  142-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  143:    }
+    #####:  144:}
+    %%%%%:  144-block  0
+call    0 never executed
+    $$$$$:  144-block  1
+call    1 never executed
+        -:  145:
+function _ZN2UI7sortareEv called 0 returned 0% blocks executed 0%
+    #####:  146:void UI::sortare() {
+    #####:  147:    std::string criteriu;
+    %%%%%:  147-block  0
+call    0 never executed
+    #####:  148:    std::cout << "Sortare dupa (denumire/ore): ";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  149:    std::getline(std::cin, criteriu);
+    %%%%%:  149-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  150:
+    #####:  151:    std::vector<Disciplina> sorted;
+    #####:  152:    if (criteriu == "denumire") {
+    %%%%%:  152-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  152-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  153:        sorted = srv.sorteazaDupaDenumire(); // Folosește std::sort
+    %%%%%:  153-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  153-block  1
+call    3 never executed
+call    4 never executed
+    $$$$$:  153-block  2
+        -:  154:    }
+    #####:  155:    else if (criteriu == "ore") {
+    %%%%%:  155-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  155-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  156:        sorted = srv.sorteazaDupaOre(); // Folosește std::sort
+    %%%%%:  156-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  156-block  1
+call    3 never executed
+call    4 never executed
+    $$$$$:  156-block  2
+        -:  157:    }
+        -:  158:    else {
+    #####:  159:        std::cout << "Criteriu invalid!\n";
+    %%%%%:  159-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  160:        return;
+    %%%%%:  160-block  0
+        -:  161:    }
+        -:  162:
+    #####:  163:    for (const auto& d : sorted) {
+    %%%%%:  163-block  0
+call    0 never executed
+call    1 never executed
+    %%%%%:  163-block  1
+call    2 never executed
+    %%%%%:  163-block  2
+call    3 never executed
+    %%%%%:  163-block  3
+call    4 never executed
+branch  5 never executed
+branch  6 never executed (fallthrough)
+    #####:  164:        std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+call    0 never executed
+    #####:  165:                  << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  165-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  165-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  165-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  165-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  165-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  165-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  165-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+        -:  166:    }
+    #####:  167:}
+    %%%%%:  167-block  0
+    %%%%%:  167-block  1
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    %%%%%:  167-block  2
+    %%%%%:  167-block  3
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed
+    $$$$$:  167-block  4
+call    6 never executed
+    $$$$$:  167-block  5
+call    7 never executed
+        -:  168:
+        -:  169:// --------------- Contract studii ---------------
+function _ZN2UI15contractGolesteEv called 0 returned 0% blocks executed 0%
+    #####:  170:void UI::contractGoleste() {
+    #####:  171:    srv.golesteContract();
+    %%%%%:  171-block  0
+call    0 never executed
+    #####:  172:    std::cout << "Contract golit. Total: " << srv.numarDisciplineContract() << " discipline\n"; // Nume corect
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+    #####:  173:}
+        -:  174:
+function _ZN2UI14contractAdaugaEv called 0 returned 0% blocks executed 0%
+    #####:  175:void UI::contractAdauga() {
+    #####:  176:    std::string den;
+    %%%%%:  176-block  0
+call    0 never executed
+    #####:  177:    std::cout << "Denumire: "; std::getline(std::cin, den);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  177-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  178:    srv.adaugaInContract(den);
+    %%%%%:  178-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  179:    std::cout << "Adaugat in contract. Total: " << srv.numarDisciplineContract() << " discipline\n"; // Nume corect
+    %%%%%:  179-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  179-block  1
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    %%%%%:  179-block  2
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    #####:  180:}
+    %%%%%:  180-block  0
+call    0 never executed
+    $$$$$:  180-block  1
+call    1 never executed
+        -:  181:
+function _ZN2UI17contractGenereazaEv called 0 returned 0% blocks executed 0%
+    #####:  182:void UI::contractGenereaza() {
+        -:  183:    int nr;
+    #####:  184:    std::cout << "Numar discipline: ";
+    %%%%%:  184-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  185:    std::cin >> nr;
+    %%%%%:  185-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  186:    std::cin.ignore();
+    %%%%%:  186-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  187:    srv.genereazaContract(nr);
+    %%%%%:  187-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  188:    std::cout << "Contract generat. Total: " << srv.numarDisciplineContract() << " discipline\n";
+    %%%%%:  188-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  188-block  1
+call    3 never executed
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    %%%%%:  188-block  2
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    #####:  189:}
+    %%%%%:  189-block  0
+        -:  190:
+function _ZN2UI14contractExportEv called 0 returned 0% blocks executed 0%
+    #####:  191:void UI::contractExport() {
+    #####:  192:    std::string fisier, format;
+    %%%%%:  192-block  0
+call    0 never executed
+call    1 never executed
+    #####:  193:    std::cout << "Nume fisier: "; std::getline(std::cin, fisier);
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  193-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  194:    std::cout << "Format (csv/html): "; std::getline(std::cin, format);
+    %%%%%:  194-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  194-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+        -:  195:
+    #####:  196:    if (format == "csv") {
+    %%%%%:  196-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  196-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  197:        srv.exportaContractCSV(fisier);
+    %%%%%:  197-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  198:    }
+    #####:  199:    else if (format == "html") {
+    %%%%%:  199-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  199-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  200:        srv.exportaContractHTML(fisier);
+    %%%%%:  200-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  201:    }
+        -:  202:    else {
+    #####:  203:        std::cout << "Format invalid!\n";
+    %%%%%:  203-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  204:    }
+    #####:  205:    std::cout << "Export realizat cu succes!\n";
+    %%%%%:  205-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  206:}
+    %%%%%:  206-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:  206-block  1
+call    2 never executed
+    $$$$$:  206-block  2
+call    3 never executed
+        -:  207:
+function _ZN2UI16contractAfiseazaEv called 0 returned 0% blocks executed 0%
+    #####:  208:void UI::contractAfiseaza() {
+    #####:  209:    const auto& contract = srv.getContract();
+    %%%%%:  209-block  0
+call    0 never executed
+    #####:  210:    for (const auto& d : contract) {
+call    0 never executed
+call    1 never executed
+    %%%%%:  210-block  0
+call    2 never executed
+    %%%%%:  210-block  1
+call    3 never executed
+    %%%%%:  210-block  2
+call    4 never executed
+branch  5 never executed
+branch  6 never executed (fallthrough)
+    #####:  211:        std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+call    0 never executed
+    #####:  212:                  << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  212-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  212-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  212-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  212-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  212-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  212-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  212-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+        -:  213:    }
+    #####:  214:    std::cout << "Total: " << srv.numarDisciplineContract() << " discipline\n";
+    %%%%%:  214-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+    #####:  215:}
+        -:  216:
+        -:  217:// --------------- Afisare generala ---------------
+function _ZN2UI13afiseazaToateEv called 0 returned 0% blocks executed 0%
+    #####:  218:void UI::afiseazaToate() {
+    #####:  219:    const auto& all = srv.getAll();
+    %%%%%:  219-block  0
+call    0 never executed
+    #####:  220:    for (const auto& d : all) {
+call    0 never executed
+call    1 never executed
+    %%%%%:  220-block  0
+call    2 never executed
+    %%%%%:  220-block  1
+call    3 never executed
+    %%%%%:  220-block  2
+call    4 never executed
+branch  5 never executed
+branch  6 never executed (fallthrough)
+    #####:  221:        std::cout << d.getDenumire() << " | " << d.getTip() << " | "
+call    0 never executed
+    #####:  222:                  << d.getCadruDidactic() << " | " << d.getOrePeSaptamana() << " ore\n";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  222-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  222-block  1
+call    6 never executed
+call    7 never executed
+branch  8 never executed (fallthrough)
+branch  9 never executed (throw)
+    %%%%%:  222-block  2
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  222-block  3
+call   13 never executed
+call   14 never executed
+branch 15 never executed (fallthrough)
+branch 16 never executed (throw)
+    %%%%%:  222-block  4
+call   17 never executed
+branch 18 never executed (fallthrough)
+branch 19 never executed (throw)
+    %%%%%:  222-block  5
+call   20 never executed
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  222-block  6
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+        -:  223:    }
+    #####:  224:}
+    %%%%%:  224-block  0

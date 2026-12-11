@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/LAB3.dir/p1.cpp.o -o LAB3 

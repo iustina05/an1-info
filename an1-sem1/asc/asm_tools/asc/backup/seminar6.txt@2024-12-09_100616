@@ -1,0 +1,55 @@
+        Programarea multi modul ASM +ASM
+        
+    Ori jump ori call 
+    CALL nume_proc 
+         eticheta
+    segment code
+    start:
+    .
+    .
+    .
+    call f1
+    .
+    .
+    .
+    call f2
+    .
+    .
+    .
+    push dword 0
+    call [exit]
+   
+   f1 :
+   .
+   .
+   .
+   ret
+   f2:
+   .
+   .
+   .
+   ret 
+_____________________________________________________________________
+    Reguli:
+    
+    -Toate segmentele vor fi declarate cu specificatorul public
+    -Etichetele si numele variabilelor declarate intr un modul, care trebuie exportate in alte module, trebuie declarate folosind directiva "global"
+    -Etichetele si variabilele, care sunt declarate intr-un modul si folosite in alt modul trebuie importate prin directiva extern
+
+    
+    1) Et de asamblare
+        nasm -fobj main asm : genereaza fisierul main.obj , se face pt fiecare modul in parte 
+        
+    2) Et de editare 
+        alink main.obj m1.obj ....mn.obj oPE - subsys console- entry start 
+        => main.exe 
+        
+        
+_____________________________________________________________________
+ 1 . Sa se calc suma a doua numere si sa se afiseze pe ecran
+ 2 . Factorial 
+ 3 . Scrieti un program care concateneaza doua siruri de caractere
+ 4 . Se dau doua siruri, sa se afiseze numarul maxim de caractere speciale   
+    
+    
+        

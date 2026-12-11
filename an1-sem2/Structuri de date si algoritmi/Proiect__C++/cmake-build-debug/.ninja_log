@@ -1,0 +1,20 @@
+# ninja log v6
+2	836	7648752439235348	build.ninja	56bc3fa3a368bd8a
+58	552	7648751743099308	CMakeFiles/Proiect__C__.dir/TestExtins.cpp.obj	7a37c7c1eaee3724
+47	558	7648751742979245	CMakeFiles/Proiect__C__.dir/App.cpp.obj	5f12d3fd59aa08a9
+41	228	7648751742919240	CMakeFiles/Proiect__C__.dir/Matrice.cpp.obj	d0ee18770591c486
+51	548	7648751743029247	CMakeFiles/Proiect__C__.dir/TestScurt.cpp.obj	940b128439c092b4
+558	935	7648751748092648	Proiect__C__.exe	ca2a9322a5354b94
+32	141	7648756081948862	CMakeFiles/Proiect__C__.dir/Matrice.cpp.obj	d0ee18770591c486
+36	449	7648756081988885	CMakeFiles/Proiect__C__.dir/App.cpp.obj	5f12d3fd59aa08a9
+40	467	7648756082028760	CMakeFiles/Proiect__C__.dir/TestExtins.cpp.obj	7a37c7c1eaee3724
+467	557	7648756086300436	Proiect__C__.exe	ca2a9322a5354b94
+31	156	7648756307500329	CMakeFiles/Proiect__C__.dir/Matrice.cpp.obj	d0ee18770591c486
+157	259	7648756308760129	Proiect__C__.exe	ca2a9322a5354b94
+32	170	7648778016235361	CMakeFiles/Proiect__C__.dir/Matrice.cpp.obj	d0ee18770591c486
+49	503	7648778016395471	CMakeFiles/Proiect__C__.dir/TestScurt.cpp.obj	940b128439c092b4
+41	512	7648778016325325	CMakeFiles/Proiect__C__.dir/App.cpp.obj	5f12d3fd59aa08a9
+57	514	7648778016475377	CMakeFiles/Proiect__C__.dir/TestExtins.cpp.obj	7a37c7c1eaee3724
+514	612	7648778021042135	Proiect__C__.exe	ca2a9322a5354b94
+4	477	7648779800582435	CMakeFiles/Proiect__C__.dir/TestScurt.cpp.obj	940b128439c092b4
+478	604	7648779805311527	Proiect__C__.exe	ca2a9322a5354b94

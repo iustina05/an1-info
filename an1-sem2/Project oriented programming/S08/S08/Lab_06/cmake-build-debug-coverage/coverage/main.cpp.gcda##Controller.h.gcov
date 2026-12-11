@@ -1,0 +1,178 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Controller.h
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef CONTROLLER_H
+        -:    2:#define CONTROLLER_H
+        -:    3:
+        -:    4:#include "Biblioteca.h"
+        -:    5:#include "Repository.h"
+        -:    6:#include<string>
+        -:    7:#include<vector>
+        -:    8:#include<memory>
+        -:    9:
+        -:   10:using std::vector;
+        -:   11:
+        -:   12:
+        -:   13:class ActiuneUndo {
+        -:   14:public:
+        -:   15:    virtual void doUndo()=0;
+        -:   16:    virtual ~ActiuneUndo()=default;
+        -:   17:};
+        -:   18:
+        -:   19:class Service {
+        -:   20:private:
+        -:   21:    Repo& repo;
+        -:   22:    vector<Carte> cos;
+        -:   23:    vector<std::unique_ptr<ActiuneUndo>> undoActions;
+        -:   24:
+        -:   25:public:
+function _ZN7ServiceC2ER4Repo called 3 returned 100% blocks executed 100%
+        3:   26:    Service(Repo& repository)noexcept:repo{repository}{}
+        3:   26-block  0
+call    0 returned 3
+call    1 returned 3
+        -:   27:    Service(const Service& c)=delete;
+        -:   28:    void adaugare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   29:    /*Adauga o carte la lista cartilor
+        -:   30:    param titlu: titlul cartii de tip string
+        -:   31:    param autor: autorul cartii de tip string
+        -:   32:    param gen: genul cartii de tip string
+        -:   33:    param an_ap: anul aparitiei cartii de tip int
+        -:   34:    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor*/
+        -:   35:
+        -:   36:    void stergere(const string& titlu, const string& autor);/*
+        -:   37:    Sterge o carte din lista cartilor
+        -:   38:    param titlu: titlul cartii de tip string
+        -:   39:    param autor: autorul cartii de tip string
+        -:   40:    return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor*/
+        -:   41:
+        -:   42:    void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   43:    /*Modifica o carte din lista cartilor
+        -:   44:    param titlu: titlul cartii de tip string
+        -:   45:    param autor: autorul cartii de tip string
+        -:   46:    param gen: noul gen al cartii de tip string
+        -:   47:    param an_ap: noul an al aparitiei cartii de tip int
+        -:   48:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus*/
+        -:   49:
+        -:   50:    const Carte cautare(const string& titlu, const string& autor)const;
+        -:   51:    /*Cauta o carte in lista cartilor
+        -:   52:    param titlu: titlul cartii de tip string
+        -:   53:    param autor: autorul cartii de tip string
+        -:   54:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus*/
+        -:   55:
+        -:   56:    const vector<Carte>& get_all()const;
+        -:   57:    /*Returneaza lista cartilor
+        -:   58:    return: lista cartilor*/
+        -:   59:
+        -:   60:    void filtrare_titlu(const string& titlu, int rez[], int &k);
+        -:   61:    /*Filtreaza lista cartilor dupa titlu
+        -:   62:    param titlu: titlul dupa care sa fie filtrata lista, de tip string
+        -:   63:    param rez: vectorul indicilor elementelor listei cartilor dupa filtrare, de tip int
+        -:   64:    param k: numarul elementelor vectorului rez, de tip int
+        -:   65:    return: none*/
+        -:   66:
+        -:   67:    void filtrare_an_ap(const int& an_ap, int rez[], int &k);
+        -:   68:    /*Filtreaza lista cartilor dupa anul aparitiei
+        -:   69:    param an_ap: anul aparitiei dupa care sa fie filtrata lista, de tip int
+        -:   70:    param rez: vectorul indicilor elementelor listei cartilor dupa filtrare, de tip int
+        -:   71:    param k: numarul elementelor vectorului rez, de tip int
+        -:   72:    return: none*/
+        -:   73:
+        -:   74:    void sortare(const string& prop, int rez[])const;
+        -:   75:    /*Sorteaza lista cartilor dupa tiitlu/autor/an aparitie si gen
+        -:   76:    precond: prop poate fi doar "titlu", "autor" sau "an aparitie si gen"
+        -:   77:    param prop: proprietatea dupa care sa fie sortata lista cartilor, de tip string
+        -:   78:    param rez: vectorul indicilor elementelor listei cartilor dupa sortare, de tip int
+        -:   79:    return: none*/
+        -:   80:
+        -:   81:    void undo();
+        -:   82:    /*Undo la ultima operatie de adaugare, stergere sau modificare
+        -:   83:    param: none
+        -:   84:    return: none, exceptie daca nu se mai poate dace undo
+        -:   85:    */
+        -:   86:
+        -:   87:    void adaugare_cos(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   88:    /*Adauga in cosul de cumparaturi o carte
+        -:   89:    param titlu: titlul cartii de tip string
+        -:   90:    param autor: autorul cartii de tip string
+        -:   91:    param gen: genul cartii de tip tring
+        -:   92:    param an_ap: anul aparitiei cartii de tip int
+        -:   93:    return: none sau exceptie daca nu exista cartea in biblioteca*/
+        -:   94:
+        -:   95:    void golire_cos();
+        -:   96:    /*Goleste cosul de cumparaturi
+        -:   97:    param: none
+        -:   98:    return: none*/
+        -:   99:
+        -:  100:    void generare_cos(const int& nr);
+        -:  101:    /*Genereaza aleator nr carti in cosul de cumparaturi
+        -:  102:    param nr: numarul de carti generate de tip int
+        -:  103:    return: none*/
+        -:  104:
+        -:  105:    void export_cos(const string& filename);
+        -:  106:    /*Exporta cosul in fisier csv
+        -:  107:    param filename: fisierul csv in care va fi exportat cosul de cumparaturi, de tip string
+        -:  108:    return: none sau exceptie daca nu se poate deschide fisierul*/
+        -:  109:
+        -:  110:    vector<Carte> get_cos()const;
+        -:  111:    /*Returneaza cosul de cumparaturi
+        -:  112:    param: none
+        -:  113:    return: lista cartilor din cosul de cumparaturi*/
+        -:  114:
+function _ZN7ServiceD2Ev called 3 returned 100% blocks executed 100%
+        3:  115:    ~Service()=default;
+        3:  115-block  0
+call    0 returned 3
+call    1 returned 3
+        -:  116:};
+        -:  117:
+        -:  118:bool cmp_titlu(const Carte& c1, const Carte &c2);
+        -:  119:/*
+        -:  120:Compara doua carti dupa titlu
+        -:  121:param c1: de tip Carte
+        -:  122:param c2: de tip Carte
+        -:  123:*/
+        -:  124:
+        -:  125:bool cmp_autor(const Carte& c1, const Carte &c2);
+        -:  126:/*Compara doua carti dupa autor
+        -:  127:param c1: de tip Carte
+        -:  128:param c2: de tip Carte*/
+        -:  129:
+        -:  130:bool cmp_an_gen(const Carte& c1, const Carte& c2);
+        -:  131:/*Compara doua carti dupa anul aparitiei si gen
+        -:  132:param c1: de tip Carte
+        -:  133:param c2: de tip Carte*/
+        -:  134:
+        -:  135:
+        -:  136:class UndoAdaugare:public ActiuneUndo {
+        -:  137:    Carte carte_adaugata;
+        -:  138:    Repo& repo;
+        -:  139:public:
+        -:  140:    UndoAdaugare(Repo& repo, const Carte& c): repo{repo}, carte_adaugata{c}{}
+        -:  141:    void doUndo()override {
+        -:  142:        repo.stergere(carte_adaugata.get_titlu(), carte_adaugata.get_autor());
+        -:  143:    }
+        -:  144:};
+        -:  145:
+        -:  146:class UndoStergere:public ActiuneUndo {
+        -:  147:    Carte carte_stearsa;
+        -:  148:    Repo& repo;
+        -:  149:public:
+        -:  150:    UndoStergere(Repo& r, const Carte& c): repo(r), carte_stearsa(c){}
+        -:  151:    void doUndo()override {
+        -:  152:        repo.adaugare(carte_stearsa);
+        -:  153:    }
+        -:  154:};
+        -:  155:
+        -:  156:class UndoModificare:public ActiuneUndo {
+        -:  157:    Repo& repo;
+        -:  158:    Carte carte_veche;
+        -:  159:public:
+        -:  160:    UndoModificare(Repo &r, const Carte& c): repo(r), carte_veche(c){}
+        -:  161:    void doUndo()override {
+        -:  162:        repo.modificare(carte_veche.get_titlu(), carte_veche.get_autor(), carte_veche.get_gen(), carte_veche.get_an_ap());
+        -:  163:    }
+        -:  164:};
+        -:  165:
+        -:  166:#endif //CONTROLLER_H

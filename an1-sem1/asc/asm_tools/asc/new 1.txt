@@ -1,0 +1,136 @@
+Apeluri de functii                          CONVENTII DE APEL
+vbiblioteca de functii                      -cdecl
+extern - nume f1 , nume f2......                -> argumentele se pun pe stiva de la dreapta la stanga
+import numef1, msvcrt.dll                       ->daca ex val returnata , atunci aceasta e in eax 
+import numef2, msvcrt.dll                       ->!registii eax , ecx, edx pot fi modificati in interiorul functiei 
+APEL :CALL[NUME-F1]                             -> (cine se ocupa de eliberarea stivei) functia apelanta , elibereaza stiva 
+       ->pune pe stiva                      
+       ->salt FAR
+       
+       AFISAREA PE ECRAN                            CITIRE DE LA TASTATURA
+      printf(format, val1, val2, val3.....)         scanf (format...)
+      %d(numar in baza 10)                          gets(buffer)
+      %u(nr in baza 10 fara semn )
+      %c(un caracter), %x(un nr in baza 16)
+      %s(un sir de caractere)
+   EX. 
+      1.un program care citeste de la tastatura un numar intreg , sa se afiseze val sa in baza 2
+      2. scrieti un program care citeste de la tastatura un numar intreg , si sa se afiseze cate cifre are in baza 10
+      ________________________________________________________________________________________________________________________________________________
+      OPERATII CU FISIERE TEXT 
+      1 Deschiderea/ Crearea unui fisier text
+      
+      EAX=fopen(nume_fisier, mod_acces)
+      "r" -
+      "r+" -citeste si scrie (trebuie sa existe fisierul)
+      "w"- 
+      "w+" -citeste si scrie (nu trebuie sa existe fisierul)
+      "a" -
+      "a+" - scrie la finalui fisierului
+      
+      cmp eax, 0 
+      je eroare_la_deschidere
+      mov [descriptor], eax 
+      2 Scrierea in fisiere 
+      
+      fprintf (descriptor, format .....)
+      fwrite (buffer, size, count, descriptor)
+      3 Citirea din fisier
+      fscanf (descriptor, format...)
+      EAX=fread(buffer, size, count, descriptor)
+      4 Inchiderea fisierului
+      fclose(descriptor)
+   EX.
+      3. se da un nume de fisier, fisierul cont numere intregi cu semn separate prin spatiu , sa se det suma elementelor din fisier
+      
+      
+      
+      ;Se da un fisier text. Sa se citeasca continutul fisierului, sa se contorizeze numarul de vocale si sa se afiseze aceasta ;valoare. Numele fisierului text este definit in segmentul de date.
+bits 32
+global start
+
+extern exit,scanf, printf , fprintf, fclose, fopen, fread, fscanf, fwrite; tell nasm that exit exists even if we won't be defining it
+import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+import scanf msvcrt.dll
+import printf msvcrt.dll
+import fprintf msvcrt.dll
+import fwrite msvcrt.dll
+import fscanf msvcrt.dll
+import fread msvcrt.dll
+import fclose msvcrt.dll
+import fopen msvcrt.dll
+
+segment data use32 class=data
+nume_fisier db "abcde.txt",0
+mod_acces db 'r+',0
+descriptor dd -1
+len equ 100
+text times (len+1) db 0
+format db 'fisierul are %d vocale', 0
+rezultat dd 0
+
+segment code use32 class=code 
+start:
+push dword mod_acces
+push dword nume_fisier
+call [fopen]
+add esp , 8
+
+mov [descriptor], eax
+cmp eax, 0
+je fin
+
+
+        push dword [descriptor]
+        push dword len
+        push dword 1
+        push dword text        
+        call [fread]
+        add esp, 4*4  ;dupa apelul functiei fread EAX contine numarul de caractere citite din fisier
+        
+        mov esi, text
+        mov ecx , 0
+        
+        
+        looop:
+        cld
+        lodsb 
+       
+        cmp al, 'a'
+        je este_vocala
+        cmp al , 'e'
+        je este_vocala
+        cmp al , 'i'
+        je este_vocala
+        cmp al ,'o'
+        je este_vocala
+        cmp al , 'u'
+        je este_vocala
+        cmp al , ' '
+        je looop
+        cmp al ,0 
+        je done
+        
+        
+        
+        este_vocala:
+        inc ebx 
+        jmp looop
+        
+        mov [rezultat], ebx
+        done:
+        
+        
+        push dword [rezultat]
+        push dword format
+        call [printf]
+        add esp, 8
+        
+        push dword [descriptor]
+        call [fclose]
+        add esp, 4
+fin:
+
+
+push dword 0
+call[exit]

@@ -1,0 +1,19 @@
+# ninja log v6
+15	185	7696270550545590	Inchirieri_rochii_autogen/timestamp	f31af2cbee251bdd
+15	185	7696270550545590	Inchirieri_rochii_autogen/mocs_compilation.cpp	f31af2cbee251bdd
+1959	6051	7696266938458730	CMakeFiles/Inchirieri_rochii.dir/Inchirieri_rochii_autogen/mocs_compilation.cpp.obj	14d6e8f0b81d2082
+2413	3472	7696101589228793	CMakeFiles/Inchirieri_rochii.dir/Domain.cpp.obj	fa93f5818fb47288
+2544	3770	7696205050039452	CMakeFiles/Inchirieri_rochii.dir/Controller.cpp.obj	e12ef65d330ba6bb
+215	1414	7696104686450517	CMakeFiles/Inchirieri_rochii.dir/Repository.cpp.obj	504c57573d73669a
+1963	6084	7696266938498723	CMakeFiles/Inchirieri_rochii.dir/main.cpp.obj	1de227e5de68b1c
+15	185	7696270550545590	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/Inchirieri_rochii_autogen/mocs_compilation.cpp	f31af2cbee251bdd
+2550	8053	7696205050099477	CMakeFiles/Inchirieri_rochii.dir/Console.cpp.obj	6bf22ae411c47cb3
+7599	8514	7696270626391702	Inchirieri_rochii.exe	e6a78aafe338a70
+15	185	7696270550545590	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/Inchirieri_rochii_autogen/timestamp	f31af2cbee251bdd
+6	748	7717247780110886	build.ninja	949329ea06626c60
+186	7599	7696270552248105	CMakeFiles/Inchirieri_rochii.dir/FestivalGui.cpp.obj	11fcd6fe5b225893
+18	4995	7717247780110886	build.ninja	949329ea06626c60
+16	269	7717247780841272	Inchirieri_rochii_autogen/timestamp	f31af2cbee251bdd
+16	269	7717247780841272	Inchirieri_rochii_autogen/mocs_compilation.cpp	f31af2cbee251bdd
+16	269	7717247780841272	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/Inchirieri_rochii_autogen/timestamp	f31af2cbee251bdd
+16	269	7717247780841272	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/Inchirieri_rochii_autogen/mocs_compilation.cpp	f31af2cbee251bdd

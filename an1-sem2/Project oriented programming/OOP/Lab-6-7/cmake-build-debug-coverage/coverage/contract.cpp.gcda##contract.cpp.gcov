@@ -1,0 +1,305 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/contract.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/contract.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/contract.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "contract.h"
+        -:    2:#include <fstream>   // pentru scriere în fișier
+        -:    3:#include <random>    // pentru aleator
+        -:    4:#include <algorithm> // pentru shuffle
+        -:    5:#include <chrono>    // pentru seed random
+        -:    6:
+function _ZN14ContractStudii6adaugaERK10Disciplina called 2 returned 100% blocks executed 100%
+        2:    7:void ContractStudii::adauga(const Disciplina& d) {
+        2:    8:    contract.push_back(d);
+        2:    8-block  0
+call    0 returned 2
+        2:    9:}
+function _ZN14ContractStudii7golesteEv called 1 returned 100% blocks executed 100%
+        1:   10:void ContractStudii::goleste() {
+        1:   11:    contract.clear();
+        1:   11-block  0
+call    0 returned 1
+        1:   12:}
+function _ZNK14ContractStudii8getToateEv called 0 returned 0% blocks executed 0%
+    #####:   13:const std::vector<Disciplina>& ContractStudii::getToate() const {
+    #####:   14:    return contract;
+    %%%%%:   14-block  0
+        -:   15:}
+function _ZNK14ContractStudii15numarDisciplineEv called 3 returned 100% blocks executed 100%
+        3:   16:int ContractStudii::numarDiscipline() const {
+        3:   17:    return static_cast<int>(contract.size());
+        3:   17-block  0
+call    0 returned 3
+        -:   18:}
+function _ZN14ContractStudii9genereazaEiRKSt6vectorI10DisciplinaSaIS1_EE called 2 returned 50% blocks executed 81%
+        2:   19:void ContractStudii::genereaza(int cate, const std::vector<Disciplina>& dinLista) {
+        2:   20:    contract.clear();
+        2:   20-block  0
+call    0 returned 2
+        -:   21:
+        2:   22:    if (dinLista.size() < static_cast<size_t>(cate)) {
+call    0 returned 2
+branch  1 taken 1 (fallthrough)
+branch  2 taken 1
+        1:   23:        throw std::runtime_error("Nu sunt suficiente discipline pentru generare!");
+        1:   23-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   23-block  1
+call    4 returned 1
+    $$$$$:   23-block  2
+call    5 never executed
+        -:   24:    }
+        -:   25:
+        -:   26:    // Copiem lista ca să o putem amesteca
+        1:   27:    std::vector<Disciplina> copie = dinLista;
+        1:   27-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   28:
+        -:   29:    // Seed random
+        1:   30:    auto seed = std::chrono::system_clock::now().time_since_epoch().count();
+        1:   30-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+        1:   31:    std::shuffle(copie.begin(), copie.end(), std::default_random_engine(static_cast<unsigned int>(seed)));
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   31-block  0
+call    3 returned 1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+    $$$$$:   31-block  1
+        -:   32:
+        -:   33:    // Adăugăm primele N elemente
+        3:   34:    for (int i = 0; i < cate; ++i) {
+        1:   34-block  0
+        2:   34-block  1
+        3:   34-block  2
+branch  0 taken 2
+branch  1 taken 1 (fallthrough)
+        2:   35:        contract.push_back(copie[i]);
+        2:   35-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        -:   36:    }
+        1:   37:}
+        1:   37-block  0
+call    0 returned 1
+    $$$$$:   37-block  1
+call    1 never executed
+function _ZNK14ContractStudii9exportCSVERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 2 returned 50% blocks executed 91%
+        2:   38:void ContractStudii::exportCSV(const std::string& numeFisier) const {
+        2:   39:    std::ofstream out(numeFisier);
+        2:   39-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:   40:    if (!out.is_open()) {
+        2:   40-block  0
+call    0 returned 2
+branch  1 taken 1 (fallthrough)
+branch  2 taken 1
+        1:   41:        throw std::runtime_error("Nu am putut deschide fișierul pentru scriere CSV!");
+        1:   41-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   41-block  1
+call    4 returned 1
+    $$$$$:   41-block  2
+call    5 never executed
+        -:   42:    }
+        -:   43:
+        3:   44:    for (const auto& d : contract) {
+        1:   44-block  0
+call    0 returned 1
+call    1 returned 1
+        2:   44-block  1
+call    2 returned 2
+        2:   44-block  2
+call    3 returned 2
+        3:   44-block  3
+call    4 returned 3
+branch  5 taken 2
+branch  6 taken 1 (fallthrough)
+        2:   45:        out << d.getDenumire() << ","
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   45-block  0
+call    4 returned 2
+branch  5 taken 2 (fallthrough)
+branch  6 taken 0 (throw)
+        -:   46:        << d.getOrePeSaptamana() << ","
+        2:   47:        << d.getTip() << ","
+        2:   48:        << d.getCadruDidactic() << "\n";
+        2:   48-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   48-block  1
+call    4 returned 2
+branch  5 taken 2 (fallthrough)
+branch  6 taken 0 (throw)
+        2:   48-block  2
+call    7 returned 2
+call    8 returned 2
+branch  9 taken 2 (fallthrough)
+branch 10 taken 0 (throw)
+        2:   48-block  3
+call   11 returned 2
+branch 12 taken 2 (fallthrough)
+branch 13 taken 0 (throw)
+        2:   48-block  4
+call   14 returned 2
+call   15 returned 2
+branch 16 taken 2 (fallthrough)
+branch 17 taken 0 (throw)
+        2:   48-block  5
+call   18 returned 2
+branch 19 taken 2 (fallthrough)
+branch 20 taken 0 (throw)
+        -:   49:    }
+        1:   50:    out.close();
+        1:   50-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        2:   51:}
+        1:   51-block  0
+call    0 returned 1
+        1:   51-block  1
+call    1 returned 1
+function _ZNK14ContractStudii10exportHTMLERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 1 returned 100% blocks executed 80%
+        1:   52:void ContractStudii::exportHTML(const std::string& numeFisier) const {
+        1:   53:    std::ofstream out(numeFisier);
+        1:   53-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   54:    if (!out.is_open()) {
+        1:   54-block  0
+call    0 returned 1
+branch  1 taken 0 (fallthrough)
+branch  2 taken 1
+    #####:   55:        throw std::runtime_error("Nu am putut deschide fișierul pentru scriere HTML!");
+    %%%%%:   55-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   55-block  1
+call    4 never executed
+    $$$$$:   55-block  2
+call    5 never executed
+        -:   56:    }
+        -:   57:
+        1:   58:    out << "<html><body>\n";
+        1:   58-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   59:    out << "<h1>Contract studii</h1>\n";
+        1:   59-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   60:    out << "<table border=\"1\">\n";
+        1:   60-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   61:    out << "<tr><th>Denumire</th><th>Ore</th><th>Tip</th><th>Cadru</th></tr>\n";
+        1:   61-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   62:
+        3:   63:    for (const auto& d : contract) {
+        1:   63-block  0
+call    0 returned 1
+call    1 returned 1
+        2:   63-block  1
+call    2 returned 2
+        2:   63-block  2
+call    3 returned 2
+        3:   63-block  3
+call    4 returned 3
+branch  5 taken 2
+branch  6 taken 1 (fallthrough)
+        2:   64:        out << "<tr><td>" << d.getDenumire() << "</td><td>" << d.getOrePeSaptamana()
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:   64-block  0
+call    3 returned 2
+call    4 returned 2
+branch  5 taken 2 (fallthrough)
+branch  6 taken 0 (throw)
+        2:   64-block  1
+call    7 returned 2
+branch  8 taken 2 (fallthrough)
+branch  9 taken 0 (throw)
+        2:   65:            << "</td><td>" << d.getTip() << "</td><td>" << d.getCadruDidactic() << "</td></tr>\n";
+        2:   65-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   65-block  1
+call    4 returned 2
+branch  5 taken 2 (fallthrough)
+branch  6 taken 0 (throw)
+        2:   65-block  2
+call    7 returned 2
+call    8 returned 2
+branch  9 taken 2 (fallthrough)
+branch 10 taken 0 (throw)
+        2:   65-block  3
+call   11 returned 2
+branch 12 taken 2 (fallthrough)
+branch 13 taken 0 (throw)
+        2:   65-block  4
+call   14 returned 2
+call   15 returned 2
+branch 16 taken 2 (fallthrough)
+branch 17 taken 0 (throw)
+        2:   65-block  5
+call   18 returned 2
+branch 19 taken 2 (fallthrough)
+branch 20 taken 0 (throw)
+        -:   66:    }
+        -:   67:
+        1:   68:    out << "</table>\n";
+        1:   68-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   69:    out << "</body></html>\n";
+        1:   69-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   70:    out.close();
+        1:   70-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   71:}
+        1:   71-block  0
+call    0 returned 1
+    $$$$$:   71-block  1
+call    1 never executed

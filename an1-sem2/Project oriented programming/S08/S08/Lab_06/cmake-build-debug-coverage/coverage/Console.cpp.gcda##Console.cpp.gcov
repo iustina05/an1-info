@@ -1,0 +1,1431 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Console.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Console.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Console.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Console.h"
+        -:    2:#include "Biblioteca.h"
+        -:    3:
+        -:    4:#include<iostream>
+        -:    5:#include<string>
+        -:    6:
+        -:    7:using std::cin;
+        -:    8:using std::cout;
+        -:    9:
+function _ZN2UI5meniuEv called 1 returned 100% blocks executed 100%
+        1:   10:void UI::meniu() {
+        1:   11:    cout<<"Meniu\n";
+        1:   11-block  0
+call    0 returned 1
+        1:   12:    cout<<"0. Cos de cumparaturi\n";
+call    0 returned 1
+        1:   13:    cout<<"1. Adauga o carte in biblioteca\n";
+call    0 returned 1
+        1:   14:    cout<<"2. Sterge o carte din biblioteca\n";
+call    0 returned 1
+        1:   15:    cout<<"3. Modifica o carte\n";
+call    0 returned 1
+        1:   16:    cout<<"4. Cauta o carte in biblioteca\n";
+call    0 returned 1
+        1:   17:    cout<<"5. Filtreaza cartile din biblioteca (dupa titlu sau anul aparitiei)\n";
+call    0 returned 1
+        1:   18:    cout<<"6. Sorteaza cartile din biblioteca (dupa titlu/autor/anul aparitiei si gen)\n";
+call    0 returned 1
+        1:   19:    cout<<"7. Afiseaza toate cartile din biblioteca\n";
+call    0 returned 1
+        1:   20:    cout<<"8. Undo\n";
+call    0 returned 1
+        1:   21:    cout<<"9. Iesire din aplicatie\n";
+call    0 returned 1
+        1:   22:    cout<<"Introduceti optiunea: ";
+call    0 returned 1
+        1:   23:}
+        -:   24:
+function _ZN2UI11adaugare_UIEv called 0 returned 0% blocks executed 0%
+    #####:   25:void UI::adaugare_UI() {
+        -:   26:    int an_ap;
+    #####:   27:    string titlu, autor, gen;
+    %%%%%:   27-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    #####:   28:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   29:    cout<<"Introduceti titlul cartii: ";
+    %%%%%:   29-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   30:    getline(cin, titlu);
+    %%%%%:   30-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   31:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   31-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   32:    getline(cin, autor);
+    %%%%%:   32-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   33:    cout<<"Introduceti genul cartii: ";
+    %%%%%:   33-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   34:    getline(cin, gen);
+    %%%%%:   34-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   35:    cout<<"Introduceti anul aparitiei cartii: ";
+    %%%%%:   35-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   36:    cin>>an_ap;
+    %%%%%:   36-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   37:    cin.ignore();
+    %%%%%:   37-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:   38:    try {
+    #####:   39:        serv.adaugare(titlu, autor, gen, an_ap);
+    %%%%%:   39-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   40:        cout<<"Cartea a fost adaugata cu succes\n";
+    %%%%%:   40-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   41:    }catch (const ExceptieRepo&) {
+    $$$$$:   41-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:   41-block  1
+call    2 never executed
+    =====:   42:        cout<<"Exista deja aceasta carte";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   43:    }
+    $$$$$:   43-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:   43-block  1
+call    3 never executed
+    #####:   44:}
+    %%%%%:   44-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:   44-block  1
+call    3 never executed
+    $$$$$:   44-block  2
+call    4 never executed
+    $$$$$:   44-block  3
+call    5 never executed
+        -:   45:
+function _ZN2UI11stergere_UIEv called 0 returned 0% blocks executed 0%
+    #####:   46:void UI::stergere_UI() {
+    #####:   47:    string titlu, autor;
+    %%%%%:   47-block  0
+call    0 never executed
+call    1 never executed
+    #####:   48:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   49:    cout<<"Introduceti titlul cartii: ";
+    %%%%%:   49-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   50:    getline(cin, titlu);
+    %%%%%:   50-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   51:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   51-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   52:    getline(cin, autor);
+    %%%%%:   52-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:   53:    try {
+    #####:   54:        serv.stergere(titlu, autor);
+    %%%%%:   54-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   55:        cout<<"Cartea a fost stearsa cu succes\n";
+    %%%%%:   55-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   56:    }catch (const ExceptieRepo&) {
+    $$$$$:   56-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:   56-block  1
+call    2 never executed
+    =====:   57:        cout<<"Nu exista aceasta carte";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   58:    }
+    $$$$$:   58-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:   58-block  1
+call    3 never executed
+    #####:   59:}
+    %%%%%:   59-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:   59-block  1
+call    2 never executed
+    $$$$$:   59-block  2
+call    3 never executed
+        -:   60:
+function _ZN2UI13modificare_UIEv called 0 returned 0% blocks executed 0%
+    #####:   61:void UI::modificare_UI() {
+    #####:   62:    string titlu, autor, gen;
+    %%%%%:   62-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+        -:   63:    int an_ap;
+    #####:   64:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   65:    cout<<"Introduceti titlul cartii pe care doriti sa o modificati: ";
+    %%%%%:   65-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   66:    getline(cin, titlu);
+    %%%%%:   66-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   67:    cout<<"Introduceti autorul cartii pe care doriti sa o modificati: ";
+    %%%%%:   67-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   68:    getline(cin, autor);
+    %%%%%:   68-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   69:    cout<<"Introduceti noul gen al cartii: ";
+    %%%%%:   69-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   70:    getline(cin, gen);
+    %%%%%:   70-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   71:    cout<<"Introduceti noul an al aparitiei cartii: ";
+    %%%%%:   71-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   72:    cin>>an_ap;
+    %%%%%:   72-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   73:    cin.ignore();
+    %%%%%:   73-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:   74:    try {
+    #####:   75:        serv.modificare(titlu, autor, gen, an_ap);
+    %%%%%:   75-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   76:        cout<<"Cartea a fost modificata cu succes\n";
+    %%%%%:   76-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   77:    }catch (const ExceptieRepo&) {
+    $$$$$:   77-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:   77-block  1
+call    2 never executed
+    =====:   78:        cout<<"Nu exista aceasta carte";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   79:    }
+    $$$$$:   79-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:   79-block  1
+call    3 never executed
+    #####:   80:}
+    %%%%%:   80-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:   80-block  1
+call    3 never executed
+    $$$$$:   80-block  2
+call    4 never executed
+    $$$$$:   80-block  3
+call    5 never executed
+        -:   81:
+function _ZN2UI10cautare_UIEv called 0 returned 0% blocks executed 0%
+    #####:   82:void UI::cautare_UI() {
+    #####:   83:    string titlu, autor;
+    %%%%%:   83-block  0
+call    0 never executed
+call    1 never executed
+    #####:   84:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   85:    cout<<"Introduceti titlul: ";
+    %%%%%:   85-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   86:    getline(cin, titlu);
+    %%%%%:   86-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   87:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   87-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   88:    getline(cin, autor);
+    %%%%%:   88-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:   89:    try {
+    #####:   90:        Carte carte=serv.cautare(titlu,autor);
+    %%%%%:   90-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   91:        cout<<"Titlu = "<<carte.get_titlu()<<"; Autor = "<<carte.get_autor()<<"; Gen = "<<carte.get_gen()<<"; An aparitie = "<<carte.get_an_ap()<<'\n';
+    %%%%%:   91-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:   91-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:   91-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:   91-block  3
+call    9 never executed
+branch 10 never executed
+branch 11 never executed
+    %%%%%:   91-block  4
+call   12 never executed
+branch 13 never executed
+branch 14 never executed
+    %%%%%:   91-block  5
+call   15 never executed
+branch 16 never executed
+branch 17 never executed
+    %%%%%:   91-block  6
+call   18 never executed
+branch 19 never executed
+branch 20 never executed
+    %%%%%:   91-block  7
+call   21 never executed
+branch 22 never executed
+branch 23 never executed
+    %%%%%:   91-block  8
+call   24 never executed
+branch 25 never executed
+branch 26 never executed
+    %%%%%:   91-block  9
+call   27 never executed
+branch 28 never executed
+branch 29 never executed
+    %%%%%:   91-block 10
+call   30 never executed
+branch 31 never executed
+branch 32 never executed
+    %%%%%:   91-block 11
+call   33 never executed
+branch 34 never executed
+branch 35 never executed
+    %%%%%:   91-block 12
+call   36 never executed
+branch 37 never executed
+branch 38 never executed
+    %%%%%:   91-block 13
+call   39 never executed
+call   40 never executed
+call   41 never executed
+    $$$$$:   91-block 14
+call   42 never executed
+    $$$$$:   91-block 15
+    $$$$$:   91-block 16
+call   43 never executed
+    $$$$$:   91-block 17
+    $$$$$:   91-block 18
+call   44 never executed
+    $$$$$:   91-block 19
+    #####:   92:    }catch (const ExceptieRepo&) {
+call    0 never executed
+    $$$$$:   92-block  0
+call    1 never executed
+    $$$$$:   92-block  1
+branch  2 never executed
+branch  3 never executed
+    $$$$$:   92-block  2
+call    4 never executed
+    =====:   93:        cout<<"Nu exista aceasta carte";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:   94:    }
+    $$$$$:   94-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:   94-block  1
+call    3 never executed
+    #####:   95:}
+    %%%%%:   95-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:   95-block  1
+call    2 never executed
+    $$$$$:   95-block  2
+call    3 never executed
+        -:   96:
+function _ZN2UI10afisare_UIERKSt6vectorI5CarteSaIS1_EE called 0 returned 0% blocks executed 0%
+    #####:   97:void UI::afisare_UI(const vector<Carte>& carti) {
+    #####:   98:    if (carti.size()==0) {
+    %%%%%:   98-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:   99:        cout<<"Nu exista carti\n";
+    %%%%%:   99-block  0
+call    0 never executed
+    #####:  100:        return;
+        -:  101:    }
+    #####:  102:    int i=0;
+    #####:  103:    for (const auto& carte:carti) {
+    %%%%%:  103-block  0
+call    0 never executed
+call    1 never executed
+    %%%%%:  103-block  1
+call    2 never executed
+    %%%%%:  103-block  2
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  104:        ++i;
+    #####:  105:        cout<<"["<<i<<"] Titlu = "<<carte.get_titlu()<<"; Autor = "<<carte.get_autor()<<"; Gen = "<<carte.get_gen()<<"; An aparitie = "<<carte.get_an_ap()<<'\n';
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  105-block  0
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  105-block  1
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:  105-block  2
+call    9 never executed
+branch 10 never executed
+branch 11 never executed
+    %%%%%:  105-block  3
+call   12 never executed
+branch 13 never executed
+branch 14 never executed
+    %%%%%:  105-block  4
+call   15 never executed
+branch 16 never executed
+branch 17 never executed
+    %%%%%:  105-block  5
+call   18 never executed
+branch 19 never executed
+branch 20 never executed
+    %%%%%:  105-block  6
+call   21 never executed
+branch 22 never executed
+branch 23 never executed
+    %%%%%:  105-block  7
+call   24 never executed
+branch 25 never executed
+branch 26 never executed
+    %%%%%:  105-block  8
+call   27 never executed
+branch 28 never executed
+branch 29 never executed
+    %%%%%:  105-block  9
+call   30 never executed
+branch 31 never executed
+branch 32 never executed
+    %%%%%:  105-block 10
+call   33 never executed
+branch 34 never executed
+branch 35 never executed
+    %%%%%:  105-block 11
+call   36 never executed
+branch 37 never executed
+branch 38 never executed
+    %%%%%:  105-block 12
+call   39 never executed
+branch 40 never executed
+branch 41 never executed
+    %%%%%:  105-block 13
+call   42 never executed
+branch 43 never executed
+branch 44 never executed
+    %%%%%:  105-block 14
+call   45 never executed
+call   46 never executed
+call   47 never executed
+call   48 never executed
+    $$$$$:  105-block 15
+call   49 never executed
+    $$$$$:  105-block 16
+    $$$$$:  105-block 17
+call   50 never executed
+    $$$$$:  105-block 18
+    $$$$$:  105-block 19
+call   51 never executed
+    $$$$$:  105-block 20
+        -:  106:    }
+        -:  107:}
+        -:  108:
+function _ZN2UI11filtrare_UIERKSt6vectorI5CarteSaIS1_EE called 0 returned 0% blocks executed 0%
+    #####:  109:void UI::filtrare_UI(const vector<Carte>& carti) {
+    #####:  110:    int rez[1000],k=0;
+    #####:  111:    string prop;
+    %%%%%:  111-block  0
+call    0 never executed
+    #####:  112:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  113:    cout<<"Introduceti proprietatea de filtrare (titlu/an aparitie): ";
+    %%%%%:  113-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  114:    getline(cin, prop);
+    %%%%%:  114-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  115:    if (prop=="titlu") {
+    %%%%%:  115-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  116:        string titlu;
+    %%%%%:  116-block  0
+call    0 never executed
+    #####:  117:        cout<<"Introduceti titlul: ";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  118:        getline(cin,titlu);
+    %%%%%:  118-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  119:        serv.filtrare_titlu(titlu,rez,k);
+    %%%%%:  119-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  120:    }
+    %%%%%:  120-block  0
+call    0 never executed
+    $$$$$:  120-block  1
+call    1 never executed
+    #####:  121:    else if (prop=="an aparitie"){
+    %%%%%:  121-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  122:        int an=0;
+    #####:  123:        cout<<"Introduceti anul aparitiei: ";
+    %%%%%:  123-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  124:        cin>>an;
+    %%%%%:  124-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  125:        cin.ignore();
+    %%%%%:  125-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  126:        serv.filtrare_an_ap(an,rez,k);
+    %%%%%:  126-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  127:    }
+        -:  128:    else {
+    #####:  129:        cout<<"Nu ati introdus o proprietate valida";
+    %%%%%:  129-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  130:        return;
+    %%%%%:  130-block  0
+        -:  131:    }
+    #####:  132:    for (int i:rez) {
+    %%%%%:  132-block  0
+    %%%%%:  132-block  1
+branch  0 never executed
+branch  1 never executed
+    #####:  133:        cout<<"["<<i<<"] Titlu = "<<carti[rez[i]].get_titlu()<<"; Autor = "<<carti[rez[i]].get_autor()<<"; Gen = "<<carti[rez[i]].get_gen()<<"; An aparitie = "<<carti[rez[i]].get_an_ap()<<'\n';
+    %%%%%:  133-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  133-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  133-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:  133-block  3
+call    9 never executed
+call   10 never executed
+branch 11 never executed
+branch 12 never executed
+    %%%%%:  133-block  4
+call   13 never executed
+branch 14 never executed
+branch 15 never executed
+    %%%%%:  133-block  5
+call   16 never executed
+branch 17 never executed
+branch 18 never executed
+    %%%%%:  133-block  6
+call   19 never executed
+call   20 never executed
+branch 21 never executed
+branch 22 never executed
+    %%%%%:  133-block  7
+call   23 never executed
+branch 24 never executed
+branch 25 never executed
+    %%%%%:  133-block  8
+call   26 never executed
+branch 27 never executed
+branch 28 never executed
+    %%%%%:  133-block  9
+call   29 never executed
+call   30 never executed
+branch 31 never executed
+branch 32 never executed
+    %%%%%:  133-block 10
+call   33 never executed
+branch 34 never executed
+branch 35 never executed
+    %%%%%:  133-block 11
+call   36 never executed
+branch 37 never executed
+branch 38 never executed
+    %%%%%:  133-block 12
+call   39 never executed
+call   40 never executed
+branch 41 never executed
+branch 42 never executed
+    %%%%%:  133-block 13
+call   43 never executed
+branch 44 never executed
+branch 45 never executed
+    %%%%%:  133-block 14
+call   46 never executed
+branch 47 never executed
+branch 48 never executed
+    %%%%%:  133-block 15
+call   49 never executed
+call   50 never executed
+call   51 never executed
+    $$$$$:  133-block 16
+call   52 never executed
+    $$$$$:  133-block 17
+    $$$$$:  133-block 18
+call   53 never executed
+    $$$$$:  133-block 19
+    $$$$$:  133-block 20
+call   54 never executed
+    $$$$$:  133-block 21
+        -:  134:    }
+    #####:  135:    if (k==0) {
+    %%%%%:  135-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  136:        cout<<"Nu exista carti cu aceasta proprietate\n";
+    %%%%%:  136-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  137:    }
+    #####:  138:}
+    %%%%%:  138-block  0
+    %%%%%:  138-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  138-block  2
+call    3 never executed
+        -:  139:
+function _ZN2UI10sortare_UIERKSt6vectorI5CarteSaIS1_EE called 0 returned 0% blocks executed 0%
+    #####:  140:void UI::sortare_UI(const vector<Carte>& carti) {
+        -:  141:    int rez[1000];
+    #####:  142:    string prop;
+    %%%%%:  142-block  0
+call    0 never executed
+    #####:  143:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  144:    cout<<"Introduceti proprietatea sortarii (titlu/autor/an aparitie si gen): ";
+    %%%%%:  144-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  145:    getline(cin,prop);
+    %%%%%:  145-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  146:    if (prop=="titlu" || prop=="autor" || prop=="an aparitie si gen") {
+    %%%%%:  146-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  146-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  146-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:  146-block  3
+    %%%%%:  146-block  4
+    %%%%%:  146-block  5
+branch  9 never executed
+branch 10 never executed
+    #####:  147:        serv.sortare(prop,rez);
+    %%%%%:  147-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  148:    }
+        -:  149:    else {
+    #####:  150:        cout<<"Nu ati introdus o proprietate valida";
+    %%%%%:  150-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  151:        return;
+    %%%%%:  151-block  0
+        -:  152:    }
+    #####:  153:    for (int i:rez) {
+    %%%%%:  153-block  0
+    %%%%%:  153-block  1
+branch  0 never executed
+branch  1 never executed
+    #####:  154:        cout<<"["<<i+1<<"] Titlu = "<<carti[rez[i]].get_titlu()<<"; Autor = "<<carti[rez[i]].get_autor()<<"; Gen = "<<carti[rez[i]].get_gen()<<"; An aparitie = "<<carti[rez[i]].get_an_ap()<<'\n';
+    %%%%%:  154-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  154-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  154-block  2
+call    6 never executed
+branch  7 never executed
+branch  8 never executed
+    %%%%%:  154-block  3
+call    9 never executed
+call   10 never executed
+branch 11 never executed
+branch 12 never executed
+    %%%%%:  154-block  4
+call   13 never executed
+branch 14 never executed
+branch 15 never executed
+    %%%%%:  154-block  5
+call   16 never executed
+branch 17 never executed
+branch 18 never executed
+    %%%%%:  154-block  6
+call   19 never executed
+call   20 never executed
+branch 21 never executed
+branch 22 never executed
+    %%%%%:  154-block  7
+call   23 never executed
+branch 24 never executed
+branch 25 never executed
+    %%%%%:  154-block  8
+call   26 never executed
+branch 27 never executed
+branch 28 never executed
+    %%%%%:  154-block  9
+call   29 never executed
+call   30 never executed
+branch 31 never executed
+branch 32 never executed
+    %%%%%:  154-block 10
+call   33 never executed
+branch 34 never executed
+branch 35 never executed
+    %%%%%:  154-block 11
+call   36 never executed
+branch 37 never executed
+branch 38 never executed
+    %%%%%:  154-block 12
+call   39 never executed
+call   40 never executed
+branch 41 never executed
+branch 42 never executed
+    %%%%%:  154-block 13
+call   43 never executed
+branch 44 never executed
+branch 45 never executed
+    %%%%%:  154-block 14
+call   46 never executed
+branch 47 never executed
+branch 48 never executed
+    %%%%%:  154-block 15
+call   49 never executed
+call   50 never executed
+call   51 never executed
+    $$$$$:  154-block 16
+call   52 never executed
+    $$$$$:  154-block 17
+    $$$$$:  154-block 18
+call   53 never executed
+    $$$$$:  154-block 19
+    $$$$$:  154-block 20
+call   54 never executed
+    $$$$$:  154-block 21
+        -:  155:    }
+    #####:  156:}
+    %%%%%:  156-block  0
+    %%%%%:  156-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  156-block  2
+call    3 never executed
+        -:  157:
+function _ZN2UI9meniu_cosEv called 0 returned 0% blocks executed 0%
+    #####:  158:void UI::meniu_cos() {
+    #####:  159:    cout<<"1. Adaugare carte in cos\n";
+    %%%%%:  159-block  0
+call    0 never executed
+    #####:  160:    cout<<"2. Golire cos\n";
+call    0 never executed
+    #####:  161:    cout<<"3. Generare cos\n";
+call    0 never executed
+    #####:  162:    cout<<"4. Afisare cos\n";
+call    0 never executed
+    #####:  163:    cout<<"5. Export\n";
+call    0 never executed
+    #####:  164:    cout<<"Introduceti optiunea: ";
+call    0 never executed
+    #####:  165:}
+        -:  166:
+function _ZN2UI15adaugare_cos_UIEv called 0 returned 0% blocks executed 0%
+    #####:  167:void UI::adaugare_cos_UI() {
+        -:  168:    int an_ap;
+    #####:  169:    string titlu, autor, gen;
+    %%%%%:  169-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    #####:  170:    cin.ignore();
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  171:    cout<<"Introduceti titlul cartii: ";
+    %%%%%:  171-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  172:    getline(cin, titlu);
+    %%%%%:  172-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  173:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:  173-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  174:    getline(cin, autor);
+    %%%%%:  174-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  175:    cout<<"Introduceti genul cartii: ";
+    %%%%%:  175-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  176:    getline(cin, gen);
+    %%%%%:  176-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  177:    cout<<"Introduceti anul aparitiei cartii: ";
+    %%%%%:  177-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  178:    cin>>an_ap;
+    %%%%%:  178-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  179:    cin.ignore();
+    %%%%%:  179-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  180:    try {
+    #####:  181:        serv.adaugare_cos(titlu, autor, gen, an_ap);
+    %%%%%:  181-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  182:        cout<<"Cartea a fost adaugata cu succes in cosul de cumparaturi\n";
+    %%%%%:  182-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:  183:    }catch (const ExceptieRepo&) {
+    $$$$$:  183-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:  183-block  1
+call    2 never executed
+    =====:  184:        cout<<"Nu exista aceasta carte in biclioteca\n";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:  185:    }
+    $$$$$:  185-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  185-block  1
+call    3 never executed
+    #####:  186:}
+    %%%%%:  186-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:  186-block  1
+call    3 never executed
+    $$$$$:  186-block  2
+call    4 never executed
+    $$$$$:  186-block  3
+call    5 never executed
+        -:  187:
+function _ZN2UI13golire_cos_UIEv called 0 returned 0% blocks executed 0%
+    #####:  188:void UI::golire_cos_UI() {
+    #####:  189:    serv.golire_cos();
+    %%%%%:  189-block  0
+call    0 never executed
+    #####:  190:    cout<<"Cosul de cumparaturi a fost golit cu succes\n";
+call    0 never executed
+    #####:  191:}
+        -:  192:
+function _ZN2UI11generare_UIEv called 0 returned 0% blocks executed 0%
+    #####:  193:void UI::generare_UI() {
+        -:  194:    int nr;
+    #####:  195:    cout<<"Introduceti numarul de elemente: ";
+    %%%%%:  195-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  196:    cin>>nr;
+    %%%%%:  196-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  197:    serv.generare_cos(nr);
+    %%%%%:  197-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  198:    cout<<"Cosul de cumparaturi a fost generat cu succes\n";
+    %%%%%:  198-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  199:}
+    %%%%%:  199-block  0
+        -:  200:
+function _ZN2UI9export_UIEv called 0 returned 0% blocks executed 0%
+    #####:  201:void UI::export_UI() {
+    #####:  202:    string file;
+    %%%%%:  202-block  0
+call    0 never executed
+    #####:  203:    cout<<"Introduceti fisierul pentru export: ";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  204:    cin.ignore();
+    %%%%%:  204-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  205:    getline(cin,file);
+    %%%%%:  205-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  206:    try {
+    #####:  207:        serv.export_cos(file);
+    %%%%%:  207-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  208:        cout<<"Exportul a fost efectuat cu succes\n";
+    %%%%%:  208-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:  209:    }catch (const ExceptieRepo&) {
+    $$$$$:  209-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:  209-block  1
+call    2 never executed
+    =====:  210:        cout<<"Eroare la deschiderea fisierului\n";
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    =====:  211:    }
+    $$$$$:  211-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  211-block  1
+call    3 never executed
+    #####:  212:}
+    %%%%%:  212-block  0
+call    0 never executed
+    $$$$$:  212-block  1
+call    1 never executed
+        -:  213:
+function _ZN2UI3runEv called 1 returned 100% blocks executed 31%
+        1:  214:void UI::run() {
+        1:  215:    serv.adaugare("z","z","z",9999);
+        1:  215-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  215-block  1
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  215-block  2
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  215-block  3
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  215-block  4
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  215-block  5
+call   21 never executed
+    $$$$$:  215-block  6
+    $$$$$:  215-block  7
+call   22 never executed
+    $$$$$:  215-block  8
+    $$$$$:  215-block  9
+call   23 never executed
+    $$$$$:  215-block 10
+    $$$$$:  215-block 11
+call   24 never executed
+    $$$$$:  215-block 12
+    $$$$$:  215-block 13
+call   25 never executed
+    $$$$$:  215-block 14
+    $$$$$:  215-block 15
+call   26 never executed
+    $$$$$:  215-block 16
+    $$$$$:  215-block 17
+call   27 never executed
+        1:  216:    serv.adaugare("c","c","c",3333);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  216-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  216-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  216-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  216-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  216-block  4
+call   21 never executed
+    $$$$$:  216-block  5
+    $$$$$:  216-block  6
+call   22 never executed
+    $$$$$:  216-block  7
+    $$$$$:  216-block  8
+call   23 never executed
+    $$$$$:  216-block  9
+    $$$$$:  216-block 10
+call   24 never executed
+    $$$$$:  216-block 11
+    $$$$$:  216-block 12
+call   25 never executed
+    $$$$$:  216-block 13
+    $$$$$:  216-block 14
+call   26 never executed
+    $$$$$:  216-block 15
+    $$$$$:  216-block 16
+call   27 never executed
+        1:  217:    serv.adaugare("h","h","h",4444);
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  217-block  0
+call    4 returned 1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  217-block  1
+call    8 returned 1
+call    9 returned 1
+branch 10 taken 1 (fallthrough)
+branch 11 taken 0 (throw)
+        1:  217-block  2
+call   12 returned 1
+branch 13 taken 1 (fallthrough)
+branch 14 taken 0 (throw)
+        1:  217-block  3
+call   15 returned 1
+call   16 returned 1
+call   17 returned 1
+call   18 returned 1
+call   19 returned 1
+call   20 returned 1
+    $$$$$:  217-block  4
+call   21 never executed
+    $$$$$:  217-block  5
+    $$$$$:  217-block  6
+call   22 never executed
+    $$$$$:  217-block  7
+    $$$$$:  217-block  8
+call   23 never executed
+    $$$$$:  217-block  9
+    $$$$$:  217-block 10
+call   24 never executed
+    $$$$$:  217-block 11
+    $$$$$:  217-block 12
+call   25 never executed
+    $$$$$:  217-block 13
+    $$$$$:  217-block 14
+call   26 never executed
+    $$$$$:  217-block 15
+    $$$$$:  217-block 16
+call   27 never executed
+        -:  218:    while (true) {
+        1:  219:        meniu();
+        1:  219-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  220:        int op=8;
+        1:  221:        cin>>op;
+        1:  221-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  222:        try {
+        1:  223:            switch (op) {
+        1:  223-block  0
+branch  0 taken 0
+branch  1 taken 0
+branch  2 taken 0
+branch  3 taken 0
+branch  4 taken 0
+branch  5 taken 0
+branch  6 taken 0
+branch  7 taken 0
+branch  8 taken 0
+branch  9 taken 1
+branch 10 taken 0
+    #####:  224:                case 0: {
+    #####:  225:                    meniu_cos();
+    %%%%%:  225-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  226:                    int op2=0;
+    #####:  227:                    cin>>op2;
+    %%%%%:  227-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  228:                    if (op2==1) {
+    %%%%%:  228-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  229:                        adaugare_cos_UI();
+    %%%%%:  229-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  230:                    }
+    #####:  231:                    if (op2==2) {
+    %%%%%:  231-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  232:                        golire_cos_UI();
+    %%%%%:  232-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  233:                    }
+    #####:  234:                    if (op2==3) {
+    %%%%%:  234-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  235:                        generare_UI();
+    %%%%%:  235-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  236:                    }
+    #####:  237:                    if (op2==4) {
+    %%%%%:  237-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  238:                        afisare_UI(serv.get_cos());
+    %%%%%:  238-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  238-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    %%%%%:  238-block  2
+call    6 never executed
+    $$$$$:  238-block  3
+call    7 never executed
+    $$$$$:  238-block  4
+        -:  239:                    }
+    #####:  240:                    if (op2==5) {
+    %%%%%:  240-block  0
+branch  0 never executed
+branch  1 never executed
+    #####:  241:                        export_UI();
+    %%%%%:  241-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  242:                    }
+    #####:  243:                    break;
+    %%%%%:  243-block  0
+        -:  244:                }
+    #####:  245:                case 1:
+    #####:  246:                    adaugare_UI();
+    %%%%%:  246-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  247:                    break;
+    %%%%%:  247-block  0
+    #####:  248:                case 2:
+    #####:  249:                    stergere_UI();
+    %%%%%:  249-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  250:                    break;
+    %%%%%:  250-block  0
+    #####:  251:                case 3:
+    #####:  252:                    modificare_UI();
+    %%%%%:  252-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  253:                    break;
+    %%%%%:  253-block  0
+    #####:  254:                case 4:
+    #####:  255:                    cautare_UI();
+    %%%%%:  255-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  256:                    break;
+    %%%%%:  256-block  0
+    #####:  257:                case 5:
+    #####:  258:                    filtrare_UI(serv.get_all());
+    %%%%%:  258-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  258-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  259:                    break;
+    %%%%%:  259-block  0
+    #####:  260:                case 6:
+    #####:  261:                    sortare_UI(serv.get_all());
+    %%%%%:  261-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  261-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  262:                    break;
+    %%%%%:  262-block  0
+    #####:  263:                case 7:
+    #####:  264:                    afisare_UI(serv.get_all());
+    %%%%%:  264-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    %%%%%:  264-block  1
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  265:                    break;
+    %%%%%:  265-block  0
+    #####:  266:                case 8:
+    #####:  267:                    serv.undo();
+    %%%%%:  267-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    #####:  268:                    break;
+    %%%%%:  268-block  0
+        1:  269:                case 9:
+        1:  270:                    cout<<"Iesire...";
+        1:  270-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  271:                    return;
+        1:  271-block  0
+        1:  271-block  1
+        1:  271-block  2
+    #####:  272:                default:
+    #####:  273:                    cout<<"Nu ati introdus o optiune valida\n";
+    %%%%%:  273-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  274:            }
+    #####:  275:            cout<<'\n';
+    %%%%%:  275-block  0
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+        -:  276:        }
+    =====:  277:        catch (std::exception& exceptie) {
+    $$$$$:  277-block  0
+branch  0 never executed
+branch  1 never executed
+    $$$$$:  277-block  1
+call    2 never executed
+    =====:  278:            cout<<&exceptie<<'\n';
+call    0 never executed
+branch  1 never executed
+branch  2 never executed
+    $$$$$:  278-block  0
+call    3 never executed
+branch  4 never executed
+branch  5 never executed
+    =====:  279:        }
+    $$$$$:  279-block  0
+call    0 never executed
+    $$$$$:  279-block  1
+call    1 never executed
+    #####:  280:    }
+    %%%%%:  280-block  0
+        -:  281:}

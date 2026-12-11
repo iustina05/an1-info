@@ -1,0 +1,65 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Console.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/main.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef CONSOLE_H
+        -:    2:#define CONSOLE_H
+        -:    3:
+        -:    4:#include "Controller.h"
+        -:    5:#include "Biblioteca.h"
+        -:    6:
+        -:    7:class UI {
+        -:    8:private:
+        -:    9:    Service& serv;
+        -:   10:    void adaugare_UI();
+        -:   11:    /*
+        -:   12:    Adauga o carte in lista cartilor
+        -:   13:    return: none, afiseaza mesajul corespunzator operatiei
+        -:   14:    */
+        -:   15:
+        -:   16:    void stergere_UI();
+        -:   17:    /*
+        -:   18:    Sterge o carte din lista cartilor
+        -:   19:    return: none, afiseaza mesajul corespunzator operatiei
+        -:   20:    */
+        -:   21:
+        -:   22:    void modificare_UI();
+        -:   23:    /*
+        -:   24:    Modifica o carte din lista cartilor
+        -:   25:    return: none, afiseaza mesajul corespunzator operatiei
+        -:   26:    */
+        -:   27:
+        -:   28:    void cautare_UI(const VectorDinamic<Carte>& carti);
+        -:   29:    /*
+        -:   30:    Cauta o carte in lista cartilor
+        -:   31:    return: none, afiseaza mesajul corespunzator operatiei
+        -:   32:    */
+        -:   33:
+        -:   34:    void afisare_UI(const VectorDinamic<Carte>& carti);
+        -:   35:    /*
+        -:   36:    Afiseaza lista cartilor sau mesajul corespunzator daca aceasta este vida
+        -:   37:    return: none
+        -:   38:    */
+        -:   39:
+        -:   40:    void filtrare_UI(const VectorDinamic<Carte>& carti);
+        -:   41:    /*
+        -:   42:    Filtreaza lista cartilor dupa titlu sau anul aparitiei
+        -:   43:    return: none, afiseaza lista cartilor filtrata dupa cerinte sau un mesaj daca aceasta este vida
+        -:   44:    */
+        -:   45:
+        -:   46:    void sortare_UI(const VectorDinamic<Carte>& carti);
+        -:   47:    /*
+        -:   48:    Sorteaza lista cartilor dupa titlu/autor/an aparitie si gen
+        -:   49:    return: none, afiseaza lista cartilor sortata dupa cerinte sau un mesaj daca aceasta este vida
+        -:   50:    */
+        -:   51:
+        -:   52:public:
+function _ZN2UIC2ER7Service called 1 returned 100% blocks executed 100%
+        1:   53:    UI(Service& serv):serv{serv}{}
+        -:   54:    UI(const UI& ui)=delete;
+        -:   55:    void meniu();
+        -:   56:    void run();
+        -:   57:    ~UI()=default;
+        -:   58:};
+        -:   59:
+        -:   60:#endif //CONSOLE_H

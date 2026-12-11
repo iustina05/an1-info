@@ -1,0 +1,5 @@
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/CMakeFiles/Inchirieri_rochii.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/CMakeFiles/Inchirieri_rochii_autogen_timestamp_deps.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/Inchirieri rochii/Inchirieri rochii/cmake-build-debug-mingw/CMakeFiles/Inchirieri_rochii_autogen.dir

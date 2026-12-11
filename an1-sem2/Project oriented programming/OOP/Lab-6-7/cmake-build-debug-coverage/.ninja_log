@@ -1,0 +1,9 @@
+# ninja log v6
+109	1401	7653487019265902	CMakeFiles/Lab_6_7.dir/Tests.cpp.obj	3dab851d27902bf5
+65	875	7653487018813122	CMakeFiles/Lab_6_7.dir/Disciplina.cpp.obj	b050aabcae10242d
+1545	1799	7653487033613363	Lab_6_7.exe	a24a32eb9e5b6310
+75	1545	7653487018907947	CMakeFiles/Lab_6_7.dir/Service.cpp.obj	fb007c539a393b21
+55	978	7653487018718312	CMakeFiles/Lab_6_7.dir/main.cpp.obj	d4704c0fbbb4c940
+87	1369	7653487019033760	CMakeFiles/Lab_6_7.dir/UI.cpp.obj	7459b88c0ad7d059
+97	1340	7653487019134789	CMakeFiles/Lab_6_7.dir/Repository.cpp.obj	464f8312dcf56c62
+79	936	7715478910543643	build.ninja	b4e5411cddbf4ed4

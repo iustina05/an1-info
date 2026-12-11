@@ -1,0 +1,5 @@
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/CMakeFiles/Lab_6_7.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/CMakeFiles/Lab_6_7_autogen_timestamp_deps.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/CMakeFiles/Lab_6_7_autogen.dir

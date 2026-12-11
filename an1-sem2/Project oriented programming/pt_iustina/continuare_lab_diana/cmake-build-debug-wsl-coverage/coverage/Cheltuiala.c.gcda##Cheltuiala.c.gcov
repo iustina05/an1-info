@@ -1,0 +1,66 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/Cheltuiala.c
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl-coverage/CMakeFiles/Project1.dir/Cheltuiala.c.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl-coverage/CMakeFiles/Project1.dir/Cheltuiala.c.gcda
+        -:    0:Runs:1
+        -:    1:#include "Cheltuiala.h"
+        -:    2:
+        -:    3:#include <stdio.h>
+        -:    4:#include <stdlib.h>
+        -:    5:#include <string.h>
+        -:    6:
+function creeaza called 21 returned 100% blocks executed 67%
+       21:    7:Cheltuiala* creeaza(int nr_ap, float suma, char* tip) {
+       21:    8:    Cheltuiala* cheltuiala = malloc(sizeof(Cheltuiala));
+       21:    9:    if (!cheltuiala) {
+       21:    9-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 21
+    #####:   10:        return NULL;
+    %%%%%:   10-block  0
+        -:   11:    }
+        -:   12:
+       21:   13:    cheltuiala->nr_ap = nr_ap;
+       21:   14:    cheltuiala->suma = suma;
+        -:   15:
+       21:   16:    if (tip) {
+       21:   16-block  0
+branch  0 taken 21 (fallthrough)
+branch  1 taken 0
+       21:   17:        cheltuiala->tip = malloc(strlen(tip) + 1);
+       21:   18:        if (!cheltuiala->tip) {
+       21:   18-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 21
+    #####:   19:            free(cheltuiala);  // Eliberăm cheltuiala dacă alocarea pentru tip eșuează
+    #####:   20:            return NULL;
+    %%%%%:   20-block  0
+        -:   21:        }
+       21:   22:        strcpy(cheltuiala->tip, tip);
+       21:   22-block  0
+        -:   23:    } else {
+    #####:   24:        cheltuiala->tip = NULL;
+    %%%%%:   24-block  0
+        -:   25:    }
+        -:   26:
+       21:   27:    return cheltuiala;
+       21:   27-block  0
+        -:   28:}
+        -:   29://----------Functia modificata------------------}
+function distrugeCheltuiala called 18 returned 100% blocks executed 100%
+       18:   30:void distrugeCheltuiala(Cheltuiala* cheltuiala) {
+       18:   31:    if (cheltuiala) {
+       18:   31-block  0
+branch  0 taken 18 (fallthrough)
+branch  1 taken 0
+       18:   32:        free(cheltuiala->tip);  // Eliberăm tipul indiferent dacă e NULL sau nu (free(NULL) e safe)
+       18:   33:        free(cheltuiala);
+       18:   33-block  0
+        -:   34:    }
+       18:   35:}
+        -:   36:/* În funcția creeaza, se aloca memorie pentru cheltuiala->tip dar nu o elibera corespunzător în toate cazurile.
+        -:   37: *
+        -:   38: * Soluția este să modificăm distrugeCheltuiala:
+        -:   39: *void distrugeCheltuiala(Cheltuiala* cheltuiala) {
+        -:   40:    free(cheltuiala->tip);
+        -:   41:    free(cheltuiala);
+        -:   42:}*/

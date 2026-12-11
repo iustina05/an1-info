@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/lab6sda.dir/App.cpp.o CMakeFiles/lab6sda.dir/IteratorMultime.cpp.o CMakeFiles/lab6sda.dir/Multime.cpp.o CMakeFiles/lab6sda.dir/testExtins.cpp.o CMakeFiles/lab6sda.dir/testScurt.cpp.o -o lab6sda 

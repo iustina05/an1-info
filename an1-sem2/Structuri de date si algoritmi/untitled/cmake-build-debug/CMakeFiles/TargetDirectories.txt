@@ -1,0 +1,3 @@
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/untitled/cmake-build-debug/CMakeFiles/untitled.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/untitled/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/untitled/cmake-build-debug/CMakeFiles/rebuild_cache.dir

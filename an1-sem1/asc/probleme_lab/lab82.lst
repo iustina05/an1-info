@@ -1,0 +1,131 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit,scanf, printf , fprintf, fclose, fopen, fread, fscanf, fwrite; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                  import scanf msvcrt.dll
+    10                                  import printf msvcrt.dll
+    11                                  import fprintf msvcrt.dll
+    12                                  import fwrite msvcrt.dll
+    13                                  import fscanf msvcrt.dll
+    14                                  import fread msvcrt.dll
+    15                                  import fclose msvcrt.dll
+    16                                  import fopen msvcrt.dll
+    17                                  ; our data is declared here (the variables needed by our program)
+    18                                  segment data use32 class=data
+    19                                      ; ...
+    20 00000000 61626364652E747874-          nume_fisier db "abcde.txt", 0  ; numele fisierului care va fi creat
+    20 00000009 00                 
+    21 0000000A 7700                         mod_acces db "w", 0          ; modul de deschidere a fisierului 
+    22                                                                   ; w - pentru scriere. daca fiserul nu exista, se va crea                                   
+    23 0000000C FFFFFFFF                     descriptor_fis dd -1         ; variabila in care vom salva descriptorul fisierului - necesar pentru a putea face referire la fisier
+    24 00000010 25642000                     format db '%d ', 0
+    25 00000014 00<rept>                     sir times 100 db 0      
+    26 00000078 00<rept>                     n times 100 db 0
+    27 000000DC 255B5E245D00                 formata db '%[^$]', 0
+    28 000000E2 00000000                     literaFlag dd 0
+    29 000000E6 00000000                     locSir dd 0
+    30                                       
+    31                                  ;Se da un nume de fisier (definit in segmentul de date). Sa se creeze un fisier cu numele dat, apoi sa se citeasca de la tastatura cuvinte pana cand se citeste de la tastatura caracterul '$'. SA SE SCRIE IN FISIER D
+    32                                  ; our code starts here
+    33                                  segment code use32 class=code
+    34                                      start:
+    35                                          ;----------------------------------------
+    36                                          ; apelam fopen pentru a crea fisierul
+    37                                          ; functia va returna in EAX descriptorul fisierului sau 0 in caz de eroare
+    38                                          ; eax = fopen(nume_fisier, mod_acces)
+    39 00000000 68[0A000000]                    push dword mod_acces     
+    40 00000005 68[00000000]                    push dword nume_fisier
+    41 0000000A FF15[00000000]                  call [fopen] 
+    42 00000010 A3[0C000000]                    mov [descriptor_fis], eax   ; salvam valoarea returnata de fopen in variabila descriptor_fis
+    43 00000015 83C408                          add esp, 4*2                ; eliberam parametrii de pe stiva
+    44 00000018 83F800                          cmp eax, 0                  ; verificam daca functia fopen a creat cu succes fisierul (daca EAX != 0)
+    45 0000001B 0F84A9000000                    je final
+    46                                          
+    47                                          ;----------------------------------------
+    48 00000021 68[78000000]                    push dword n       
+    49 00000026 68[DC000000]            		push dword formata
+    50 0000002B FF15[00000000]          		call [scanf]       ; apelam functia scanf pentru citire
+    51 00000031 83C408                  		add esp, 4 * 2     ; eliberam parametrii de pe stiva
+    52                                          
+    53 00000034 FC                              cld
+    54 00000035 BF[14000000]                    mov edi, sir
+    55 0000003A BE[78000000]                    mov esi, n
+    56 0000003F BB00000000                      mov ebx, 0
+    57                                          
+    58                                      looop:
+    59 00000044 B800000000                      mov eax, 0
+    60 00000049 AC                              lodsb  
+    61 0000004A AA                              stosb
+    62                                          
+    63 0000004B 893D[E6000000]                  mov [locSir], edi
+    64                                          
+    65 00000051 3C61                            cmp al, 'a' ; a=97 in ascii  
+    66                                          
+    67 00000053 7213                            jb nu_litera_mica ; jump if below , daca e mai mic de 97 
+    68 00000055 3C7A                            cmp al, 'z'
+    69 00000057 770F                            ja nu_litera_mica ; jump if above, daca e mai mic de 122
+    70                                          ;-----------------------------------
+    71                                          litera_mica:
+    72 00000059 8B1D[E2000000]                  mov ebx, [literaFlag]
+    73 0000005F 83CB01                          OR ebx, 1
+    74 00000062 891D[E2000000]                  mov [literaFlag], ebx
+    75                                          ;------------------------------------
+    76                                          nu_litera_mica:
+    77 00000068 3C20                            cmp al, " "
+    78 0000006A 7544                            jne nu_e_spatiu
+    79                                          ;------------------------------------
+    80                                          e_spatiu:
+    81 0000006C 50                              push eax
+    82                                          
+    83 0000006D 8B3D[E6000000]                  mov edi, [locSir]
+    84 00000073 B000                            mov al, 0
+    85 00000075 AA                              stosb
+    86 00000076 893D[E6000000]                  mov [locSir], edi
+    87                                          
+    88 0000007C 58                              pop eax
+    89                                          
+    90 0000007D 833D[E2000000]01                cmp [literaFlag], dword 1
+    91 00000084 7520                            jne cuvant_terminat
+    92                                          ;-------------------------------------
+    93                                          a_avut_litera_mica:
+    94                                          
+    95 00000086 50                              push eax
+    96                                          
+    97                                          ; print sir
+    98 00000087 68[14000000]                    push dword sir
+    99 0000008C FF35[0C000000]                  push dword [descriptor_fis]
+   100 00000092 FF15[00000000]                  call [fprintf] ; scriem sirul in fisierul abcde.txt
+   101 00000098 83C408                          add esp, 4 *2
+   102                                          
+   103 0000009B C705[E2000000]0000-             mov [literaFlag], dword 0
+   103 000000A3 0000               
+   104                                          
+   105 000000A5 58                              pop eax
+   106                                          ;---------------------------------------
+   107                                          cuvant_terminat:
+   108 000000A6 C705[E6000000]-                 mov [locSir], dword sir
+   108 000000AC [14000000]         
+   109                                          ;----------------------------------------
+   110                                          nu_e_spatiu:
+   111 000000B0 8B3D[E6000000]                  mov edi, [locSir]
+   112                                          
+   113 000000B6 83F800                          cmp eax, 0 ; vedem daca caracterul introdus este ultimul
+   114 000000B9 7589                            jne looop
+   115                                          ;----------------------------------------
+   116                                          
+   117                                          ;----------------------------------------
+   118                                          ; apelam functia fclose pentru a inchide fisierul
+   119                                          ; fclose(descriptor_fis)
+   120 000000BB FF35[0C000000]                  push dword [descriptor_fis]
+   121 000000C1 FF15[00000000]                  call [fclose]
+   122 000000C7 83C404                          add esp, 4
+   123                                          done 
+   123          ******************       warning: label alone on a line without a colon might be in error [-w+orphan-labels]
+   124                                        final:
+   125                                          ; exit(0)
+   126 000000CA 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+   127 000000CC FF15[00000000]                  call    [exit]       ; call exit to terminate the program

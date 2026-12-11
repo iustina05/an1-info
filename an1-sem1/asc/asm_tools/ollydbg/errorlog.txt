@@ -1,0 +1,329 @@
+OLLYDBG EXCEPTION PROTOCOL
+
+This file is created by OllyDbg due to unrecoverable error. It
+contains data necessary to locate and remove this and previous
+errors. Please describe circumstances that preceded exception:
+
+>
+>
+>
+>
+
+and email protocol to:
+
+   Ollydbg@t-online.de
+
+Feel free to remove any private data. Thank you for your help!
+
+Operating system:   6.2.9200, platform 2 ()
+OllyDbg version:    2.01.00
+Exception code:     C0000005
+Parameters:         00000000 03B80000
+Exception address:  004ACE33
+Executable module:  C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe
+
+EAX=00000000  EBX=00000002  ECX=00000001  EDX=00000000
+ESP=00198ACC  EBP=0019AE48  ESI=03B80000  EDI=00AE04C0
+EIP=004ACE33  EFL=00210246
+
+Code dump:
+004ACDF3  95 8C EB FF  FF 52 68 58  12 55 00 E8  C1 19 03 00
+004ACE03  59 50 6A 01  6A 00 E8 FA  C3 F6 FF 83  C4 18 8D 8D
+004ACE13  38 E5 FF FF  51 E8 23 C8  FF FF 59 6A  00 E8 7B 73
+004ACE23  F5 FF 59 E8  69 C8 F8 FF  6A 01 E8 46  A0 01 00 59
+004ACE33> 8B 06 50 E8  2D 5B 01 00  59 E8 5B 8B  01 00 83 7D
+004ACE43  F4 03 75 07  B8 01 00 00  00 EB 03 8B  45 F4 5F 5E
+004ACE53  5B 8B E5 5D  C3 55 8B EC  81 C4 FC FD  FF FF 53 56
+004ACE63  57 8B 75 10  8B 7D 0C 8B  5D 08 85 DB  74 04 85 F6
+004ACE73  75 07 33 C0  E9 A6 00 00  00 8D 55 FC  52 56 E8 8E
+004ACE83  81 FD FF 83  C4 08 85 C0  75 07 33 C0  E9 8E 00 00
+
+Stack dump:
+00198ACC  005D58C8 03B80000 00000001 00000020  ÈX]...¸..... ...
+00198ADC  D9F903FB 01DB7FF4 EBE4DA3A 01DB7FF4  û.ùÙôÛ.:ÚäëôÛ.
+00198AEC  D9F95223 01DB7FF4 DC6D93AD 00000000  #RùÙôÛ.­“mÜ....
+00198AFC  0000060A 00000001 00010000 00000217  ................
+00198B0C  00000000 00000000 00000000 00A25440  ............@T¢.
+00198B1C  00000000 00000000 00000000 00000000  ................
+00198B2C  3FE00000 00000000 00000000 00000000  ..à?............
+00198B3C  01800009 FFFFFFFF 00000000 0000000A  ..€.............
+00198B4C  00000000 FFDE0E17 FFFFFFFF 0001423C  ......Þ.....<B..
+00198B5C  0401DE01 18CDEA8D 00000000 FFDE0E17  .Þ..êÍ.......Þ.
+00198B6C  FFFFFFFF 0001423C 0401DE01 18CDEA8D  ....<B...Þ..êÍ.
+00198B7C  00000000 FFDE0E17 FFFFFFFF 0001423C  ......Þ.....<B..
+00198B8C  0401DE01 18CDEA8D 00000000 0019CA10  .Þ..êÍ......Ê..
+00198B9C  00449D89 00000000 00532110 00198BC0  ‰D......!S.À‹..
+00198BAC  00532176 001995E0 75DD165C 77914737  v!S.à•..\.Ýu7G‘w
+00198BBC  DE010E17 00000060 00198D80 00198DC8  ...Þ`...€..È..
+00198BCC  00198D70 77914748 005B0072 005D0035  p..HG‘wr.[.5.].
+00198BDC  00000000 00000000 00000000 00000000  ................
+00198BEC  00000000 00000000 00000000 00000000  ................
+00198BFC  5231E2A8 00000000 00000000 00000000  ¨â1R............
+00198C0C  00000000 00000000 00000000 00000000  ................
+00198C1C  00000000 00000000 00000000 00000000  ................
+00198C2C  00000000 00198C70 778D8733 00000000  ....pŒ..3‡w....
+00198C3C  75DD165C 00000030 00000021 001991F0  \.Ýu0...!...ð‘..
+00198C4C  00000005 00000001 00100020 FFFFFFFF  ........ .......
+00198C5C  00198EE0 DE010E17 778D87C8 00000E17  àŽ.....ÞÈ‡w....
+00198C6C  00198C78 00198CD4 75E1F1AB DE010E17  xŒ..ÔŒ..«ñáu...Þ
+00198C7C  0000015C 00000021 001991F0 00000005  \...!...ð‘......
+00198C8C  00000001 00100020 00198EE0 00000001  .... ...àŽ......
+00198C9C  FFFFFFFF 00000021 00198EE0 00198EE0  ....!...àŽ..àŽ..
+00198CAC  DE010E17 00198CE4 DE010E17 00000030  ...ÞäŒ.....Þ0...
+00198CBC  00198CC8 0000015C 00000000 FFDE0E17  ÈŒ..\.........Þ.
+
+Stack walk:
+0019AE48  0019BE20 00416D10 03B80000 00000000 00000000 00000000 
+          02870000 00416C9D 0019DEBC 0019AE88 00400000 00004000 
+          (C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe)
+0019BE20  0019BE38 0044FAC0 02870000 005D5568 03BD0000 00000000 
+          0019F22C 00451F03 00000001 9E0A6463 00000001 0050EC4C 
+          (C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe)
+0019BE38  0019F22C 00451F03 00000001 9E0A6463 00000001 0050EC4C 
+          00000000 00000000 00000000 00A2584C 00A2589C 0019BF60 
+          (C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe)
+0019F22C  0019FF3C 004105F2 00000000 004F6198 00A073FF 00000020 
+          0000003A 7FFFFFFF 7FFFFFFF FFFFFFFF FFFFFFFF 7FFE0000 
+          (C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe)
+0019FF3C  0019FF6C 004F1067 00400000 00000000 00A073FF 0000000A 
+          00401000 00401000 00251000 00000000 0019FFCC 004E87C0 
+          (C:\Users\Admin\Desktop\asm_tools\ollydbg\ollydbg.exe)
+0019FF6C  0019FF84 00000000 004F6198 76BD7BA9 00251000 76BD7B90 
+          0019FFDC 77A0C0CB 00251000 63CD61E7 00000000 00000000 
+0019FF84  0019FFDC 77A0C0CB 00251000 63CD61E7 00000000 00000000 
+          00251000 00000000 00000000 00000000 00000000 00000000 
+          (C:\WINDOWS\SYSTEM32\ntdll.dll)
+0019FFDC  0019FFEC 77A0C04F FFFFFFFF 77A3A0D4 00000000 00000000 
+          00401000 00251000 00000000 78746341 00000020 00000001 
+          (C:\WINDOWS\SYSTEM32\ntdll.dll)
+
+[Settings]
+Check DLL versions=0
+GUI language=0
+Topmost window=0
+Show main menu items that don't apply=0
+Show popup items that don't apply=0
+Show toolbar=1
+Use system colours in toolbar=0
+Status in toolbar=0
+Flash duration=1
+Autoupdate interval=4
+Mode of main window=0
+Restore windows=1
+Bring OllyDbg to top on pause=1
+Restore window positions=1
+Restore width of columns=0
+Restore sorting criterium=1
+Highlight sorted column=1
+Right click selects=1
+Index of default font=1
+Index of default UNICODE font=3
+Index of default colours=1
+Code highlighting=0
+Horizontal scroll=0
+Snow-free drawing=1
+Append arguments=1
+Allow diacritical symbols=0
+Decode pascal strings=1
+Use IsTextUnicode=0
+String decoding=0
+File graph mode=1
+Put ASCII text to clipboard=0
+Monitor internal memory allocation=0
+Dialog font mode=0
+Font in dialogs=0
+Align dialogs=1
+Global search=1
+Aligned search=1
+Search accuracy=0
+Ignore case=0
+Search direction=1
+Floating search with margin=0
+Allow extra commands in sequence=1
+Allow jumps into the sequence=0
+Keep size of hex edit selection=1
+List sorting mode=0
+Modify FPU tag=0
+MMX display mode=0
+Show tooltips in dialog windows=1
+X options coordinate=0
+Y options coordinate=43
+Last selected options pane=25
+Last edited font in options=1
+Last edited scheme in options=0
+Last edited colour index in options=0
+Last edited highlighting in options=1
+Last edited highlighting index in options=11
+Warnmode when not administrator=0
+Warnmode for packed code in Analyzer=0
+Warnmode when INT3 breakpoint is corrupt=0
+Warnmode when breakpoint set on non-command=0
+Warnmode when EIP set on non-command=0
+Warnmode when clipboard size too large=0
+Warnmode when all threads are suspended=0
+Warnmode when thread is changed=0
+Warnmode when process is still running=6
+Warnmode when active when closing OllyDbg=6
+Warnmode when unable to close process=0
+Warnmode when executable differs from udd=6
+Warnmode when INT3 in udd has different cmd=0
+Warnmode when fixups are modified=0
+Warnmode when IAT is copied back to exe=0
+Warnmode when IAT is autocopied back to exe=0
+Warnmode when copy of executable file changed=0
+Warnmode when memory breakpoint on stack=0
+Warnmode when modified debug registers=1
+Warnmode when launching loaddll=0
+Warnmode when EIP inside the patch=0
+Only ASCII printable in dump=0
+Code page for ASCII dumps=1252
+Code page for multibyte dumps=65001
+Underline fixups=1
+Show jump direction=1
+Show jump path=1
+Show grayed path if jump is not taken=1
+Fill rest of command with NOPs=1
+Action on letter key in Disassembler=1
+Wide characters in UNICODE dumps=1
+Disable GDI scripting support=0
+Automatically backup user code=0
+Visible lines when scrolling disasm=1
+IDEAL disassembling mode=0
+Disassemble in lowercase=0
+Separate arguments with TAB=0
+Extra space between arguments=0
+Show default segments=1
+Always show memory size=1
+NEAR jump modifiers=0
+Alternative forms of conditional commands=1
+Use short form of string commands=0
+Use RET instead of RETN=0
+SSE size decoding mode=0
+Jump hint decoding mode=0
+Size sensitive mnemonics=1
+Top of FPU stack=1
+Show symbolic addresses=1
+Show local module names=0
+Demangle symbolic names=0
+Show call arguments=0
+Type of break command=0
+Use hardware breakpoints for stepping=1
+Hide unimportant handles=1
+Show original handle names=0
+Permanent breakpoints on system code=0
+First pause=3
+Pause on attach=1
+Pause on Loaddll=1
+Assume flat selectors=0
+Ignore access violations in KERNEL32=1
+Ignore INT3 in MSCORWKS=1
+Ignore INT3=0
+Ignore TRAP=0
+Ignore access violations=0
+Ignore division by 0=0
+Ignore illegal instructions=0
+Ignore all FPU exceptions=0
+Ignore all service exceptions=1
+Ignore custom exception ranges=0
+Call UnhandledExceptionFilter=0
+Report ignored exceptions to log=1
+Autoreturn=0
+Use DebugBreakProcess=0
+Use ExitProcess=1
+Warn when frequent breaks=1
+Allow command emulation=1
+Debug child processes=0
+Animation delay index=0
+Stop on new DLL=0
+Stop on DLL unload=0
+Stop only on selected modules=0
+Stop on debug string=0
+Stop on new thread=0
+Stop on thread end=0
+Enable use of debugging data=1
+Use dbghelp to walk stack=0
+Use Microsoft Symbol Server=0
+Hide missing source files=1
+Hide internal compiler names=1
+Skip leading spaces from source=1
+Hide Call DLL window on call=0
+Pause after call to DLL is finished=1
+Allow .NET debugging=0
+Scan registry for GUIDs on starup=0
+Run trace protocolling options=0
+Run trace buffer size index=2
+Trace over system DLLs=1
+Trace over string commands=1
+Save traced commands=0
+Save accessed memory to trace=0
+Save FPU registers to trace=0
+Synchronize CPU and Run trace=1
+Set breakpoints on callbacks in hit trace=0
+Hit trace mode for indirect jumps=0
+Stop hit trace if not command=0
+Hit trace outside the code section=2
+Keep hit trace between sessions=1
+Show symbolic names in protocol range list=0
+Allow automatic SFX extraction=1
+SFX extraction mode=0
+Use real SFX entry from previous run=1
+Ignore SFX exceptions=1
+Use predictions in search=1
+References include indirect jumps=1
+Add origin to search results=0
+Default resource language=9
+Gray inactive windows=1
+Gray register names=0
+Center FOLLOWed command=1
+Decode registers for any IP=1
+Hide current registers warning=0
+Remove code hilite on register hilite=1
+Automatically select register type=0
+Enable SSE registers=1
+Label display mode=0
+Highlight symbolic labels=0
+Log buffer size index=2
+Tabulate columns in log file=0
+Append data to existing log file=0
+Auto analysis=3
+No predicted registers in system DLLs=0
+Fuzzy analysis=1
+Report problems during analysis=0
+Decode tricks=1
+Mark tricks=0
+Search for library functions=1
+Decode ifs as switches=0
+Mark only important operands=0
+Functions preserve registers=1
+Ignore braces in udd path=1
+Guess number of arguments=1
+Guess arguments from mangled names=0
+Guess meaning of guessed arguments=1
+Show uncertain arguments=1
+Rename value dependent arguments=0
+Show predicted values=1
+Show ARG and LOCAL in disassembly=1
+Use symbolic names for ARG and LOCAL=0
+Show ARG and LOCAL in comments=1
+Show loops=1
+Accept far calls and returns=0
+Accept direct segment modifications=0
+Accept privileged commands=0
+Accept I/O commands=0
+Accept NOPs=1
+Accept shifts out of range=0
+Accept superfluous prefixes=0
+Accept default prefixes=1
+Accept valid LOCK prefixes=1
+Accept unaligned stack operations=1
+Accept suspicious ESP operations=0
+Accept non-standard command forms=1
+Accept access to nonexisting memory=0
+Accept interrupt commands=0
+Block external WM_CLOSE=1
+Activate speech=0
+Translate commands and registers=1
+Skip leading zeros in hex numbers=1
+
+---------------------------------------------------------------
+

@@ -1,0 +1,46 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/main.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Repository.h"
+        -:    2:#include "Controller.h"
+        -:    3:#include "Console.h"
+        -:    4:#include "Teste.h"
+        -:    5:
+function main called 1 returned 100% blocks executed 58%
+        1:    6:int main() {
+        2:    7:    File repo("Fisier.txt");
+        1:    7-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:    7-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+call    7 returned 1
+    $$$$$:    7-block  2
+    $$$$$:    7-block  3
+        1:    8:    Service serv{repo};
+call    0 returned 1
+        1:    9:    UI ui{serv};
+call    0 returned 1
+        1:   10:    teste();
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   11:    ui.run();
+        1:   11-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   12:    return 0;
+        1:   13:}
+        1:   13-block  0
+call    0 returned 1
+call    1 returned 1
+    $$$$$:   13-block  1
+call    2 never executed
+    $$$$$:   13-block  2
+call    3 never executed

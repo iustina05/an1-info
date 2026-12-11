@@ -1,0 +1,3 @@
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++/cmake-build-debug/CMakeFiles/Proiect_C__.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++/cmake-build-debug/CMakeFiles/rebuild_cache.dir

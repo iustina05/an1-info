@@ -1,0 +1,83 @@
+     1                                  bits 32
+     2                                  global start
+     3                                  
+     4                                  extern exit
+     5                                  import exit msvcrt.dll
+     6                                  
+     7                                  ; segmentul de date in care se vor defini variabilele 
+     8                                  segment data use32 class=data
+     9                                  
+    10                                  ; Dandu-se un sir de octeti si un subsir al sau, sa se elimine din primul
+    11                                  ; sir toate aparitiile subsirului. 
+    12                                  
+    13 00000000 313533343935333930-     a db '1', '5', '3', '4', '9', '5', '3', '9', '0', '4', '7', '5', '3', '8', '5'
+    13 00000009 343735333835       
+    14                                  la equ $-a
+    15 0000000F 3533                    b db '5', '3'
+    16                                  lb equ $-b
+    17                                  
+    18                                  ; segmentul de cod
+    19                                  segment code use32 class=code
+    20                                  
+    21                                  start:
+    22 00000000 BE[00000000]                mov esi, a
+    23 00000005 B90F000000                  mov ecx, la
+    24                                      
+    25 0000000A FC                          cld
+    26                                      
+    27 0000000B E344                        jecxz fin
+    28                                      
+    29                                      looop:
+    30 0000000D 51                              push ecx
+    31 0000000E 56                              push esi
+    32                                          
+    33                                          ; pentru urmatoarele lb caractere
+    34                                          ; comparam din A cu B
+    35 0000000F B902000000                      mov ecx, lb
+    36 00000014 BF[0F000000]                    mov edi, b
+    37                                          
+    38 00000019 BA01000000                      mov edx, 1      ; scadere din index pentru eliminare
+    39 0000001E BB00000000                      mov ebx, 0      ; scadere din lungime pentru eliminare
+    40                                          
+    41                                          looopSubsir:
+    42 00000023 AC                                  lodsb   ; AL <- [ESI]
+    43 00000024 AE                                  scasb   ; AL == [EDI]
+    44                                   ; comparam el din a cu cele din b (el din al cu cele din edi  )         
+    45 00000025 7522                                jne endLoop
+    46                                              
+    47 00000027 E2FA                                loop looopSubsir
+    48                                          
+    49                                          eliminareSubsir:
+    50 00000029 BA00000000                          mov edx, 0      ; nu mai avansam ESI initial
+    51 0000002E BB02000000                          mov ebx, lb     ; eliminam ce am eliminat
+    52 00000033 83EB01                              sub ebx, 1
+    53                                              
+    54 00000036 B90F000000                          mov ecx, la     ; eliminam pentru o lungime de
+    55                                                              ; (lungime sir - pozitie curenta + start sir)
+    56 0000003B 29F1                                sub ecx, esi
+    57 0000003D 81C1[00000000]                      add ecx, a
+    58                                              
+    59                                              ; ESI = Pozitia curenta in a
+    60                                              ; EDI = ESI initial
+    61 00000043 5F                                  pop edi
+    62 00000044 57                                  push edi
+    63                                              
+    64                                              looopElim: ;elimina elemente ia de pe pozitii mai mari le muta mai in fata , sterge ce  a ramas
+    65 00000045 AC                                      lodsb 
+    66 00000046 AA                                      stosb
+    67 00000047 E2FC                                    loop looopElim
+    68                                              
+    69                                              
+    70                                          
+    71                                          endLoop:
+    72 00000049 5E                                  pop esi
+    73 0000004A 59                                  pop ecx
+    74                                          
+    75 0000004B 01D6                                add esi, edx
+    76 0000004D 29D9                                sub ecx, ebx
+    77 0000004F E2BC                                loop looop
+    78                                      
+    79                                  fin:    
+    80                                      ; exit(0)
+    81 00000051 6A00                        push dword 0
+    82 00000053 FF15[00000000]              call [exit]

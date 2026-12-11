@@ -1,0 +1,3 @@
+/mnt/c/Users/Admin/Desktop/an1-sem2/Algoritmica grafurilor/llab4/cmake-build-debug/CMakeFiles/llab4.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Algoritmica grafurilor/llab4/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Admin/Desktop/an1-sem2/Algoritmica grafurilor/llab4/cmake-build-debug/CMakeFiles/rebuild_cache.dir

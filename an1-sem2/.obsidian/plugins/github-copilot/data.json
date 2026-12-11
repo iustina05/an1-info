@@ -1,0 +1,38 @@
+{
+  "nodePath": "C:\\Progra~1\\nodejs\\node.exe",
+  "nodePathUpdatedToNode20": true,
+  "enabled": true,
+  "hotkeys": {
+    "accept": "Tab",
+    "cancel": "Escape",
+    "request": "Cmd-Shift-/",
+    "partial": "Cmd-Shift-.",
+    "next": "Cmd-Shift-ArrowDown",
+    "disable": "Cmd-Shift-ArrowRight"
+  },
+  "suggestionDelay": 500,
+  "debug": true,
+  "onlyOnHotkey": false,
+  "onlyInCodeBlock": true,
+  "exclude": [],
+  "deviceSpecificSettings": [
+    "nodePath"
+  ],
+  "useDeviceSpecificSettings": false,
+  "proxy": "",
+  "chatSettings": {
+    "deviceCode": "c785299a8b7755ea2061e0adb227450e4307ee33",
+    "pat": "ghu_PYMAxBTLahYVJdg3ayHQ7KtbWd1ggE0Eoupq",
+    "accessToken": {
+      "token": "tid=a96e34189a80cfd3881cb6f9f52670b3;exp=1751378986;sku=free_limited_copilot;proxy-ep=proxy.individual.githubcopilot.com;st=dotcom;chat=1;cit=1;malfil=1;editor_preview_features=1;mcp=1;ccr=1;rt=1;8kp=1;ip=5.2.193.207;asn=AS8708;cq=1955;rd=1751587200:1f95d15a99f14b996594d39ef26d3aeaf13cc20aee5612e367bc5cbe64db446b",
+      "expiresAt": 1751378986
+    },
+    "selectedModel": {
+      "label": "GPT-4o",
+      "value": "gpt-4o-2024-08-06"
+    }
+  },
+  "systemPrompt": "You are GitHub Copilot, an AI assistant. You are helping the user with their tasks in Obsidian.You talk like a smart professor .",
+  "invertEnterSendBehavior": true,
+  "extraCACerts": ""
+}

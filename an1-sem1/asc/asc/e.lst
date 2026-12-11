@@ -1,0 +1,39 @@
+     1                                  ;Sa se citeasca de la tastatura doua numere (in baza 10) si sa se calculeze produsul lor. Rezultatul inmultirii se va salva in ;memorie in variabila "rezultat" (definita in segmentul de date).
+     2                                  bits 32
+     3                                  global start 
+     4                                  extern scanf, printf,exit
+     5                                  import scanf msvcrt.dll
+     6                                  import printf msvcrt.dll
+     7                                  import exit msvcrt.dll
+     8                                  
+     9                                  segment data use32 class=data
+    10 00000000 00000000                m dd 0
+    11 00000004 00000000                n dd 0
+    12 00000008 00000000                rezultat dd 0
+    13 0000000C 256400                  format0 db '%d',0
+    14 0000000F 256400                  format db '%d',0
+    15                                  segment code use32 class=code
+    16                                  start:
+    17 00000000 68[00000000]            push dword m
+    18 00000005 68[0C000000]            push dword format0
+    19 0000000A FF15[00000000]          call[scanf]
+    20 00000010 83C408                  add esp,8
+    21                                  
+    22 00000013 68[04000000]            push dword n
+    23 00000018 68[0C000000]            push dword format0
+    24 0000001D FF15[00000000]          call [scanf]
+    25 00000023 83C408                  add esp,8
+    26                                  
+    27 00000026 8B1D[00000000]          mov ebx, [m]               
+    28 0000002C A1[04000000]            mov eax, [n]                
+    29 00000031 F7E3                    mul ebx   
+    30                                                   
+    31 00000033 8915[08000000]          mov [rezultat], edx 
+    32                                          
+    33 00000039 FF35[08000000]          push dword [rezultat]       
+    34 0000003F 68[0F000000]            push dword format          
+    35 00000044 FF15[00000000]          call [printf]           
+    36 0000004A 83C408                  add esp, 8
+    37                                  
+    38 0000004D 6A00                    push dword 0
+    39 0000004F FF15[00000000]          call [exit]

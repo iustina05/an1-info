@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/matricecondpecoloane" -B "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/matricecondpecoloane/cmake-build-debug"
+-- Configuring done (0.3s)
+-- Generating done (0.4s)
+-- Build files have been written to: /mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/matricecondpecoloane/cmake-build-debug

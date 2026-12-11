@@ -1,0 +1,738 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Controller.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Controller.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Controller.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Controller.h"
+        -:    2:#include <chrono>
+        -:    3:#include <random>
+        -:    4:#include<string>
+        -:    5:#include<fstream>
+        -:    6:#include<memory>
+        -:    7:
+function _ZN7Service8adaugareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 16 returned 94% blocks executed 55%
+       16:    8:void Service::adaugare(const string& titlu, const string& autor, const string& gen, const int& an_ap){
+       32:    9:    const Carte carte{titlu, autor, gen, an_ap};
+       16:    9-block  0
+call    0 returned 16
+branch  1 taken 16 (fallthrough)
+branch  2 taken 0 (throw)
+       16:    9-block  1
+call    3 returned 16
+branch  4 taken 16 (fallthrough)
+branch  5 taken 0 (throw)
+       16:    9-block  2
+call    6 returned 16
+branch  7 taken 16 (fallthrough)
+branch  8 taken 0 (throw)
+       16:    9-block  3
+call    9 returned 16
+branch 10 taken 16 (fallthrough)
+branch 11 taken 0 (throw)
+call   12 returned 16
+call   13 returned 16
+    $$$$$:    9-block  4
+    $$$$$:    9-block  5
+    $$$$$:    9-block  6
+       16:   10:    repo.adaugare(carte);
+call    0 returned 16
+branch  1 taken 15 (fallthrough)
+branch  2 taken 1 (throw)
+       15:   11:    undoActions.push_back(std::make_unique<UndoAdaugare>(repo, carte));
+       15:   11-block  0
+call    0 returned 15
+branch  1 taken 15 (fallthrough)
+branch  2 taken 0 (throw)
+       15:   11-block  1
+call    3 returned 15
+call    4 returned 15
+branch  5 taken 15 (fallthrough)
+branch  6 taken 0 (throw)
+       15:   11-block  2
+call    7 returned 15
+call    8 returned 15
+    $$$$$:   11-block  3
+call    9 never executed
+    $$$$$:   11-block  4
+    $$$$$:   11-block  5
+call   10 never executed
+    $$$$$:   11-block  6
+       16:   12:}
+call    0 returned 15
+        1:   12-block  0
+call    1 returned 1
+        -:   13:
+function _ZN7Service8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 11 returned 91% blocks executed 58%
+       11:   14:void Service::stergere(const string& titlu, const string& autor) {
+       11:   15:    Carte c = repo.cautare(titlu, autor);
+       11:   15-block  0
+call    0 returned 11
+branch  1 taken 10 (fallthrough)
+branch  2 taken 1 (throw)
+       10:   15-block  1
+call    3 returned 10
+branch  4 taken 10 (fallthrough)
+branch  5 taken 0 (throw)
+       10:   16:    repo.stergere(titlu, autor);
+       10:   16-block  0
+call    0 returned 10
+branch  1 taken 10 (fallthrough)
+branch  2 taken 0 (throw)
+       10:   17:    undoActions.push_back(std::make_unique<UndoStergere>(repo, c));  // Fixed syntax
+       10:   17-block  0
+call    0 returned 10
+branch  1 taken 10 (fallthrough)
+branch  2 taken 0 (throw)
+       10:   17-block  1
+call    3 returned 10
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   17-block  2
+call    7 returned 10
+call    8 returned 10
+    $$$$$:   17-block  3
+call    9 never executed
+    $$$$$:   17-block  4
+    $$$$$:   17-block  5
+call   10 never executed
+    $$$$$:   17-block  6
+       10:   18:}
+call    0 returned 10
+    $$$$$:   18-block  0
+call    1 never executed
+        -:   19:
+function _ZN7Service10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 2 returned 50% blocks executed 58%
+        2:   20:void Service::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+        2:   21:    Carte c=repo.cautare(titlu, autor);
+        2:   21-block  0
+call    0 returned 2
+branch  1 taken 1 (fallthrough)
+branch  2 taken 1 (throw)
+        1:   21-block  1
+call    3 returned 1
+branch  4 taken 1 (fallthrough)
+branch  5 taken 0 (throw)
+        1:   22:    repo.modificare(titlu, autor, gen, an_ap);
+        1:   22-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   23:    undoActions.push_back(std::make_unique<UndoModificare>(repo,c));
+        1:   23-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:   23-block  1
+call    3 returned 1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:   23-block  2
+call    7 returned 1
+call    8 returned 1
+    $$$$$:   23-block  3
+call    9 never executed
+    $$$$$:   23-block  4
+    $$$$$:   23-block  5
+call   10 never executed
+    $$$$$:   23-block  6
+        1:   24:}
+call    0 returned 1
+    $$$$$:   24-block  0
+call    1 never executed
+        -:   25:
+function _ZNK7Service7cautareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 2 returned 50% blocks executed 100%
+        2:   26:const Carte Service::cautare(const string& titlu, const string& autor)const {
+        2:   27:    return repo.cautare(titlu, autor);
+        2:   27-block  0
+call    0 returned 1
+call    1 returned 1
+        -:   28:}
+        -:   29:
+function _ZNK7Service7get_allEv called 7 returned 100% blocks executed 100%
+        7:   30:const vector<Carte>& Service::get_all()const {
+        7:   31:    return repo.get_all();
+        7:   31-block  0
+call    0 returned 7
+        -:   32:}
+        -:   33:
+function _ZN7Service14filtrare_titluERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPiRi called 2 returned 100% blocks executed 100%
+        2:   34:void Service::filtrare_titlu(const string& titlu, int rez[], int &k) {
+        2:   35:    int i=0;
+        2:   36:    k=0;
+       12:   37:    for (const auto& carte:repo.get_all()) {
+        2:   37-block  0
+call    0 returned 2
+call    1 returned 2
+call    2 returned 2
+       10:   37-block  1
+call    3 returned 10
+       12:   37-block  2
+call    4 returned 12
+branch  5 taken 10
+branch  6 taken 2 (fallthrough)
+       10:   38:        if (carte.get_titlu()==titlu) {
+call    0 returned 10
+branch  1 taken 10 (fallthrough)
+branch  2 taken 0 (throw)
+       10:   38-block  0
+call    3 returned 10
+call    4 returned 10
+branch  5 taken 1 (fallthrough)
+branch  6 taken 9
+        1:   39:            rez[++k]=i;
+        1:   39-block  0
+        -:   40:        }
+       10:   41:        i++;
+       10:   41-block  0
+call    0 returned 10
+        -:   42:    }
+        2:   43:}
+        2:   43-block  0
+        -:   44:
+function _ZN7Service14filtrare_an_apERKiPiRi called 2 returned 100% blocks executed 100%
+        2:   45:void Service::filtrare_an_ap(const int& an_ap, int rez[], int &k) {
+        2:   46:    int i=0;
+       12:   47:    for (const auto& carte:repo.get_all()) {
+        2:   47-block  0
+call    0 returned 2
+call    1 returned 2
+call    2 returned 2
+       10:   47-block  1
+call    3 returned 10
+       12:   47-block  2
+call    4 returned 12
+branch  5 taken 10
+branch  6 taken 2 (fallthrough)
+       10:   48:        if (carte.get_an_ap()==an_ap) {
+call    0 returned 10
+branch  1 taken 10 (fallthrough)
+branch  2 taken 0 (throw)
+       10:   48-block  0
+branch  3 taken 1 (fallthrough)
+branch  4 taken 9
+        1:   49:            rez[++k]=i;
+        1:   49-block  0
+        -:   50:        }
+       10:   51:        i++;
+       10:   51-block  0
+call    0 returned 10
+        -:   52:    }
+        2:   53:}
+        2:   53-block  0
+        -:   54:
+function _Z9cmp_titluRK5CarteS1_ called 10 returned 100% blocks executed 77%
+       10:   55:bool cmp_titlu(const Carte& c1, const Carte& c2) {
+       10:   56:    return c1.get_titlu()>c2.get_titlu();
+       10:   56-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   56-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   56-block  2
+call    7 returned 10
+call    8 returned 10
+call    9 returned 10
+call   10 returned 10
+       10:   56-block  3
+    $$$$$:   56-block  4
+call   11 never executed
+    $$$$$:   56-block  5
+        -:   57:}
+        -:   58:
+function _Z9cmp_autorRK5CarteS1_ called 10 returned 100% blocks executed 77%
+       10:   59:bool cmp_autor(const Carte& c1, const Carte& c2) {
+       10:   60:    return c1.get_autor()>c2.get_autor();
+       10:   60-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   60-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   60-block  2
+call    7 returned 10
+call    8 returned 10
+call    9 returned 10
+call   10 returned 10
+       10:   60-block  3
+    $$$$$:   60-block  4
+call   11 never executed
+    $$$$$:   60-block  5
+        -:   61:}
+        -:   62:
+function _Z10cmp_an_genRK5CarteS1_ called 10 returned 100% blocks executed 84%
+       10:   63:bool cmp_an_gen(const Carte& c1, const Carte& c2) {
+       10:   64:    if (c1.get_an_ap()==c2.get_an_ap()) {
+       10:   64-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 1 (fallthrough)
+branch  3 taken 9
+        1:   65:        return c1.get_gen()>c2.get_gen();
+        1:   65-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   65-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:   65-block  2
+call    7 returned 1
+call    8 returned 1
+call    9 returned 1
+call   10 returned 1
+    $$$$$:   65-block  3
+call   11 never executed
+    $$$$$:   65-block  4
+        -:   66:    }
+        9:   67:    return c1.get_an_ap()>c2.get_an_ap();
+        9:   67-block  0
+call    0 returned 9
+call    1 returned 9
+        -:   68:}
+        -:   69:
+function _ZNK7Service7sortareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPi called 3 returned 100% blocks executed 96%
+        3:   70:void Service::sortare(const string& prop, int rez[])const {
+        3:   71:    int aux=0,i=0;
+        3:   72:    vector<Carte> carti=repo.get_all();
+        3:   72-block  0
+call    0 returned 3
+call    1 returned 3
+branch  2 taken 3 (fallthrough)
+branch  3 taken 0 (throw)
+       18:   73:    while (i<carti.size()) {
+        3:   73-block  0
+       18:   73-block  1
+call    0 returned 18
+branch  1 taken 15
+branch  2 taken 3 (fallthrough)
+       15:   74:        rez[i]=i;
+       15:   75:        i++;
+       15:   75-block  0
+        -:   76:    }
+        3:   77:    if (prop=="titlu") {
+        3:   77-block  0
+call    0 returned 3
+branch  1 taken 1 (fallthrough)
+branch  2 taken 2
+        1:   78:        i=0;
+        6:   79:        while (i<carti.size()) {
+        1:   79-block  0
+        6:   79-block  1
+call    0 returned 6
+branch  1 taken 5
+branch  2 taken 1
+       15:   80:            for (int j=i+1;j<carti.size();j++) {
+        5:   80-block  0
+       10:   80-block  1
+       15:   80-block  2
+call    0 returned 15
+branch  1 taken 10
+branch  2 taken 5 (fallthrough)
+       10:   81:                if (cmp_titlu(carti[rez[i]],carti[rez[j]])) {
+       10:   81-block  0
+call    0 returned 10
+call    1 returned 10
+call    2 returned 10
+branch  3 taken 10 (fallthrough)
+branch  4 taken 0 (throw)
+       10:   81-block  1
+branch  5 taken 4 (fallthrough)
+branch  6 taken 6
+        4:   82:                    aux=rez[i];
+        4:   83:                    rez[i]=rez[j];
+        4:   84:                    rez[j]=aux;
+        4:   84-block  0
+        -:   85:                }
+        -:   86:            }
+        5:   87:            i++;
+        5:   87-block  0
+        -:   88:        }
+        -:   89:    }
+        2:   90:    else if (prop=="autor") {
+        2:   90-block  0
+call    0 returned 2
+branch  1 taken 1 (fallthrough)
+branch  2 taken 1
+        1:   91:        i=0;
+        6:   92:        while (i<carti.size()) {
+        1:   92-block  0
+        6:   92-block  1
+call    0 returned 6
+branch  1 taken 5
+branch  2 taken 1
+       15:   93:            for (int j=i+1;j<carti.size();j++) {
+        5:   93-block  0
+       10:   93-block  1
+       15:   93-block  2
+call    0 returned 15
+branch  1 taken 10
+branch  2 taken 5 (fallthrough)
+       10:   94:                if (cmp_autor(carti[rez[i]],carti[rez[j]])) {
+       10:   94-block  0
+call    0 returned 10
+call    1 returned 10
+call    2 returned 10
+branch  3 taken 10 (fallthrough)
+branch  4 taken 0 (throw)
+       10:   94-block  1
+branch  5 taken 4 (fallthrough)
+branch  6 taken 6
+        4:   95:                    aux=rez[i];
+        4:   96:                    rez[i]=rez[j];
+        4:   97:                    rez[j]=aux;
+        4:   97-block  0
+        -:   98:                }
+        -:   99:            }
+        5:  100:            i++;
+        5:  100-block  0
+        -:  101:        }
+        -:  102:    }
+        -:  103:    else {
+        1:  104:        i=0;
+        6:  105:        while (i<carti.size()) {
+        1:  105-block  0
+        6:  105-block  1
+call    0 returned 6
+branch  1 taken 5
+branch  2 taken 1 (fallthrough)
+       15:  106:            for (int j=i+1;j<carti.size();j++) {
+        5:  106-block  0
+       10:  106-block  1
+       15:  106-block  2
+call    0 returned 15
+branch  1 taken 10
+branch  2 taken 5 (fallthrough)
+       10:  107:                if (cmp_an_gen(carti[rez[i]],carti[rez[j]])) {
+       10:  107-block  0
+call    0 returned 10
+call    1 returned 10
+call    2 returned 10
+branch  3 taken 10 (fallthrough)
+branch  4 taken 0 (throw)
+       10:  107-block  1
+branch  5 taken 3 (fallthrough)
+branch  6 taken 7
+        3:  108:                    aux=rez[i];
+        3:  109:                    rez[i]=rez[j];
+        3:  110:                    rez[j]=aux;
+        3:  110-block  0
+        -:  111:                }
+        -:  112:            }
+        5:  113:            i++;
+        5:  113-block  0
+        -:  114:        }
+        -:  115:    }
+        3:  116:}
+        3:  116-block  0
+call    0 returned 3
+    $$$$$:  116-block  1
+call    1 never executed
+        -:  117:
+function _ZN7Service4undoEv called 3 returned 67% blocks executed 68%
+        3:  118:void Service::undo() {
+        3:  119:    if (undoActions.empty()) {
+        3:  119-block  0
+call    0 returned 3
+branch  1 taken 1 (fallthrough)
+branch  2 taken 2
+        1:  120:        throw ExceptieRepo("Nu mai exista operatii");
+        1:  120-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:  120-block  1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  120-block  2
+call    8 returned 1
+call    9 returned 1
+call   10 returned 0
+    $$$$$:  120-block  3
+call   11 never executed
+    $$$$$:  120-block  4
+    $$$$$:  120-block  5
+call   12 never executed
+    $$$$$:  120-block  6
+    $$$$$:  120-block  7
+call   13 never executed
+        -:  121:    }
+        2:  122:    undoActions.back()->doUndo();
+        2:  122-block  0
+call    0 returned 2
+call    1 returned 2
+call    2 returned 2
+        2:  123:    undoActions.pop_back();
+call    0 returned 2
+        2:  124:}
+        -:  125:
+function _ZN7Service12adaugare_cosERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 2 returned 50% blocks executed 56%
+        2:  126:void Service::adaugare_cos(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+        4:  127:    Carte c=Carte(titlu, autor, gen, an_ap);
+        2:  127-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  127-block  1
+call    3 returned 2
+branch  4 taken 2 (fallthrough)
+branch  5 taken 0 (throw)
+        2:  127-block  2
+call    6 returned 2
+branch  7 taken 2 (fallthrough)
+branch  8 taken 0 (throw)
+        2:  127-block  3
+call    9 returned 2
+branch 10 taken 2 (fallthrough)
+branch 11 taken 0 (throw)
+call   12 returned 2
+call   13 returned 2
+    $$$$$:  127-block  4
+    $$$$$:  127-block  5
+    $$$$$:  127-block  6
+        2:  128:    if (repo.exista(c)==false) {
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  128-block  0
+branch  3 taken 1 (fallthrough)
+branch  4 taken 1
+        1:  129:        throw ExceptieRepo("Nu exista aceasta care");
+        1:  129-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:  129-block  1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:  129-block  2
+call    8 returned 1
+call    9 returned 1
+call   10 returned 1
+    $$$$$:  129-block  3
+call   11 never executed
+    $$$$$:  129-block  4
+    $$$$$:  129-block  5
+call   12 never executed
+    $$$$$:  129-block  6
+    $$$$$:  129-block  7
+call   13 never executed
+        -:  130:    }
+        1:  131:    cos.push_back(c);
+        1:  131-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  132:}
+        1:  132-block  0
+call    0 returned 1
+        1:  132-block  1
+call    1 returned 1
+        -:  133:
+function _ZN7Service10golire_cosEv called 4 returned 100% blocks executed 100%
+        4:  134:void Service::golire_cos() {
+        4:  135:    cos.clear();
+        4:  135-block  0
+call    0 returned 4
+        4:  136:}
+        -:  137:
+function _ZN7Service12generare_cosERKi called 2 returned 100% blocks executed 88%
+        2:  138:void Service::generare_cos(const int& nr) {
+        2:  139:    vector<Carte>carti=repo.get_all();
+        2:  139-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:  140:    auto seed=std::chrono::system_clock::now().time_since_epoch().count();
+        2:  140-block  0
+call    0 returned 2
+call    1 returned 2
+call    2 returned 2
+        2:  141:    std::shuffle(carti.begin(),carti.end(),std::default_random_engine(seed));
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  141-block  0
+call    3 returned 2
+call    4 returned 2
+call    5 returned 2
+branch  6 taken 2 (fallthrough)
+branch  7 taken 0 (throw)
+    $$$$$:  141-block  1
+        2:  142:    golire_cos();
+        2:  142-block  0
+call    0 returned 2
+        2:  143:    int i=0;
+       10:  144:    while (i<nr && i<carti.size()) {
+       10:  144-block  0
+branch  0 taken 9 (fallthrough)
+branch  1 taken 1
+        9:  144-block  1
+call    2 returned 9
+branch  3 taken 8 (fallthrough)
+branch  4 taken 1
+        8:  144-block  2
+        2:  144-block  3
+       10:  144-block  4
+branch  5 taken 8
+branch  6 taken 2 (fallthrough)
+        8:  145:        cos.push_back(carti[i]);
+        8:  145-block  0
+call    0 returned 8
+call    1 returned 8
+branch  2 taken 8 (fallthrough)
+branch  3 taken 0 (throw)
+        8:  146:        i++;
+        8:  146-block  0
+        -:  147:    }
+        2:  148:}
+        2:  148-block  0
+call    0 returned 2
+    $$$$$:  148-block  1
+call    1 never executed
+        -:  149:
+function _ZN7Service10export_cosERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 2 returned 100% blocks executed 54%
+        2:  150:void Service::export_cos(const string& filename) {
+        2:  151:        std::ofstream fout(filename);
+        2:  151-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  152:        if (!fout.is_open()) {
+        2:  152-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  152-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 2
+    #####:  153:            throw ExceptieRepo("Eroare la deschiderea fisierului");
+    %%%%%:  153-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+branch  3 never executed
+branch  4 never executed
+    %%%%%:  153-block  1
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:  153-block  2
+call    8 never executed
+call    9 never executed
+call   10 never executed
+    $$$$$:  153-block  3
+call   11 never executed
+    $$$$$:  153-block  4
+    $$$$$:  153-block  5
+call   12 never executed
+    $$$$$:  153-block  6
+    $$$$$:  153-block  7
+call   13 never executed
+        -:  154:        }
+        3:  155:        for (int i = 0; i < cos.size(); i++) {
+        2:  155-block  0
+        3:  155-block  1
+call    0 returned 3
+branch  1 taken 1
+branch  2 taken 2 (fallthrough)
+        1:  156:            fout<< cos[i].get_titlu() << ","<< cos[i].get_autor()<< "," << cos[i].get_gen()<<','<< cos[i].get_an_ap() << "\n";
+        1:  156-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:  156-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:  156-block  2
+call    7 returned 1
+branch  8 taken 1 (fallthrough)
+branch  9 taken 0 (throw)
+        1:  156-block  3
+call   10 returned 1
+call   11 returned 1
+branch 12 taken 1 (fallthrough)
+branch 13 taken 0 (throw)
+        1:  156-block  4
+call   14 returned 1
+branch 15 taken 1 (fallthrough)
+branch 16 taken 0 (throw)
+        1:  156-block  5
+call   17 returned 1
+branch 18 taken 1 (fallthrough)
+branch 19 taken 0 (throw)
+        1:  156-block  6
+call   20 returned 1
+call   21 returned 1
+branch 22 taken 1 (fallthrough)
+branch 23 taken 0 (throw)
+        1:  156-block  7
+call   24 returned 1
+branch 25 taken 1 (fallthrough)
+branch 26 taken 0 (throw)
+        1:  156-block  8
+call   27 returned 1
+branch 28 taken 1 (fallthrough)
+branch 29 taken 0 (throw)
+        1:  156-block  9
+call   30 returned 1
+call   31 returned 1
+branch 32 taken 1 (fallthrough)
+branch 33 taken 0 (throw)
+        1:  156-block 10
+call   34 returned 1
+branch 35 taken 1 (fallthrough)
+branch 36 taken 0 (throw)
+        1:  156-block 11
+call   37 returned 1
+branch 38 taken 1 (fallthrough)
+branch 39 taken 0 (throw)
+        1:  156-block 12
+call   40 returned 1
+call   41 returned 1
+call   42 returned 1
+    $$$$$:  156-block 13
+call   43 never executed
+    $$$$$:  156-block 14
+    $$$$$:  156-block 15
+call   44 never executed
+    $$$$$:  156-block 16
+    $$$$$:  156-block 17
+call   45 never executed
+    $$$$$:  156-block 18
+        -:  157:        }
+        2:  158:        fout.close();
+        2:  158-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        2:  159:}
+        2:  159-block  0
+call    0 returned 2
+    $$$$$:  159-block  1
+call    1 never executed
+        -:  160:
+function _ZNK7Service7get_cosEv called 4 returned 100% blocks executed 100%
+        4:  161:vector<Carte> Service::get_cos()const{
+        4:  162:    return cos;
+        4:  162-block  0
+call    0 returned 4
+        -:  163:}

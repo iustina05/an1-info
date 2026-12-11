@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "57654007e828cfc6",
+    "type": "split",
+    "children": [
+      {
+        "id": "f0b57b08a21ed187",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d66ce53b1095a4bc",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Curs4.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Curs4"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b880dd7ac80f7b25",
+    "type": "split",
+    "children": [
+      {
+        "id": "d97e55a0f114cb24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b86f7f1d8b6c83ff",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ac24e4ad258f3bfd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "053566fa2b598757",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "7ec84ca1e6061374",
+    "type": "split",
+    "children": [
+      {
+        "id": "86da1d871a84dbe7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86c998473ed53ab3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "c4a88df1ba187b5a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "f8ee0e656cbdb7f4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6f34232dda8cd44b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "9cf45cd75f7c212e",
+            "type": "leaf",
+            "state": {
+              "type": "mathpad-view",
+              "state": {},
+              "icon": "sigma",
+              "title": "Mathpad"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-matrix:Obsidian Matrix": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "mathpad:Open Mathpad": false
+    }
+  },
+  "active": "d66ce53b1095a4bc",
+  "lastOpenFiles": [
+    "Excalidraw/Curs4.md",
+    "Curs 01.md",
+    "Excalidraw",
+    "Untitled.md",
+    "02_laborator/inchidere_tranzitiva.png",
+    "untitled/cmake-build-debug/CMakeFiles/untitled.dir/main.c.obj.d",
+    "untitled/main.c~",
+    "untitled/cmake-build-debug/CMakeFiles/untitled.dir/main.c.obj",
+    "untitled/cmake-build-debug/CMakeFiles/clion-Debug-log.txt",
+    "untitled/cmake-build-debug/CMakeCache.txt.tmp1a56a",
+    "untitled/cmake-build-debug/CMakeFiles/rules.ninja",
+    "untitled/cmake-build-debug/CMakeFiles/TargetDirectories.txt",
+    "untitled/cmake-build-debug/CMakeFiles/untitled.dir",
+    "untitled/cmake-build-debug/CMakeFiles/cmake.check_cache",
+    "02_laborator/labirint_cuvinte_sol.bmp",
+    "02_laborator/labirint_2_sol.bmp",
+    "02_laborator/labirint_1_sol.bmp",
+    "Welcome.md"
+  ]
+}

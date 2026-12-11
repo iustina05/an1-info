@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++" -B "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++/cmake-build-debug"
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/sdalab4/TAD Dictionar/Proiect C++/cmake-build-debug

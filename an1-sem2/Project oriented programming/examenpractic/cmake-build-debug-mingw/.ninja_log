@@ -1,0 +1,76 @@
+# ninja log v6
+6	4929	7717669804796998	build.ninja	f8c954a075623e0a
+6061	6527	7717666724454832	examenpractic.exe	ef5223f0d420547c
+12	2093	7717666684064202	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+2093	5543	7717666684779777	CMakeFiles/examenpractic.dir/examenpractic_autogen/mocs_compilation.cpp.obj	3a56c55dd79cba
+12	2093	7717666684064202	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	2093	7717666684064202	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	2093	7717666684064202	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+2097	5513	7717666684809625	CMakeFiles/examenpractic.dir/main.cpp.obj	5cf124dd130d16b5
+7	188	7717622487260793	examen_autogen/timestamp	22bbf77e631aa835
+7	188	7717622487260793	examen_autogen/mocs_compilation.cpp	22bbf77e631aa835
+7	188	7717622487260793	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examen_autogen/timestamp	22bbf77e631aa835
+7	188	7717622487260793	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examen_autogen/mocs_compilation.cpp	22bbf77e631aa835
+2101	6061	7717666684849675	CMakeFiles/examenpractic.dir/MainWindow.cpp.obj	e8b4f384b24ab3e
+190	264	7717622487735455	CMakeFiles/examen.dir/examen_autogen/mocs_compilation.cpp.obj	de79cced8b7344bf
+195	8021	7717622487785469	CMakeFiles/examen.dir/main.cpp.obj	14d071526cba9dd3
+8023	8297	7717622566065814	examen.exe	852fd75317740841
+3794	3865	7717651034612704	CMakeFiles/examenpractic.dir/Melodie.cpp.obj	e7c74ad33ac2b063
+3788	6598	7717651034550507	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+12	172	7717684333039255	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	172	7717684333039255	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+12	172	7717684333039255	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	172	7717684333039255	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+173	3088	7717684333619223	CMakeFiles/examenpractic.dir/examenpractic_autogen/mocs_compilation.cpp.obj	3a56c55dd79cba
+177	3764	7717684333659234	CMakeFiles/examenpractic.dir/main.cpp.obj	5cf124dd130d16b5
+182	4333	7717684333719214	CMakeFiles/examenpractic.dir/MainWindow.cpp.obj	e8b4f384b24ab3e
+4333	4790	7717684375215388	examenpractic.exe	330ae797343cd591
+12	159	7717699819563277	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	159	7717699819563277	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+12	159	7717699819563277	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	159	7717699819563277	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+160	3762	7717699821049363	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3763	4246	7717699857076414	examenpractic.exe	330ae797343cd591
+15	185	7717700697132412	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+15	185	7717700697132412	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+15	185	7717700697132412	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+15	185	7717700697132412	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+187	3652	7717700698844175	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3652	4211	7717700733491197	examenpractic.exe	330ae797343cd591
+12	155	7717701075261287	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	155	7717701075261287	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+12	155	7717701075261287	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	155	7717701075261287	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+156	3550	7717701076696473	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3550	4106	7717701110647453	examenpractic.exe	330ae797343cd591
+16	166	7717701563654813	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+16	166	7717701563654813	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+16	166	7717701563654813	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+16	166	7717701563654813	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+168	3602	7717701565185933	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3603	4089	7717701599516935	examenpractic.exe	330ae797343cd591
+12	174	7717704557896738	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	174	7717704557896738	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+12	174	7717704557896738	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+12	174	7717704557896738	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+175	3988	7717704559532159	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3988	4592	7717704597652365	examenpractic.exe	330ae797343cd591
+19	183	7717719117554494	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+19	183	7717719117554494	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+19	183	7717719117554494	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+19	183	7717719117554494	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+188	3109	7717719119245254	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+184	4140	7717719119205268	CMakeFiles/examenpractic.dir/MainWindow.cpp.obj	e8b4f384b24ab3e
+4140	4608	7717719158766315	examenpractic.exe	330ae797343cd591
+11	172	7717720441867376	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+11	172	7717720441867376	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+11	172	7717720441867376	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+11	172	7717720441867376	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+173	3429	7717720443484238	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+3429	3894	7717720476042501	examenpractic.exe	330ae797343cd591
+19	185	7717727056440000	examenpractic_autogen/timestamp	bcc3dbbf5f236500
+19	185	7717727056440000	examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+19	185	7717727056440000	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/timestamp	bcc3dbbf5f236500
+19	185	7717727056440000	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examenpractic/cmake-build-debug-mingw/examenpractic_autogen/mocs_compilation.cpp	bcc3dbbf5f236500
+186	5251	7717727058112512	CMakeFiles/examenpractic.dir/MelodieTableModel.cpp.obj	dbfb7c835cfe986e
+5251	5947	7717727108767157	examenpractic.exe	330ae797343cd591

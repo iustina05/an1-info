@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/clasaSmoothy/cmake-build-debug/CMakeFiles/clasaSmoothy.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/clasaSmoothy/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/clasaSmoothy/cmake-build-debug/CMakeFiles/rebuild_cache.dir

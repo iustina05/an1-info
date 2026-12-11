@@ -1,0 +1,38 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern concat
+     8                                  extern exit ,scanf,printf              ; tell nasm that exit exists even if we won't be defining it
+     9                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+    10                                  import scanf msvcrt.dll
+    11                                  import printf msvcrt.dll                 ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    12                                  global start
+    13                                  ; our data is declared here (the variables needed by our program)
+    14                                  segment data use32 class=data
+    15                                      ; ...
+    16 00000000 61626364656600          a db 'abcdef', 0 
+    17                                   la equ $-a-1
+    18 00000007 3031323300              b db '0123', 0 
+    19                                   lb equ $-b-1
+    20 0000000C 00<rept>                r times la+lb+1 db 0 
+    21                                  ; our code starts here
+    22                                  segment code use32 class=code public
+    23                                      start:
+    24                                          ; ...
+    25 00000000 6A04                        push dword lb 
+    26 00000002 68[07000000]                push dword b 
+    27 00000007 6A06                        push dword la
+    28 00000009 68[00000000]                push dword a
+    29 0000000E 68[0C000000]                push dword r 
+    30 00000013 E8(00000000)                call concat
+    31                                      
+    32 00000018 68[0C000000]                push dword r 
+    33 0000001D FF15[00000000]              call [printf]
+    34 00000023 83C404                      add esp , 4
+    35                                      
+    36                                          ; exit(0)
+    37 00000026 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    38 00000028 FF15[00000000]                  call    [exit]       ; call exit to terminate the program

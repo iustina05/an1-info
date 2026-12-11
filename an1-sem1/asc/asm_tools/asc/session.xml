@@ -1,0 +1,10 @@
+<NotepadPlus>
+    <Session activeView="0">
+        <mainView activeIndex="2">
+            <File firstVisibleLine="0" xOffset="0" scrollWidth="4709" startPos="1626" endPos="1320" selMode="0" lang="Assembly" encoding="-1" filename="C:\Users\Admin\Desktop\asc\probleme_lab\lab82.asm" backupFilePath="" originalFileLastModifTimestamp="1733922522" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="3604580" mapWrapIndentMode="-1" mapIsWrap="no" />
+            <File firstVisibleLine="17" xOffset="0" scrollWidth="4709" startPos="0" endPos="0" selMode="0" lang="Assembly" encoding="-1" filename="C:\Users\Admin\Desktop\asc\probleme_lab\28m.asm" backupFilePath="" originalFileLastModifTimestamp="1729077595" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="3145781" mapWrapIndentMode="-1" mapIsWrap="no" />
+            <File firstVisibleLine="0" xOffset="0" scrollWidth="4709" startPos="0" endPos="0" selMode="0" lang="Assembly" encoding="-1" filename="C:\Users\Admin\Desktop\asc\probleme_lab\lab81.asm" backupFilePath="" originalFileLastModifTimestamp="1733919280" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="3145781" mapWrapIndentMode="-1" mapIsWrap="no" />
+        </mainView>
+        <subView activeIndex="0" />
+    </Session>
+</NotepadPlus>

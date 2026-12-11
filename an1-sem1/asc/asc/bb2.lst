@@ -1,0 +1,40 @@
+     1                                  bits 32 ;asamblare și compilare pentru arhitectura de 32 biți
+     2                                  ; definim punctul de intrare in programul principal
+     3                                  global start
+     4                                  
+     5                                  ; declaram functiile externe necesare programului nostru 
+     6                                  extern exit ; indicam asamblorului ca exit exista, chiar daca noi nu o vom defini
+     7                                  import exit msvcrt.dll  ; exit este o functie care incheie procesul, este definita in msvcrt.dll
+     8                                          ; msvcrt.dll contine exit, printf si toate celelalte functii C-runtime importante
+     9                                  
+    10                                  ; segmentul de date in care se vor defini variabilele 
+    11                                  segment data use32 class=data
+    12                                  ; ... 
+    13 00000000 0300                    a dw 3
+    14 00000002 0600                    b dw 6
+    15 00000004 0600                    c dw 6
+    16 00000006 0A00                    d dw 10
+    17                                  ; segmentul de cod
+    18                                  segment code use32 class=code
+    19                                  start:
+    20                                  ; ... 
+    21                                  ;(d-c)+(b+b-c-a)+d
+    22 00000000 A1[06000000]            mov eax, [d]
+    23 00000005 8B1D[04000000]          mov ebx, [c]
+    24 0000000B 29D8                    sub eax, ebx ;  d-c
+    25 0000000D 50                      push eax ; salvam rex pe stiva
+    26 0000000E A1[02000000]            mov eax, [b]
+    27 00000013 8B1D[02000000]          mov ebx,[b]
+    28 00000019 01D8                    add eax, ebx ; in eax b+b
+    29 0000001B 8B1D[04000000]          mov ebx, [c]
+    30 00000021 29D8                    sub eax, ebx ; in eax acum 2b-c
+    31 00000023 8B1D[00000000]          mov ebx,[a]
+    32 00000029 29D8                    sub eax, ebx; 2b-c-a
+    33 0000002B 89C3                    mov ebx, eax
+    34 0000002D 58                      pop eax ; aducem in eax primul rez
+    35 0000002E 01D8                    add eax, ebx
+    36 00000030 8B1D[06000000]          mov ebx, [d]
+    37 00000036 01D8                    add eax, ebx
+    38                                      ; exit(0)
+    39 00000038 6A00                        push dword 0 ; se pune pe stiva parametrul functiei exit
+    40 0000003A FF15[00000000]              call [exit] ; apelul functiei exit pentru terminarea executiei programului

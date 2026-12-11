@@ -1,0 +1,41 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/Contract.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:#include "Disciplina.h"
+        -:    3:#include <vector>
+        -:    4:#include <string>
+        -:    5:
+        -:    6:class ContractStudii {
+        -:    7:private:
+        -:    8:    std::vector<Disciplina> contract;
+        -:    9:
+        -:   10:public:
+        -:   11:    // Constructor implicit
+function _ZN14ContractStudiiC2Ev called 5 returned 100% blocks executed 100%
+        5:   12:    ContractStudii() = default;
+        5:   12-block  0
+call    0 returned 5
+        -:   13:
+        -:   14:    // Adaugă o disciplină în contract
+        -:   15:    void adauga(const Disciplina& d);
+        -:   16:
+        -:   17:    // Golește contractul
+        -:   18:    void goleste();
+        -:   19:
+        -:   20:    // Returnează toate disciplinele din contract
+        -:   21:    const std::vector<Disciplina>& getToate() const;
+        -:   22:
+        -:   23:    // Returnează numărul de discipline din contract
+        -:   24:    int numarDiscipline() const;
+        -:   25:
+        -:   26:    // Înlocuiește conținutul contractului cu discipline aleatoare din listă
+        -:   27:    void genereaza(int cate, const std::vector<Disciplina>& dinLista);
+        -:   28:
+        -:   29:    // Exportă contractul într-un fișier CSV
+        -:   30:    void exportCSV(const std::string& numeFisier) const;
+        -:   31:
+        -:   32:    // Exportă contractul într-un fișier HTML
+        -:   33:    void exportHTML(const std::string& numeFisier) const;
+        -:   34:};

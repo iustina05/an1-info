@@ -1,0 +1,61 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                  
+    10                                  ; our data is declared here (the variables needed by our program
+    11                                  section .data
+    12 00000000 313233313233343536-         s2 db '123123456', 0        ; Sirul original: "123123456"
+    12 00000009 00                 
+    13 0000000A 31323300                    s2_subsir db '123', 0        ; Subsirul de cautat: "123"
+    14 0000000E 0A00                        destinatie db 10 , 0      ; Sirul modificat, initializat cu zero
+    15                                  
+    16                                  ; our code starts here
+    17                                  section .text
+    18                                      start:
+    19                                          ; Incarcam adresele pentru s2 si destinatie
+    20 00000000 BE[00000000]                    mov esi, s2              ; ESI pointeaza la inceputul sirului original (s2)
+    21 00000005 BF[0E000000]                    mov edi, destinatie      ; EDI pointeaza la inceputul sirului modificat (destinatie)
+    22 0000000A BA[0A000000]                    mov edx, s2_subsir       ; EDX pointeaza la inceputul subsirului "123"
+    23                                  
+    24                                          ; Setam directia de parcurgere a sirului: DF=0 (parcurgere de la adrese mici la mari)
+    25 0000000F FC                              cld                       
+    26                                  
+    27                                      cauta_subsir:
+    28                                          ; Comparăm sirul original cu subsirul
+    29 00000010 8A06                            mov al, [esi]             ; Încarcă caracterul curent din s2
+    30 00000012 3A02                            cmp al, [edx]             ; Compară cu primul caracter din subsir
+    31 00000014 7515                            jne nu_gasit              ; Dacă nu se potrivește, continuăm cu următorul caracter
+    32                                  
+    33                                          ; Dacă găsim prima literă, verificăm restul subsirului
+    34 00000016 46                              inc esi
+    35 00000017 42                              inc edx
+    36 00000018 8A06                            mov al, [esi]             ; Încarcă al doilea caracter din s2
+    37 0000001A 3A02                            cmp al, [edx]             ; Compară cu al doilea caracter din subsir
+    38 0000001C 750D                            jne nu_gasit
+    39 0000001E 46                              inc esi
+    40 0000001F 42                              inc edx
+    41 00000020 8A06                            mov al, [esi]             ; Încarcă al treilea caracter din s2
+    42 00000022 3A02                            cmp al, [edx]             ; Compară cu al treilea caracter din subsir
+    43 00000024 7505                            jne nu_gasit
+    44                                          
+    45                                          ; Daca am gasit subsirul, sarim peste el
+    46 00000026 83C603                          add esi, 3                ; Sari peste subsirul de 3 caractere
+    47 00000029 EBE5                            jmp cauta_subsir          ; Continuăm căutarea în restul sirului
+    48                                  
+    49                                      nu_gasit:
+    50                                          ; Daca nu am gasit subsirul, copiem caracterul în destinatie
+    51 0000002B 8A06                            mov al, [esi]             ; Încarcă caracterul curent din s2
+    52 0000002D 8802                            mov [edx], al             ; Salvează-l în destinatie
+    53 0000002F 46                              inc esi                   ; Mergem la următorul caracter din s2
+    54 00000030 42                              inc edx                   ; Mergem la următoarea poziție din destinatie
+    55 00000031 803E00                          cmp byte [esi], 0         ; Verificăm dacă am ajuns la sfârșitul sirului original
+    56 00000034 75DA                            jne cauta_subsir          ; Continuăm căutarea
+    57                                  
+    58                                          ; După ce am terminat, apelăm exit pentru a termina programul
+    59 00000036 6A00                            push dword 0              ; Parametru pentru exit (cod de ieșire 0)
+    60 00000038 FF15[00000000]                  call [exit]               ; Apelăm funcția exit

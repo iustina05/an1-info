@@ -1,0 +1,547 @@
+        -:    0:Source:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/Repository.cpp
+        -:    0:Graph:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Repository.cpp.gcno
+        -:    0:Data:/mnt/d/Facultate/An 1/Semestrul 2/POO/Laborator/S08/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Repository.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Repository.h"
+        -:    2:#include<fstream>
+        -:    3:#include <filesystem>
+        -:    4:
+function _ZN4Repo8adaugareERK5Carte called 21 returned 86% blocks executed 63%
+       21:    5:void Repo::adaugare(const Carte& carte) {
+       21:    6:    if (exista(carte)) {
+       21:    6-block  0
+call    0 returned 21
+branch  1 taken 3 (fallthrough)
+branch  2 taken 18
+        3:    7:        throw ExceptieRepo("Exista deja aceasta carte\n");
+        3:    7-block  0
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+branch  3 taken 3 (fallthrough)
+branch  4 taken 0 (throw)
+        3:    7-block  1
+call    5 returned 3
+branch  6 taken 3 (fallthrough)
+branch  7 taken 0 (throw)
+        3:    7-block  2
+call    8 returned 3
+call    9 returned 3
+call   10 returned 0
+    $$$$$:    7-block  3
+call   11 never executed
+    $$$$$:    7-block  4
+    $$$$$:    7-block  5
+call   12 never executed
+    $$$$$:    7-block  6
+    $$$$$:    7-block  7
+call   13 never executed
+        -:    8:    }
+       18:    9:    carti.push_back(carte);
+       18:    9-block  0
+call    0 returned 18
+       18:   10:}
+        -:   11:
+function _ZN4Repo8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 14 returned 93% blocks executed 75%
+       14:   12:void Repo::stergere(const string& titlu, const string& autor) {
+       14:   13:    int poz=cautare_poz(titlu,autor);
+       14:   13-block  0
+call    0 returned 14
+       14:   14:    if (poz==-1) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 13
+        1:   15:        throw ExceptieRepo("Nu exista carte cu titlul si autorul dat");
+        1:   15-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:   15-block  1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   15-block  2
+call    8 returned 1
+call    9 returned 1
+call   10 returned 0
+    $$$$$:   15-block  3
+call   11 never executed
+    $$$$$:   15-block  4
+    $$$$$:   15-block  5
+call   12 never executed
+    $$$$$:   15-block  6
+    $$$$$:   15-block  7
+call   13 never executed
+        -:   16:    }
+       13:   17:    if (poz!=carti.size()-1) {
+       13:   17-block  0
+call    0 returned 13
+branch  1 taken 5 (fallthrough)
+branch  2 taken 8
+       23:   18:        for (;poz<carti.size();poz++) {
+        5:   18-block  0
+       23:   18-block  1
+call    0 returned 23
+branch  1 taken 18
+branch  2 taken 5 (fallthrough)
+       18:   19:            carti[poz]=carti[poz+1];
+       18:   19-block  0
+call    0 returned 18
+call    1 returned 18
+call    2 returned 18
+        -:   20:        }
+        -:   21:    }
+       13:   22:    carti.pop_back();
+       13:   22-block  0
+call    0 returned 13
+       13:   23:}
+        -:   24:
+function _ZN4Repo10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 4 returned 75% blocks executed 63%
+        4:   25:void Repo::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+        4:   26:    int poz=cautare_poz(titlu, autor);
+        4:   26-block  0
+call    0 returned 4
+        4:   27:    if (poz==-1) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 3
+        1:   28:        throw ExceptieRepo("Nu exista aceasta carte");
+        1:   28-block  0
+call    0 returned 1
+call    1 returned 1
+call    2 returned 1
+branch  3 taken 1 (fallthrough)
+branch  4 taken 0 (throw)
+        1:   28-block  1
+call    5 returned 1
+branch  6 taken 1 (fallthrough)
+branch  7 taken 0 (throw)
+        1:   28-block  2
+call    8 returned 1
+call    9 returned 1
+call   10 returned 0
+    $$$$$:   28-block  3
+call   11 never executed
+    $$$$$:   28-block  4
+    $$$$$:   28-block  5
+call   12 never executed
+    $$$$$:   28-block  6
+    $$$$$:   28-block  7
+call   13 never executed
+        -:   29:    }
+        3:   30:    carti[poz].set_gen(gen);
+        3:   30-block  0
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+branch  3 taken 3 (fallthrough)
+branch  4 taken 0 (throw)
+        3:   30-block  1
+call    5 returned 3
+    $$$$$:   30-block  2
+call    6 never executed
+        3:   31:    carti[poz].set_an_ap(an_ap);
+call    0 returned 3
+call    1 returned 3
+        3:   32:}
+        -:   33:
+function _ZN4Repo6existaERK5Carte called 23 returned 100% blocks executed 94%
+       23:   34:bool Repo::exista(const Carte& carte) {
+        -:   35:    try {
+       61:   36:        cautare(carte.get_titlu(),carte.get_autor());
+       23:   36-block  0
+call    0 returned 23
+branch  1 taken 23 (fallthrough)
+branch  2 taken 0 (throw)
+       23:   36-block  1
+call    3 returned 23
+branch  4 taken 23 (fallthrough)
+branch  5 taken 0 (throw)
+       23:   36-block  2
+call    6 returned 23
+branch  7 taken 4 (fallthrough)
+branch  8 taken 19 (throw)
+        4:   36-block  3
+call    9 returned 4
+call   10 returned 4
+       19:   36-block  4
+call   11 returned 19
+       19:   36-block  5
+       19:   36-block  6
+call   12 returned 19
+       19:   36-block  7
+        4:   37:        return true;
+        -:   38:    }
+       19:   39:    catch (const ExceptieRepo&) {
+       19:   39-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 19
+       19:   39-block  1
+call    2 returned 19
+       19:   40:        return false;
+       19:   41:    }
+        -:   42:}
+        -:   43:
+function _ZN4Repo7cautareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 38 returned 42% blocks executed 64%
+       38:   44:const Carte& Repo::cautare(const string& titlu, const string& autor) {
+      105:   45:    for (const auto& carte:carti) {
+       38:   45-block  0
+call    0 returned 38
+call    1 returned 38
+       83:   45-block  1
+call    2 returned 83
+       67:   45-block  2
+call    3 returned 67
+      105:   45-block  3
+call    4 returned 105
+branch  5 taken 83
+branch  6 taken 22 (fallthrough)
+       83:   46:        if (carte.get_titlu()==titlu && carte.get_autor()==autor) {
+call    0 returned 83
+branch  1 taken 83 (fallthrough)
+branch  2 taken 0 (throw)
+       83:   46-block  0
+call    3 returned 83
+branch  4 taken 16 (fallthrough)
+branch  5 taken 67
+       16:   46-block  1
+call    6 returned 16
+branch  7 taken 16 (fallthrough)
+branch  8 taken 0 (throw)
+       16:   46-block  2
+call    9 returned 16
+branch 10 taken 16 (fallthrough)
+branch 11 taken 0
+       16:   46-block  3
+       67:   46-block  4
+       83:   46-block  5
+branch 12 taken 16 (fallthrough)
+branch 13 taken 67
+       16:   46-block  6
+call   14 returned 16
+       83:   46-block  7
+branch 15 taken 83 (fallthrough)
+branch 16 taken 0
+       83:   46-block  8
+call   17 returned 83
+       83:   46-block  9
+branch 18 taken 16 (fallthrough)
+branch 19 taken 67
+    $$$$$:   46-block 10
+branch 20 never executed
+branch 21 never executed
+    $$$$$:   46-block 11
+call   22 never executed
+    $$$$$:   46-block 12
+    $$$$$:   46-block 13
+branch 23 never executed
+branch 24 never executed
+    $$$$$:   46-block 14
+call   25 never executed
+    $$$$$:   46-block 15
+       16:   47:            return carte;
+       16:   47-block  0
+       16:   47-block  1
+        -:   48:        }
+        -:   49:    }
+       22:   50:    throw ExceptieRepo("Nu exista aceasta carte");
+       22:   50-block  0
+call    0 returned 22
+call    1 returned 22
+call    2 returned 22
+branch  3 taken 22 (fallthrough)
+branch  4 taken 0 (throw)
+       22:   50-block  1
+call    5 returned 22
+branch  6 taken 22 (fallthrough)
+branch  7 taken 0 (throw)
+       22:   50-block  2
+call    8 returned 22
+call    9 returned 22
+call   10 returned 0
+    $$$$$:   50-block  3
+call   11 never executed
+    $$$$$:   50-block  4
+    $$$$$:   50-block  5
+call   12 never executed
+    $$$$$:   50-block  6
+    $$$$$:   50-block  7
+call   13 never executed
+        -:   51:}
+        -:   52:
+function _ZNK4Repo11cautare_pozERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 18 returned 100% blocks executed 74%
+       18:   53:int Repo::cautare_poz(const string& titlu, const string& autor)const {
+       18:   54:    int poz=-1, i=-1;
+       40:   55:    for (const auto& carte:carti) {
+       18:   55-block  0
+call    0 returned 18
+call    1 returned 18
+       38:   55-block  1
+call    2 returned 38
+       22:   55-block  2
+call    3 returned 22
+       40:   55-block  3
+call    4 returned 40
+branch  5 taken 38
+branch  6 taken 2 (fallthrough)
+       38:   56:        ++i;
+       38:   57:        if (carte.get_titlu()==titlu && carte.get_autor()==autor) {
+call    0 returned 38
+branch  1 taken 38 (fallthrough)
+branch  2 taken 0 (throw)
+       38:   57-block  0
+call    3 returned 38
+branch  4 taken 16 (fallthrough)
+branch  5 taken 22
+       16:   57-block  1
+call    6 returned 16
+branch  7 taken 16 (fallthrough)
+branch  8 taken 0 (throw)
+       16:   57-block  2
+call    9 returned 16
+branch 10 taken 16 (fallthrough)
+branch 11 taken 0
+       16:   57-block  3
+       22:   57-block  4
+       38:   57-block  5
+branch 12 taken 16 (fallthrough)
+branch 13 taken 22
+       16:   57-block  6
+call   14 returned 16
+       38:   57-block  7
+branch 15 taken 38 (fallthrough)
+branch 16 taken 0
+       38:   57-block  8
+call   17 returned 38
+       38:   57-block  9
+branch 18 taken 16 (fallthrough)
+branch 19 taken 22
+    $$$$$:   57-block 10
+branch 20 never executed
+branch 21 never executed
+    $$$$$:   57-block 11
+call   22 never executed
+    $$$$$:   57-block 12
+    $$$$$:   57-block 13
+branch 23 never executed
+branch 24 never executed
+    $$$$$:   57-block 14
+call   25 never executed
+    $$$$$:   57-block 15
+       16:   58:            poz=i;
+       16:   59:            break;
+       16:   59-block  0
+        -:   60:        }
+        -:   61:    }
+       18:   62:    return poz;
+       18:   62-block  0
+       18:   62-block  1
+        -:   63:}
+        -:   64:
+function _ZNK4Repo7get_allEv called 33 returned 100% blocks executed 100%
+       33:   65:const vector<Carte>& Repo::get_all()const noexcept {
+       33:   66:    return this->carti;
+       33:   66-block  0
+        -:   67:}
+        -:   68:
+function _ZN4FileC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 2 returned 100% blocks executed 80%
+        2:   69:File::File(const string& filename):filename(filename){}
+        2:   69-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   69-block  1
+    $$$$$:   69-block  2
+call    4 never executed
+        -:   70:
+function _ZN4File12save_to_fileEv called 9 returned 100% blocks executed 45%
+        9:   71:void File::save_to_file() {
+        9:   72:    std::ofstream fout(filename);
+        9:   72-block  0
+call    0 returned 9
+branch  1 taken 9 (fallthrough)
+branch  2 taken 0 (throw)
+        9:   73:    if (!fout.is_open()) {
+        9:   73-block  0
+call    0 returned 9
+branch  1 taken 9 (fallthrough)
+branch  2 taken 0 (throw)
+        9:   73-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 9
+    #####:   74:        throw ExceptieRepo("Eroare la deschiderea fisierului");
+    %%%%%:   74-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   74-block  1
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   74-block  2
+call    8 never executed
+call    9 never executed
+call   10 never executed
+    $$$$$:   74-block  3
+call   11 never executed
+    $$$$$:   74-block  4
+    $$$$$:   74-block  5
+call   12 never executed
+    $$$$$:   74-block  6
+    $$$$$:   74-block  7
+call   13 never executed
+        -:   75:    }
+        9:   76:    vector<Carte>carti=get_all();
+        9:   76-block  0
+call    0 returned 9
+call    1 returned 9
+branch  2 taken 9 (fallthrough)
+branch  3 taken 0 (throw)
+       25:   77:    for (int i=0;i<carti.size();i++) {
+        9:   77-block  0
+       25:   77-block  1
+call    0 returned 25
+branch  1 taken 16
+branch  2 taken 9 (fallthrough)
+       16:   78:        fout<<carti[i].get_titlu()<<','<<carti[i].get_autor()<<','<<carti[i].get_gen()<<','<<carti[i].get_an_ap()<<'\n';
+       16:   78-block  0
+call    0 returned 16
+call    1 returned 16
+branch  2 taken 16 (fallthrough)
+branch  3 taken 0 (throw)
+       16:   78-block  1
+call    4 returned 16
+branch  5 taken 16 (fallthrough)
+branch  6 taken 0 (throw)
+       16:   78-block  2
+call    7 returned 16
+branch  8 taken 16 (fallthrough)
+branch  9 taken 0 (throw)
+       16:   78-block  3
+call   10 returned 16
+call   11 returned 16
+branch 12 taken 16 (fallthrough)
+branch 13 taken 0 (throw)
+       16:   78-block  4
+call   14 returned 16
+branch 15 taken 16 (fallthrough)
+branch 16 taken 0 (throw)
+       16:   78-block  5
+call   17 returned 16
+branch 18 taken 16 (fallthrough)
+branch 19 taken 0 (throw)
+       16:   78-block  6
+call   20 returned 16
+call   21 returned 16
+branch 22 taken 16 (fallthrough)
+branch 23 taken 0 (throw)
+       16:   78-block  7
+call   24 returned 16
+branch 25 taken 16 (fallthrough)
+branch 26 taken 0 (throw)
+       16:   78-block  8
+call   27 returned 16
+branch 28 taken 16 (fallthrough)
+branch 29 taken 0 (throw)
+       16:   78-block  9
+call   30 returned 16
+call   31 returned 16
+branch 32 taken 16 (fallthrough)
+branch 33 taken 0 (throw)
+       16:   78-block 10
+call   34 returned 16
+branch 35 taken 16 (fallthrough)
+branch 36 taken 0 (throw)
+       16:   78-block 11
+call   37 returned 16
+branch 38 taken 16 (fallthrough)
+branch 39 taken 0 (throw)
+       16:   78-block 12
+call   40 returned 16
+call   41 returned 16
+call   42 returned 16
+    $$$$$:   78-block 13
+call   43 never executed
+    $$$$$:   78-block 14
+    $$$$$:   78-block 15
+call   44 never executed
+    $$$$$:   78-block 16
+    $$$$$:   78-block 17
+call   45 never executed
+    $$$$$:   78-block 18
+        -:   79:    }
+        9:   80:    fout.flush();  // Explicit flush
+        9:   80-block  0
+call    0 returned 9
+branch  1 taken 9 (fallthrough)
+branch  2 taken 0 (throw)
+        9:   81:    if (!fout) {
+        9:   81-block  0
+call    0 returned 9
+branch  1 taken 9 (fallthrough)
+branch  2 taken 0 (throw)
+        9:   81-block  1
+branch  3 taken 0 (fallthrough)
+branch  4 taken 9
+    #####:   82:        throw ExceptieRepo("Scriere esuata");
+    %%%%%:   82-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+branch  3 never executed
+branch  4 never executed
+    %%%%%:   82-block  1
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+    %%%%%:   82-block  2
+call    8 never executed
+call    9 never executed
+call   10 never executed
+    $$$$$:   82-block  3
+call   11 never executed
+    $$$$$:   82-block  4
+    $$$$$:   82-block  5
+call   12 never executed
+    $$$$$:   82-block  6
+    $$$$$:   82-block  7
+call   13 never executed
+        -:   83:    }
+        9:   84:}
+        9:   84-block  0
+call    0 returned 9
+call    1 returned 9
+    $$$$$:   84-block  1
+call    2 never executed
+    $$$$$:   84-block  2
+call    3 never executed
+        -:   85:
+function _ZN4File8adaugareERK5Carte called 8 returned 75% blocks executed 100%
+        8:   86:void File::adaugare(const Carte& carte) {
+        8:   87:    Repo::adaugare(carte);
+        8:   87-block  0
+call    0 returned 6
+        6:   88:    save_to_file();
+call    0 returned 6
+        6:   89:}
+        -:   90:
+function _ZN4File8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 2 returned 50% blocks executed 100%
+        2:   91:void File::stergere(const string& titlu, const string& autor) {
+        2:   92:    Repo::stergere(titlu, autor);
+        2:   92-block  0
+call    0 returned 1
+        1:   93:    save_to_file();
+call    0 returned 1
+        1:   94:}
+        -:   95:
+function _ZN4File10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 3 returned 67% blocks executed 100%
+        3:   96:void File::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+        3:   97:    Repo::modificare(titlu, autor, gen, an_ap);
+        3:   97-block  0
+call    0 returned 2
+        2:   98:    save_to_file();
+call    0 returned 2
+        2:   99:}

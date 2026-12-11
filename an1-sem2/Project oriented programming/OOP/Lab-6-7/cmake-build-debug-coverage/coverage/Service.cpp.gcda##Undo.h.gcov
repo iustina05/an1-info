@@ -1,0 +1,94 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/Undo.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Service.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:#include "Disciplina.h"
+        -:    3:#include "Repository.h"
+        -:    4:#include <memory>
+        -:    5:
+        -:    6:class ActiuneUndo {
+        -:    7:public:
+        -:    8:    virtual void doUndo() = 0;
+       8*:    9:    virtual ~ActiuneUndo() = default;
+------------------
+_ZN11ActiuneUndoD0Ev:
+function _ZN11ActiuneUndoD0Ev called 0 returned 0% blocks executed 0%
+    #####:    9:    virtual ~ActiuneUndo() = default;
+    %%%%%:    9-block  0
+call    0 never executed
+call    1 never executed
+------------------
+_ZN11ActiuneUndoD2Ev:
+function _ZN11ActiuneUndoD2Ev called 8 returned 100% blocks executed 100%
+        8:    9:    virtual ~ActiuneUndo() = default;
+------------------
+        -:   10:};
+        -:   11:
+        -:   12:class UndoAdauga : public ActiuneUndo {
+        -:   13:    DisciplinaRepository& repo;
+        -:   14:    Disciplina disc;
+        -:   15:public:
+function _ZN10UndoAdaugaC2ER20DisciplinaRepositoryRK10Disciplina called 4 returned 100% blocks executed 80%
+        4:   16:    UndoAdauga(DisciplinaRepository& r, const Disciplina& d) : repo{ r }, disc{ d } {}
+        4:   16-block  0
+call    0 returned 4
+call    1 returned 4
+branch  2 taken 4 (fallthrough)
+branch  3 taken 0 (throw)
+        4:   16-block  1
+    $$$$$:   16-block  2
+call    4 never executed
+function _ZN10UndoAdauga6doUndoEv called 2 returned 100% blocks executed 100%
+        2:   17:    void doUndo() override {
+        2:   18:        repo.sterge(disc.getDenumire());
+        2:   18-block  0
+call    0 returned 2
+call    1 returned 2
+        2:   19:    }
+        -:   20:};
+        -:   21:
+        -:   22:class UndoSterge : public ActiuneUndo {
+        -:   23:    DisciplinaRepository& repo;
+        -:   24:    Disciplina disc;
+        -:   25:public:
+function _ZN10UndoStergeC2ER20DisciplinaRepositoryRK10Disciplina called 2 returned 100% blocks executed 80%
+        2:   26:    UndoSterge(DisciplinaRepository& r, const Disciplina& d) : repo{ r }, disc{ d } {}
+        2:   26-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   26-block  1
+    $$$$$:   26-block  2
+call    4 never executed
+function _ZN10UndoSterge6doUndoEv called 1 returned 100% blocks executed 100%
+        1:   27:    void doUndo() override {
+        1:   28:        repo.adauga(disc);
+        1:   28-block  0
+call    0 returned 1
+        1:   29:    }
+        -:   30:};
+        -:   31:
+        -:   32:class UndoModifica : public ActiuneUndo {
+        -:   33:    DisciplinaRepository& repo;
+        -:   34:    Disciplina discVechi;
+        -:   35:public:
+function _ZN12UndoModificaC2ER20DisciplinaRepositoryRK10Disciplina called 2 returned 100% blocks executed 80%
+        2:   36:    UndoModifica(DisciplinaRepository& r, const Disciplina& dVechi) : repo{ r }, discVechi{ dVechi } {}
+        2:   36-block  0
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 2 (fallthrough)
+branch  3 taken 0 (throw)
+        2:   36-block  1
+    $$$$$:   36-block  2
+call    4 never executed
+function _ZN12UndoModifica6doUndoEv called 1 returned 100% blocks executed 100%
+        1:   37:    void doUndo() override {
+        1:   38:        repo.modifica(discVechi.getDenumire(), discVechi);
+        1:   38-block  0
+call    0 returned 1
+call    1 returned 1
+        1:   39:    }
+        -:   40:};

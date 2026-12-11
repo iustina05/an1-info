@@ -1,0 +1,44 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                      ; ...
+    14 00000000 0300                    b dw 3
+    15 00000002 0300                    c dw 3
+    16 00000004 1400                    e dw 20
+    17 00000006 0A00                    g dw 10
+    18 00000008 0600                    h dw 6
+    19                                  ; our code starts here
+    20                                  segment code use32 class=code
+    21                                  start:;(e+g-h)/3+b*c
+    22 00000000 A1[04000000]            mov eax, [e]
+    23 00000005 8B1D[06000000]          mov ebx, [g]
+    24 0000000B 01D8                    add eax, ebx;in eax e+g
+    25 0000000D 8B1D[08000000]          mov ebx, [h] 
+    26 00000013 29D8                    sub eax, ebx;in eax deimpartitul
+    27                                  
+    28 00000015 B900000000              mov ecx, 0;pregatim pt impartire
+    29 0000001A BA00000000              mov edx, 0;
+    30 0000001F B903000000              mov ecx,3;impartitorul
+    31 00000024 F7F1                    div ecx; in eax rez fractiei, in edx restul
+    32                                  
+    33 00000026 50                      push eax;salvam rez pe stiva
+    34 00000027 A1[00000000]            mov eax,[b]
+    35 0000002C 8B1D[02000000]          mov ebx, [c]
+    36 00000032 F7E3                    mul ebx; in eax b*c
+    37 00000034 89C3                    mov ebx, eax; in ebx b*c
+    38                                  
+    39 00000036 58                      pop eax 
+    40 00000037 01D8                    add eax, ebx; rez final in eax
+    41                                  
+    42                                          ; exit(0)
+    43 00000039 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    44 0000003B FF15[00000000]                  call    [exit]       ; call exit to terminate the program

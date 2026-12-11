@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage -g CMakeFiles/Lab_06.dir/main.cpp.o CMakeFiles/Lab_06.dir/Repository.cpp.o CMakeFiles/Lab_06.dir/Controller.cpp.o CMakeFiles/Lab_06.dir/Console.cpp.o CMakeFiles/Lab_06.dir/Biblioteca.cpp.o CMakeFiles/Lab_06.dir/Teste.cpp.o -o Lab_06 

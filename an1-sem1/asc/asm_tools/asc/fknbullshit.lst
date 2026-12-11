@@ -1,0 +1,41 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                      ; ...
+    14 00000000 7777777777777777            a dq 7777777777777777h ; quadword-ul A (64 biti)
+    15 00000008 00000000                    b dd 0                  ; B (cuvânt de 32 de biti)
+    16 0000000C 00                          c db 0                  ; Octetul C
+    17                                  ; our code starts here
+    18                                  segment code use32 class=code
+    19                                      start:
+    20                                          ; ...
+    21 00000000 A1[00000000]                mov eax, [a]            ; incarcam partea inferioara a lui A în eax
+    22 00000005 C1E811                      shr eax, 17             ; mutam bitii 17-19 pe pozitiile 0-2
+    23 00000008 83E007                      and eax, 00000007h      ; izolam acesti 3 biti (0x07)
+    24 0000000B 89C1                        mov ecx, eax            ; stocam valoarea N în ecx (acesta va fi numarul de pozitii pentru rotire)
+    25 0000000D 8B15[04000000]              mov edx, [a+4]          ; incarcam partea superioara a lui A (următorii 32 de biti)
+    26 00000013 D3C2                        rol edx, cl
+    27 00000015 8915[08000000]              mov [b], edx 
+    28 0000001B A1[08000000]                mov eax, [b]            ; incarcam B în eax
+    29 00000020 C1E809                      shr eax, 9              ; mutam bitii 9-11 pe pozitiile 0-2
+    30 00000023 83E007                      and eax, 00000007h      ; izolam acești 3 biti
+    31 00000026 88C2                        mov dl, al              ; stocam acesti biti în dl (octetul C)
+    32 00000028 8815[0C000000]              mov [c], dl  
+    33 0000002E A1[08000000]                mov eax, [b]            ; incarcam din nou B în eax
+    34 00000033 C1E814                      shr eax, 20             ; mutam bitii 20-24 pe pozitiile 0-4
+    35 00000036 83E01F                      and eax, 0000001Fh      ; izolam acești 5 biti (0x1F)
+    36 00000039 C1E003                      shl eax, 3              ; mutam acești biti în pozitiile 3-7
+    37 0000003C 08C2                        or dl, al
+    38 0000003E 8815[0C000000]              mov [c], dl             ;rezultatul ar trebui sa fie in dl 
+    39                                          ; exit(0)
+    40 00000044 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    41 00000046 FF15[00000000]                  call    [exit]       ; call exit to terminate the program

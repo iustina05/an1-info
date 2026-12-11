@@ -1,0 +1,5 @@
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-qt_cmake/CMakeFiles/untitled.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-qt_cmake/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-qt_cmake/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-qt_cmake/CMakeFiles/untitled_autogen_timestamp_deps.dir
+C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-qt_cmake/CMakeFiles/untitled_autogen.dir

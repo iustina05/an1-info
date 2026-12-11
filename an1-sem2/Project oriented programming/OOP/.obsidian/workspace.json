@@ -1,0 +1,188 @@
+{
+  "main": {
+    "id": "ce682e221be5bc79",
+    "type": "split",
+    "children": [
+      {
+        "id": "56bb6c2afd285e7f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "899ae050abbb8bd8",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3867ced2a1aa4631",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae669f0dced35aeb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "886839a3ef549173",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ecc8269feffcdaa1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b433670e561a6436",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ea9552cd9d2e1343",
+    "type": "split",
+    "children": [
+      {
+        "id": "64a38243390154a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c89f2e0da15df638",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Curs 01.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Curs 01"
+            }
+          },
+          {
+            "id": "41025c162f21a923",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Curs 01.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Curs 01"
+            }
+          },
+          {
+            "id": "b6fc000362862a67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1f0082d64ecf29e6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Curs 01.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Curs 01"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-importer:Open Importer": false
+    }
+  },
+  "active": "899ae050abbb8bd8",
+  "lastOpenFiles": [
+    "Curs 01.md",
+    "Lab 01.md",
+    "Project2/gdusydf.c",
+    "Project2/Project2/x64/Debug/Project2.tlog/unsuccessfulbuild",
+    "Project2/Project2/x64/Debug/Project2.tlog/Cl.items.tlog",
+    "Project2/Project2/x64/Debug/Project2.exe.recipe",
+    "Project2/Project2/x64/Debug/Project2.tlog/link.command.1.tlog",
+    "Project2/Project2/x64/Debug/Project2.tlog/link.secondary.1.tlog",
+    "Project2/Project2/x64/Debug/Project2.tlog/link.write.1.tlog",
+    "Project2/Project2/x64/Debug/Project2.tlog/link.read.1.tlog",
+    "Project2/Project2/x64/Debug/Project2.tlog/link.read.3.tlog",
+    "Project2/Project2/x64/Debug/Project2.tlog/link-cvtres.write.1.tlog",
+    "Excalidraw/Drawing 2025-03-06 12.44.00.excalidraw.md",
+    "Excalidraw/Drawing 2025-02-26 19.14.02.excalidraw.md",
+    "Excalidraw/Drawing 2025-02-26 18.09.49.excalidraw.md",
+    "Welcome.md"
+  ]
+}

@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/Multimecuelcomp" -B "/mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/Multimecuelcomp/cmake-build-debug"
+-- Configuring done (0.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: /mnt/c/Users/Admin/Desktop/an1-sem2/Structuri de date si algoritmi/Multimecuelcomp/cmake-build-debug

@@ -1,0 +1,69 @@
+     1                                  bits 32                 ; Assembling for 32-bit architecture
+     2                                  
+     3                                  ; Declare the EntryPoint (the first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; Declare external functions needed by our program
+     7                                  extern exit               ; exit function is declared externally
+     8                                  import exit msvcrt.dll    ; exit is defined in msvcrt.dll
+     9                                  
+    10                                  ; Data section where the strings are defined
+    11                                  segment .data use32 class=data
+    12 00000000 313233343536313233-         s db '1','2','3','4','5','6','1','2','3', 0  ; Original string
+    12 00000009 00                 
+    13 0000000A 31323300                    d db '1','2','3', 0                         ; Substring to search for
+    14                                      l equ $ - s                                  ; Length of the original string
+    15                                  
+    16                                  ; Code section where the logic resides
+    17                                  segment .text use32 class=code
+    18                                      start:
+    19                                          ; Load length of string s into ecx
+    20 00000000 B90E000000                      mov ecx, l        
+    21 00000005 E33F                            jecxz final          ; If the string is empty, exit
+    22                                  
+    23                                          ; Initialize esi (pointer to the start of the string s)
+    24 00000007 BE[00000000]                    mov esi, s            ; ESI points to the start of string s
+    25                                  
+    26                                          ; Initialize edi (pointer to the start of substring d)
+    27 0000000C BF[0A000000]                    mov edi, d            ; EDI points to the start of substring d
+    28                                  
+    29                                          ; Set up loop variables
+    30 00000011 BA00000000                      mov edx, 0            ; We will use edx as an index into the string s
+    31                                  
+    32                                      loop_start:
+    33                                          ; Check if the current character matches the first character of the substring
+    34 00000016 8A0416                          mov al, [esi + edx]   ; Load the current character of s into al
+    35 00000019 3A07                            cmp al, [edi]         ; Compare it with the first character of d
+    36 0000001B 751D                            jne no_match          ; If not equal, continue checking the next character in s
+    37                                  
+    38                                          ; Check if the entire substring d matches from the current position in s
+    39 0000001D 52                              push edx              ; Save current position in s
+    40 0000001E B903000000                      mov ecx, 3            ; We know the length of d is 3
+    41 00000023 89FB                            mov ebx, edi          ; Load address of substring d
+    42 00000025 BA00000000                      mov edx, 0            ; Initialize to track position in s
+    43                                          
+    44                                      check_substring:
+    45 0000002A 8A0416                          mov al, [esi + edx]   ; Load current character of s
+    46 0000002D 3A0413                          cmp al, [ebx + edx]   ; Compare it with the corresponding character in d
+    47 00000030 7508                            jne no_match          ; If not equal, break the match check
+    48 00000032 42                              inc edx               ; Move to the next character in s and d
+    49 00000033 E2F5                            loop check_substring  ; Loop through all characters of d
+    50                                  
+    51                                          ; If we are here, the substring d was found, so skip it
+    52 00000035 83C203                          add edx, 3            ; Skip past the substring (advance edx by length of d)
+    53 00000038 EBDC                            jmp loop_start        ; Continue the loop from the next position
+    54                                  
+    55                                      no_match:
+    56                                          ; If no match, move the current character to the new position
+    57                                          ; We need to move characters to fill the space left by the "deleted" substring
+    58 0000003A 8A0416                          mov al, [esi + edx]   ; Load current character of s
+    59 0000003D 8806                            mov [esi], al         ; Place it at the beginning (overwrites previous position)
+    60 0000003F 42                              inc edx               ; Move to the next character in s
+    61 00000040 46                              inc esi               ; Advance esi by one to update the position
+    62 00000041 803E00                          cmp byte [esi], 0     ; Check if we reached the end of the string
+    63 00000044 75D0                            jne loop_start        ; If not, continue the loop
+    64                                  
+    65                                      final:
+    66                                          ; Exit the program with a return code of 0
+    67 00000046 6A00                            push dword 0           ; Push parameter for exit (return code 0)
+    68 00000048 FF15[00000000]                  call [exit]            ; Call the exit function from msvcrt.dll

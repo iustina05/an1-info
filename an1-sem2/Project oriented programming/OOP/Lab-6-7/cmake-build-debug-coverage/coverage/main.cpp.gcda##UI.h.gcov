@@ -1,0 +1,39 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/UI.h
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/main.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/main.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#pragma once
+        -:    2:#include "Service.h"
+        -:    3:#include <string>
+        -:    4:
+        -:    5:class UI {
+        -:    6:private:
+        -:    7:    Service& srv;
+        -:    8:
+        -:    9:    // Meniuri
+        -:   10:
+        -:   11:    void meniuContract();
+        -:   12:
+        -:   13:    // Operatii pe discipline
+        -:   14:    void adaugaDisciplina();
+        -:   15:    void stergeDisciplina();
+        -:   16:    void modificaDisciplina();
+        -:   17:    void cautaDisciplina();
+        -:   18:    void filtrare();
+        -:   19:    void sortare();
+        -:   20:    void afiseazaToate();
+        -:   21:
+        -:   22:    // Operatii pe contractul de studiu
+        -:   23:    void contractGoleste();
+        -:   24:    void contractAdauga();
+        -:   25:    void contractGenereaza();
+        -:   26:    void contractExport();
+        -:   27:    void contractAfiseaza();
+        -:   28:    void undo();
+        -:   29:
+        -:   30:public:
+function _ZN2UIC2ER7Service called 1 returned 100% blocks executed 100%
+        1:   31:    explicit UI(Service& srv) noexcept : srv{srv} {}
+        -:   32:    void start(); // Pornește execuția interfeței
+        -:   33:    void meniuPrincipal();
+        -:   34:};

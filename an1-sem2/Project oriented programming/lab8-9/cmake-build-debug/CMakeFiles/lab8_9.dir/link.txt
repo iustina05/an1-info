@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/lab8_9.dir/main.cpp.o -o lab8_9 

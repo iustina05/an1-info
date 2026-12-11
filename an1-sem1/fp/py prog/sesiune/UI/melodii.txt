@@ -1,0 +1,15 @@
+titlu11|dua lipa|rock|12.02.2025
+1|2|rock|22.12.2023
+djjd|edce|rock|26.08.2013
+e|Taylor Swift|Clasica|29.07.2022
+f|Taylor Swift|Jazz|06.12.1999
+c|Madonna|Rock|17.01.2013
+a|Ed Sheeran|abcd|12.02.2024
+d|The Beatles|Clasica|26.08.2013
+e|Imagine Dragons|Hip-Hop|15.06.2023
+d|Taylor Swift|Rock|15.10.2005
+c|The Beatles|Rock|03.03.2020
+b|Taylor Swift|Jazz|23.07.2013
+a|Coldplay|Rock|13.07.2002
+f|Imagine Dragons|Rock|17.01.2002
+e|Imagine Dragons|Clasica|29.03.2008

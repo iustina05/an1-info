@@ -1,0 +1,48 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                      ; ...
+    14 00000000 3412341234123412            a dq 1234123412341234h ; 00010010001101000001001000110100000100100011'010'00001001000110100b
+    15 00000008 00000000                    b dd 0
+    16 0000000C 00                          c db 0 
+    17 0000000D 00                          n db 0
+    18                                  ; our code starts here
+    19                                  segment code use32 class=code
+    20                                      start:
+    21                                          ; ...
+    22 00000000 A1[00000000]                mov eax , [a]
+    23 00000005 BB00000E00                  mov ebx , 000E0000h
+    24 0000000A 21C3                        and ebx , eax 
+    25 0000000C C1CB11                      ror ebx , 17 ; in bl este N
+    26 0000000F 88D9                        mov cl  , bl 
+    27 00000011 A1[04000000]                mov eax ,[a+4] ; in eax este dumblu cuvantul sup a lui a
+    28 00000016 D3C0                        rol eax , cl  ; eax=48D048D0h = B B=0100100'01101'00000100'100'011010000
+    29                                      ; obtinerea lui b
+    30                                      
+    31 00000018 BB000E0000                  mov ebx , 00000E00h  ; pastram bitii 9-11 din b 
+    32 0000001D 21C3                        and ebx , eax
+    33 0000001F C1CB09                      ror ebx , 9 ; devin bitii 0-2 din c 
+    34                                      ; prima parte c 
+    35                                      
+    36 00000022 BA0000F001                  mov edx , 01F00000h
+    37 00000027 21C2                        and edx , eax 
+    38 00000029 C1CA11                      ror edx , 17
+    39                                      
+    40                                      
+    41                                      
+    42                                      
+    43                                      
+    44                                      
+    45                                      
+    46                                          ; exit(0)
+    47 0000002C 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    48 0000002E FF15[00000000]                  call    [exit]       ; call exit to terminate the program

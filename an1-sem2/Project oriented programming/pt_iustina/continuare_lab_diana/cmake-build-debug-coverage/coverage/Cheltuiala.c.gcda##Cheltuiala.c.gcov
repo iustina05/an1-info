@@ -1,0 +1,53 @@
+        -:    0:Source:C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/Cheltuiala.c
+        -:    0:Graph:C:\Users\Admin\Desktop\an1-sem2\Project oriented programming\pt_iustina\continuare_lab_diana\cmake-build-debug-coverage\CMakeFiles\Project1.dir\Cheltuiala.c.gcno
+        -:    0:Data:C:\Users\Admin\Desktop\an1-sem2\Project oriented programming\pt_iustina\continuare_lab_diana\cmake-build-debug-coverage\CMakeFiles\Project1.dir\Cheltuiala.c.gcda
+        -:    0:Runs:1
+        -:    1:#include "Cheltuiala.h"
+        -:    2:
+        -:    3:#include <stdio.h>
+        -:    4:#include <stdlib.h>
+        -:    5:#include <string.h>
+        -:    6:
+        -:    7:
+function creeaza called 12 returned 100% blocks executed 100%
+       12:    8:Cheltuiala* creeaza(int nr_ap, float suma, char* tip) {
+        -:    9:    /*Creeaza o cheltuiala
+        -:   10:    param nr_ap: numarul apartamentului de tip int
+        -:   11:    param suma: suma cheltuielii de tip float
+        -:   12:    param tip: tipul cheltuielii (apa/incalzire/canal/gaz) de tip *char
+        -:   13:    return: none
+        -:   14:    */
+       12:   15:    Cheltuiala* cheltuiala = malloc(sizeof(Cheltuiala));
+       12:   16:    size_t nr_chr=0;
+       12:   17:    if (tip!=NULL)
+       12:   17-block  0
+branch  0 taken 12 (fallthrough)
+branch  1 taken 0
+       12:   18:        nr_chr=strlen(tip)+1;
+       12:   18-block  0
+       12:   19:    cheltuiala->tip = malloc(sizeof(char)*nr_chr);
+       12:   20:    if (cheltuiala->tip != NULL) {
+       12:   20-block  0
+branch  0 taken 12 (fallthrough)
+branch  1 taken 0
+       12:   21:        if (tip != NULL) {
+       12:   21-block  0
+branch  0 taken 12 (fallthrough)
+branch  1 taken 0
+       12:   22:            strncpy(cheltuiala->tip, tip, nr_chr);
+       12:   23:            cheltuiala->tip[nr_chr-1]='\0';
+       12:   23-block  0
+        -:   24:        }
+        -:   25:    }
+       12:   26:    cheltuiala->nr_ap = nr_ap;
+       12:   27:    cheltuiala->suma = suma;
+       12:   28:    return cheltuiala;
+       12:   28-block  0
+        -:   29:
+        -:   30:}
+        -:   31:
+function distrugeCheltuiala called 12 returned 100% blocks executed 100%
+       12:   32:void distrugeCheltuiala(Cheltuiala* cheltuiala) {
+       12:   33:    free(cheltuiala->tip);
+       12:   34:    free(cheltuiala);
+       12:   35:}

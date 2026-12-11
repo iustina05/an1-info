@@ -1,0 +1,362 @@
+        -:    0:Source:/mnt/c/Users/ASUS/Downloads/Lab_06/Controller.cpp
+        -:    0:Graph:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Controller.cpp.gcno
+        -:    0:Data:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Controller.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Controller.h"
+        -:    2:#include<string>
+        -:    3:
+function _ZNK7Service8adaugareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 9 returned 89% blocks executed 59%
+        9:    4:void Service::adaugare(const string& titlu, const string& autor, const string& gen, const int& an_ap)const{
+       18:    5:    const Carte carte{titlu, autor, gen, an_ap};
+        9:    5-block  0
+call    0 returned 9
+branch  1 taken 9 (fallthrough)
+branch  2 taken 0 (throw)
+        9:    5-block  1
+call    3 returned 9
+branch  4 taken 9 (fallthrough)
+branch  5 taken 0 (throw)
+        9:    5-block  2
+call    6 returned 9
+branch  7 taken 9 (fallthrough)
+branch  8 taken 0 (throw)
+        9:    5-block  3
+call    9 returned 9
+branch 10 taken 9 (fallthrough)
+branch 11 taken 0 (throw)
+call   12 returned 9
+call   13 returned 9
+    $$$$$:    5-block  4
+    $$$$$:    5-block  5
+    $$$$$:    5-block  6
+        9:    6:    repo.adaugare(carte);
+call    0 returned 9
+branch  1 taken 8 (fallthrough)
+branch  2 taken 1 (throw)
+        9:    7:}
+        8:    7-block  0
+call    0 returned 8
+        1:    7-block  1
+call    1 returned 1
+        -:    8:
+function _ZNK7Service8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 6 returned 83% blocks executed 100%
+        6:    9:void Service::stergere(const string& titlu, const string& autor)const {
+        6:   10:    repo.stergere(titlu, autor);
+        6:   10-block  0
+call    0 returned 5
+        5:   11:}
+        -:   12:
+function _ZN7Service10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 2 returned 50% blocks executed 100%
+        2:   13:void Service::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+        2:   14:    repo.modificare(titlu, autor, gen, an_ap);
+        2:   14-block  0
+call    0 returned 1
+        1:   15:}
+        -:   16:
+function _ZNK7Service7cautareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 2 returned 100% blocks executed 100%
+        2:   17:int Service::cautare(const string& titlu, const string& autor)const {
+        2:   18:    return repo.cautare_poz(titlu, autor);
+        2:   18-block  0
+call    0 returned 2
+        -:   19:}
+        -:   20:
+function _ZNK7Service7get_allEv called 7 returned 100% blocks executed 100%
+        7:   21:const VectorDinamic<Carte>& Service::get_all()const {
+        7:   22:    return repo.get_all();
+        7:   22-block  0
+call    0 returned 7
+        -:   23:}
+        -:   24:
+function _ZN7Service14filtrare_titluERK13VectorDinamicI5CarteERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPiRi called 2 returned 100% blocks executed 87%
+        2:   25:void Service::filtrare_titlu(const VectorDinamic<Carte>& carti, const string& titlu, int rez[], int &k) {
+        2:   26:    k=0;
+       12:   27:    for (int i=0;i<carti.dim();i++) {
+        2:   27-block  0
+       10:   27-block  1
+       12:   27-block  2
+call    0 returned 12
+branch  1 taken 10
+branch  2 taken 2 (fallthrough)
+       10:   28:        if (carti.element(i).get_titlu()==titlu) {
+       10:   28-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   28-block  1
+call    4 returned 10
+call    5 returned 10
+call    6 returned 10
+branch  7 taken 1 (fallthrough)
+branch  8 taken 9
+    $$$$$:   28-block  2
+call    9 never executed
+        1:   29:            rez[++k]=i;
+        1:   29-block  0
+        -:   30:        }
+        -:   31:    }
+        2:   32:}
+        2:   32-block  0
+        -:   33:
+function _ZN7Service14filtrare_an_apERK13VectorDinamicI5CarteERKiPiRi called 2 returned 100% blocks executed 85%
+        2:   34:void Service::filtrare_an_ap(const VectorDinamic<Carte>& carti, const int& an_ap, int rez[], int &k) {
+       12:   35:    for (int i=0;i<carti.dim();i++) {
+        2:   35-block  0
+       10:   35-block  1
+       12:   35-block  2
+call    0 returned 12
+branch  1 taken 10
+branch  2 taken 2 (fallthrough)
+       10:   36:        if (carti.element(i).get_an_ap()==an_ap) {
+       10:   36-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   36-block  1
+call    4 returned 10
+branch  5 taken 1 (fallthrough)
+branch  6 taken 9
+    $$$$$:   36-block  2
+call    7 never executed
+        1:   37:            rez[++k]=i;
+        1:   37-block  0
+        -:   38:        }
+        -:   39:    }
+        2:   40:}
+        2:   40-block  0
+        -:   41:
+function _Z9cmp_titluRK5CarteS1_ called 10 returned 100% blocks executed 77%
+       10:   42:bool cmp_titlu(const Carte& c1, const Carte& c2) {
+       10:   43:    return c1.get_titlu()>c2.get_titlu();
+       10:   43-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   43-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   43-block  2
+call    7 returned 10
+call    8 returned 10
+call    9 returned 10
+call   10 returned 10
+       10:   43-block  3
+    $$$$$:   43-block  4
+call   11 never executed
+    $$$$$:   43-block  5
+        -:   44:}
+        -:   45:
+function _Z9cmp_autorRK5CarteS1_ called 10 returned 100% blocks executed 77%
+       10:   46:bool cmp_autor(const Carte& c1, const Carte& c2) {
+       10:   47:    return c1.get_autor()>c2.get_autor();
+       10:   47-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   47-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   47-block  2
+call    7 returned 10
+call    8 returned 10
+call    9 returned 10
+call   10 returned 10
+       10:   47-block  3
+    $$$$$:   47-block  4
+call   11 never executed
+    $$$$$:   47-block  5
+        -:   48:}
+        -:   49:
+function _Z10cmp_an_genRK5CarteS1_ called 10 returned 100% blocks executed 84%
+       10:   50:bool cmp_an_gen(const Carte& c1, const Carte& c2) {
+       10:   51:    if (c1.get_an_ap()==c2.get_an_ap()) {
+       10:   51-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 1 (fallthrough)
+branch  3 taken 9
+        1:   52:        return c1.get_gen()>c2.get_gen();
+        1:   52-block  0
+call    0 returned 1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   52-block  1
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:   52-block  2
+call    7 returned 1
+call    8 returned 1
+call    9 returned 1
+call   10 returned 1
+    $$$$$:   52-block  3
+call   11 never executed
+    $$$$$:   52-block  4
+        -:   53:    }
+        9:   54:    return c1.get_an_ap()>c2.get_an_ap();
+        9:   54-block  0
+call    0 returned 9
+call    1 returned 9
+        -:   55:}
+        -:   56:
+function _ZN7Service7sortareERK13VectorDinamicI5CarteEPiRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 3 returned 100% blocks executed 76%
+        3:   57:void Service::sortare(const VectorDinamic<Carte>& carti, int rez[], const string& prop) {
+        -:   58:    int aux;
+       18:   59:    for (int i=0;i<carti.dim();i++) {
+        3:   59-block  0
+       18:   59-block  1
+call    0 returned 18
+branch  1 taken 15
+branch  2 taken 3 (fallthrough)
+       15:   60:        rez[i]=i;
+       15:   60-block  0
+        -:   61:    }
+        3:   62:    if (prop=="titlu") {
+        3:   62-block  0
+call    0 returned 3
+branch  1 taken 1 (fallthrough)
+branch  2 taken 2
+        5:   63:        for (int i=0;i<carti.dim()-1;i++) {
+        1:   63-block  0
+        4:   63-block  1
+        5:   63-block  2
+call    0 returned 5
+branch  1 taken 4
+branch  2 taken 1
+       14:   64:            for (int j=i+1;j<carti.dim();j++) {
+        4:   64-block  0
+       10:   64-block  1
+       14:   64-block  2
+call    0 returned 14
+branch  1 taken 10
+branch  2 taken 4 (fallthrough)
+       10:   65:                if (cmp_titlu(carti.element(rez[i]),carti.element(rez[j]))) {
+       10:   65-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   65-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   65-block  2
+call    7 returned 10
+call    8 returned 10
+branch  9 taken 4 (fallthrough)
+branch 10 taken 6
+    $$$$$:   65-block  3
+call   11 never executed
+    $$$$$:   65-block  4
+    $$$$$:   65-block  5
+call   12 never executed
+    $$$$$:   65-block  6
+call   13 never executed
+        4:   66:                    aux=rez[i];
+        4:   67:                    rez[i]=rez[j];
+        4:   68:                    rez[j]=aux;
+        4:   68-block  0
+        -:   69:                }
+        -:   70:            }
+        -:   71:        }
+        -:   72:    }
+        2:   73:    else if (prop=="autor") {
+        2:   73-block  0
+call    0 returned 2
+branch  1 taken 1 (fallthrough)
+branch  2 taken 1
+        5:   74:        for (int i=0;i<carti.dim()-1;i++) {
+        1:   74-block  0
+        4:   74-block  1
+        5:   74-block  2
+call    0 returned 5
+branch  1 taken 4
+branch  2 taken 1
+       14:   75:            for (int j=i+1;j<carti.dim();j++) {
+        4:   75-block  0
+       10:   75-block  1
+       14:   75-block  2
+call    0 returned 14
+branch  1 taken 10
+branch  2 taken 4 (fallthrough)
+       10:   76:                if (cmp_autor(carti.element(rez[i]),carti.element(rez[j]))) {
+       10:   76-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   76-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   76-block  2
+call    7 returned 10
+call    8 returned 10
+branch  9 taken 4 (fallthrough)
+branch 10 taken 6
+    $$$$$:   76-block  3
+call   11 never executed
+    $$$$$:   76-block  4
+    $$$$$:   76-block  5
+call   12 never executed
+    $$$$$:   76-block  6
+call   13 never executed
+        4:   77:                    aux=rez[i];
+        4:   78:                    rez[i]=rez[j];
+        4:   79:                    rez[j]=aux;
+        4:   79-block  0
+        -:   80:                }
+        -:   81:            }
+        -:   82:        }
+        -:   83:    }
+        -:   84:    else {
+        5:   85:        for (int i=0;i<carti.dim()-1;i++) {
+        1:   85-block  0
+        4:   85-block  1
+        5:   85-block  2
+call    0 returned 5
+branch  1 taken 4
+branch  2 taken 1 (fallthrough)
+       14:   86:            for (int j=i+1;j<carti.dim();j++) {
+        4:   86-block  0
+       10:   86-block  1
+       14:   86-block  2
+call    0 returned 14
+branch  1 taken 10
+branch  2 taken 4 (fallthrough)
+       10:   87:                if (cmp_an_gen(carti.element(rez[i]),carti.element(rez[j]))) {
+       10:   87-block  0
+call    0 returned 10
+call    1 returned 10
+branch  2 taken 10 (fallthrough)
+branch  3 taken 0 (throw)
+       10:   87-block  1
+call    4 returned 10
+branch  5 taken 10 (fallthrough)
+branch  6 taken 0 (throw)
+       10:   87-block  2
+call    7 returned 10
+call    8 returned 10
+branch  9 taken 3 (fallthrough)
+branch 10 taken 7
+    $$$$$:   87-block  3
+call   11 never executed
+    $$$$$:   87-block  4
+    $$$$$:   87-block  5
+call   12 never executed
+        3:   88:                    aux=rez[i];
+        3:   89:                    rez[i]=rez[j];
+        3:   90:                    rez[j]=aux;
+        3:   90-block  0
+        -:   91:                }
+        -:   92:            }
+        -:   93:        }
+        -:   94:    }
+        3:   95:}
+        3:   95-block  0

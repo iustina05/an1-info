@@ -1,0 +1,15 @@
+# ninja log v6
+10	258	7717253225217864	examen_autogen/timestamp	75fe044261bc3e25
+10	258	7717253225217864	examen_autogen/mocs_compilation.cpp	75fe044261bc3e25
+10	258	7717253225217864	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examen/cmake-build-debug-mingw/examen_autogen/timestamp	75fe044261bc3e25
+4319	4665	7717253266493592	examen.exe	e32488f4db6b6934
+10	258	7717253225217864	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examen/cmake-build-debug-mingw/examen_autogen/mocs_compilation.cpp	75fe044261bc3e25
+262	375	7717253225937919	CMakeFiles/examen.dir/examen_autogen/mocs_compilation.cpp.obj	378b2c0799426483
+268	4314	7717253225993071	CMakeFiles/examen.dir/main.cpp.obj	6690b999174477cd
+16	229	7717255101960033	examen_autogen/timestamp	75fe044261bc3e25
+16	229	7717255101960033	examen_autogen/mocs_compilation.cpp	75fe044261bc3e25
+16	229	7717255101960033	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examen/cmake-build-debug-mingw/examen_autogen/timestamp	75fe044261bc3e25
+16	229	7717255101960033	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/examen/cmake-build-debug-mingw/examen_autogen/mocs_compilation.cpp	75fe044261bc3e25
+231	310	7717255104112493	CMakeFiles/examen.dir/examen_autogen/mocs_compilation.cpp.obj	c0495db74875d981
+236	4338	7717255104162498	CMakeFiles/examen.dir/main.cpp.obj	d12942abe8555a28
+4338	4907	7717255145181157	examen.exe	a5253187d0441488

@@ -1,0 +1,1116 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Console.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Console.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Console.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Console.h"
+        -:    2:#include "Biblioteca.h"
+        -:    3:
+        -:    4:#include<iostream>
+        -:    5:#include<string>
+        -:    6:
+        -:    7:using std::cin;
+        -:    8:using std::cout;
+        -:    9:
+function _ZN2UI5meniuEv called 1 returned 100% blocks executed 100%
+        1:   10:void UI::meniu() {
+        1:   11:    cout<<"Meniu\n";
+        1:   11-block  0
+call    0 returned 1
+        1:   12:    cout<<"1. Adauga o carte in biblioteca\n";
+call    0 returned 1
+        1:   13:    cout<<"2. Sterge o carte din biblioteca\n";
+call    0 returned 1
+        1:   14:    cout<<"3. Midifica o carte\n";
+call    0 returned 1
+        1:   15:    cout<<"4. Cauta o carte in biblioteca\n";
+call    0 returned 1
+        1:   16:    cout<<"5. Filtreaza cartile din biblioteca (dupa titlu sau anul aparitiei)\n";
+call    0 returned 1
+        1:   17:    cout<<"6. Sorteaza cartile din biblioteca (dupa titlu/autor/anul aparitiei si gen)\n";
+call    0 returned 1
+        1:   18:    cout<<"7. Afiseaza toate cartile din biblioteca\n";
+call    0 returned 1
+        1:   19:    cout<<"8. Iesire din aplicatie\n";
+call    0 returned 1
+        1:   20:    cout<<"Introduceti optiunea: ";
+call    0 returned 1
+        1:   21:}
+        -:   22:
+function _ZN2UI11adaugare_UIEv called 0 returned 0% blocks executed 0%
+    #####:   23:void UI::adaugare_UI() {
+    #####:   24:    int an_ap=0;
+    #####:   25:    string titlu, autor, gen;
+    %%%%%:   25-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    #####:   26:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   27:    cout<<"Introduceti titlul cartii: ";
+    %%%%%:   27-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   28:    getline(cin, titlu);
+    %%%%%:   28-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   29:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   29-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   30:    getline(cin, autor);
+    %%%%%:   30-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   31:    cout<<"Introduceti genul cartii: ";
+    %%%%%:   31-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   32:    getline(cin, gen);
+    %%%%%:   32-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   33:    cout<<"Introduceti anul aparitiei cartii: ";
+    %%%%%:   33-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   34:    cin>>an_ap;
+    %%%%%:   34-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   35:    cin.ignore();
+    %%%%%:   35-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   36:    try {
+    #####:   37:        serv.adaugare(titlu, autor, gen, an_ap);
+    %%%%%:   37-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   38:        cout<<"Cartea a fost adaugata cu succes\n";
+    %%%%%:   38-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   39:
+        -:   40:    }
+    =====:   41:    catch (std::invalid_argument&) {
+    $$$$$:   41-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   41-block  1
+call    2 never executed
+    =====:   42:        cout<<"Exista deja aceasta carte";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    =====:   43:    }
+    $$$$$:   43-block  0
+call    0 never executed
+    $$$$$:   43-block  1
+call    1 never executed
+    #####:   44:}
+    %%%%%:   44-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:   44-block  1
+call    3 never executed
+    $$$$$:   44-block  2
+call    4 never executed
+    $$$$$:   44-block  3
+call    5 never executed
+        -:   45:
+function _ZN2UI11stergere_UIEv called 0 returned 0% blocks executed 0%
+    #####:   46:void UI::stergere_UI() {
+    #####:   47:    string titlu, autor;
+    %%%%%:   47-block  0
+call    0 never executed
+call    1 never executed
+    #####:   48:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   49:    cout<<"Introduceti titlul cartii: ";
+    %%%%%:   49-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   50:    getline(cin, titlu);
+    %%%%%:   50-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   51:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   51-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   52:    getline(cin, autor);
+    %%%%%:   52-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   53:    try {
+    #####:   54:        serv.stergere(titlu, autor);
+    %%%%%:   54-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   55:        cout<<"Cartea a fost stearsa cu succes\n";
+    %%%%%:   55-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    =====:   56:    }catch (std::invalid_argument&) {
+    $$$$$:   56-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   56-block  1
+call    2 never executed
+    =====:   57:        cout<<"Nu exista aceasta carte";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    =====:   58:    }
+    $$$$$:   58-block  0
+call    0 never executed
+    $$$$$:   58-block  1
+call    1 never executed
+    #####:   59:}
+    %%%%%:   59-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:   59-block  1
+call    2 never executed
+    $$$$$:   59-block  2
+call    3 never executed
+        -:   60:
+function _ZN2UI13modificare_UIEv called 0 returned 0% blocks executed 0%
+    #####:   61:void UI::modificare_UI() {
+    #####:   62:    string titlu, autor, gen;
+    %%%%%:   62-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    #####:   63:    int an_ap=0;
+    #####:   64:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   65:    cout<<"Introduceti titlul cartii pe care doriti sa o modificati: ";
+    %%%%%:   65-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   66:    getline(cin, titlu);
+    %%%%%:   66-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   67:    cout<<"Introduceti autorul cartii pe care doriti sa o modificati: ";
+    %%%%%:   67-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   68:    getline(cin, autor);
+    %%%%%:   68-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   69:    cout<<"Introduceti noul gen al cartii: ";
+    %%%%%:   69-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   70:    getline(cin, gen);
+    %%%%%:   70-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   71:    cout<<"Introduceti noul an al aparitiei cartii: ";
+    %%%%%:   71-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   72:    cin>>an_ap;
+    %%%%%:   72-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   73:    cin.ignore();
+    %%%%%:   73-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   74:    try {
+    #####:   75:        serv.modificare(titlu, autor, gen, an_ap);
+    %%%%%:   75-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   76:        cout<<"Cartea a fost modificata cu succes\n";
+    %%%%%:   76-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    =====:   77:    }catch (std::invalid_argument&) {
+    $$$$$:   77-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:   77-block  1
+call    2 never executed
+    =====:   78:        cout<<"Nu exista aceasta carte";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    =====:   79:    }
+    $$$$$:   79-block  0
+call    0 never executed
+    $$$$$:   79-block  1
+call    1 never executed
+    #####:   80:}
+    %%%%%:   80-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+    $$$$$:   80-block  1
+call    3 never executed
+    $$$$$:   80-block  2
+call    4 never executed
+    $$$$$:   80-block  3
+call    5 never executed
+        -:   81:
+function _ZN2UI10cautare_UIERK13VectorDinamicI5CarteE called 0 returned 0% blocks executed 0%
+    #####:   82:void UI::cautare_UI(const VectorDinamic<Carte>& carti) {
+    #####:   83:    string titlu, autor;
+    %%%%%:   83-block  0
+call    0 never executed
+call    1 never executed
+    #####:   84:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   85:    cout<<"Introduceti titlul: ";
+    %%%%%:   85-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   86:    getline(cin, titlu);
+    %%%%%:   86-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   87:    cout<<"Introduceti autorul cartii: ";
+    %%%%%:   87-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   88:    getline(cin, autor);
+    %%%%%:   88-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   89:    int poz=serv.cautare(titlu,autor);
+    %%%%%:   89-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   90:    if (poz==-1) {
+    %%%%%:   90-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   91:        cout<<"Nu exista aceasta carte";
+    %%%%%:   91-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:   92:    }
+        -:   93:    else {
+    #####:   94:        cout<<"Titlu = "<<carti.element(poz).get_titlu()<<"; Autor = "<<carti.element(poz).get_autor()<<"; Gen = "<<carti.element(poz).get_gen()<<"; An aparitie = "<<carti.element(poz).get_an_ap()<<'\n';
+    %%%%%:   94-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   94-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   94-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   94-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:   94-block  4
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    %%%%%:   94-block  5
+call   15 never executed
+branch 16 never executed (fallthrough)
+branch 17 never executed (throw)
+    %%%%%:   94-block  6
+call   18 never executed
+branch 19 never executed (fallthrough)
+branch 20 never executed (throw)
+    %%%%%:   94-block  7
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:   94-block  8
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+    %%%%%:   94-block  9
+call   27 never executed
+branch 28 never executed (fallthrough)
+branch 29 never executed (throw)
+    %%%%%:   94-block 10
+call   30 never executed
+branch 31 never executed (fallthrough)
+branch 32 never executed (throw)
+    %%%%%:   94-block 11
+call   33 never executed
+branch 34 never executed (fallthrough)
+branch 35 never executed (throw)
+    %%%%%:   94-block 12
+call   36 never executed
+branch 37 never executed (fallthrough)
+branch 38 never executed (throw)
+    %%%%%:   94-block 13
+call   39 never executed
+branch 40 never executed (fallthrough)
+branch 41 never executed (throw)
+    %%%%%:   94-block 14
+call   42 never executed
+branch 43 never executed (fallthrough)
+branch 44 never executed (throw)
+    %%%%%:   94-block 15
+call   45 never executed
+branch 46 never executed (fallthrough)
+branch 47 never executed (throw)
+    %%%%%:   94-block 16
+call   48 never executed
+branch 49 never executed (fallthrough)
+branch 50 never executed (throw)
+    %%%%%:   94-block 17
+call   51 never executed
+call   52 never executed
+call   53 never executed
+call   54 never executed
+call   55 never executed
+call   56 never executed
+call   57 never executed
+    $$$$$:   94-block 18
+call   58 never executed
+    $$$$$:   94-block 19
+    $$$$$:   94-block 20
+call   59 never executed
+    $$$$$:   94-block 21
+call   60 never executed
+    $$$$$:   94-block 22
+    $$$$$:   94-block 23
+    $$$$$:   94-block 24
+call   61 never executed
+    $$$$$:   94-block 25
+call   62 never executed
+    $$$$$:   94-block 26
+    $$$$$:   94-block 27
+    $$$$$:   94-block 28
+call   63 never executed
+    $$$$$:   94-block 29
+call   64 never executed
+    $$$$$:   94-block 30
+    $$$$$:   94-block 31
+        -:   95:    }
+    #####:   96:}
+    %%%%%:   96-block  0
+call    0 never executed
+call    1 never executed
+    $$$$$:   96-block  1
+call    2 never executed
+    $$$$$:   96-block  2
+call    3 never executed
+        -:   97:
+function _ZN2UI10afisare_UIERK13VectorDinamicI5CarteE called 0 returned 0% blocks executed 0%
+    #####:   98:void UI::afisare_UI(const VectorDinamic<Carte>& carti) {
+    #####:   99:    if (carti.dim()==0) {
+    %%%%%:   99-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    #####:  100:        cout<<"Nu exista carti\n";
+    %%%%%:  100-block  0
+call    0 never executed
+    #####:  101:        return;
+        -:  102:    }
+    #####:  103:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:  103-block  0
+    %%%%%:  103-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:  104:        cout<<"["<<i+1<<"] Titlu = "<<carti.element(i).get_titlu()<<"; Autor = "<<carti.element(i).get_autor()<<"; Gen = "<<carti.element(i).get_gen()<<"; An aparitie = "<<carti.element(i).get_an_ap()<<'\n';
+    %%%%%:  104-block  0
+call    0 never executed
+call    1 never executed
+call    2 never executed
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  104-block  1
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:  104-block  2
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:  104-block  3
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    %%%%%:  104-block  4
+call   15 never executed
+branch 16 never executed (fallthrough)
+branch 17 never executed (throw)
+    %%%%%:  104-block  5
+call   18 never executed
+branch 19 never executed (fallthrough)
+branch 20 never executed (throw)
+    %%%%%:  104-block  6
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  104-block  7
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+    %%%%%:  104-block  8
+call   27 never executed
+branch 28 never executed (fallthrough)
+branch 29 never executed (throw)
+    %%%%%:  104-block  9
+call   30 never executed
+branch 31 never executed (fallthrough)
+branch 32 never executed (throw)
+    %%%%%:  104-block 10
+call   33 never executed
+branch 34 never executed (fallthrough)
+branch 35 never executed (throw)
+    %%%%%:  104-block 11
+call   36 never executed
+branch 37 never executed (fallthrough)
+branch 38 never executed (throw)
+    %%%%%:  104-block 12
+call   39 never executed
+branch 40 never executed (fallthrough)
+branch 41 never executed (throw)
+    %%%%%:  104-block 13
+call   42 never executed
+branch 43 never executed (fallthrough)
+branch 44 never executed (throw)
+    %%%%%:  104-block 14
+call   45 never executed
+branch 46 never executed (fallthrough)
+branch 47 never executed (throw)
+    %%%%%:  104-block 15
+call   48 never executed
+branch 49 never executed (fallthrough)
+branch 50 never executed (throw)
+    %%%%%:  104-block 16
+call   51 never executed
+call   52 never executed
+call   53 never executed
+call   54 never executed
+call   55 never executed
+call   56 never executed
+call   57 never executed
+    $$$$$:  104-block 17
+call   58 never executed
+    $$$$$:  104-block 18
+    $$$$$:  104-block 19
+call   59 never executed
+    $$$$$:  104-block 20
+call   60 never executed
+    $$$$$:  104-block 21
+    $$$$$:  104-block 22
+    $$$$$:  104-block 23
+call   61 never executed
+    $$$$$:  104-block 24
+call   62 never executed
+    $$$$$:  104-block 25
+    $$$$$:  104-block 26
+    $$$$$:  104-block 27
+call   63 never executed
+    $$$$$:  104-block 28
+call   64 never executed
+    $$$$$:  104-block 29
+        -:  105:    }
+        -:  106:}
+        -:  107:
+function _ZN2UI11filtrare_UIERK13VectorDinamicI5CarteE called 0 returned 0% blocks executed 0%
+    #####:  108:void UI::filtrare_UI(const VectorDinamic<Carte>& carti) {
+    #####:  109:    int k=0,rez[1000]={0};
+    #####:  110:    string prop;
+    %%%%%:  110-block  0
+call    0 never executed
+    #####:  111:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  112:    cout<<"Introduceti proprietatea de filtrare (titlu/an aparitie): ";
+    %%%%%:  112-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  113:    getline(cin, prop);
+    %%%%%:  113-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  114:    if (prop=="titlu") {
+    %%%%%:  114-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  114-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  115:        string titlu;
+    %%%%%:  115-block  0
+call    0 never executed
+    #####:  116:        cout<<"Introduceti titlul: ";
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  117:        getline(cin,titlu);
+    %%%%%:  117-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  118:        serv.filtrare_titlu(carti, titlu, rez, k);
+    %%%%%:  118-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  119:    }
+    %%%%%:  119-block  0
+call    0 never executed
+    $$$$$:  119-block  1
+call    1 never executed
+    #####:  120:    else if (prop=="an aparitie"){
+    %%%%%:  120-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  120-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    #####:  121:        int an=0;
+    #####:  122:        cout<<"Introduceti anul aparitiei: ";
+    %%%%%:  122-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  123:        cin>>an;
+    %%%%%:  123-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  124:        cin.ignore();
+    %%%%%:  124-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  125:        serv.filtrare_an_ap(carti, an, rez, k);
+    %%%%%:  125-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  126:    }
+        -:  127:    else {
+    #####:  128:        cout<<"Nu ati introdus o proprietate valida";
+    %%%%%:  128-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  129:        return;
+    %%%%%:  129-block  0
+        -:  130:    }
+    #####:  131:    for (int i=1;i<=k;i++) {
+    %%%%%:  131-block  0
+    %%%%%:  131-block  1
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  132:        cout<<"["<<i<<"] Titlu = "<<carti.element(rez[i]).get_titlu()<<"; Autor = "<<carti.element(rez[i]).get_autor()<<"; Gen = "<<carti.element(rez[i]).get_gen()<<"; An aparitie = "<<carti.element(rez[i]).get_an_ap()<<'\n';
+    %%%%%:  132-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  132-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  132-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:  132-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:  132-block  4
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    %%%%%:  132-block  5
+call   15 never executed
+branch 16 never executed (fallthrough)
+branch 17 never executed (throw)
+    %%%%%:  132-block  6
+call   18 never executed
+branch 19 never executed (fallthrough)
+branch 20 never executed (throw)
+    %%%%%:  132-block  7
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  132-block  8
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+    %%%%%:  132-block  9
+call   27 never executed
+branch 28 never executed (fallthrough)
+branch 29 never executed (throw)
+    %%%%%:  132-block 10
+call   30 never executed
+branch 31 never executed (fallthrough)
+branch 32 never executed (throw)
+    %%%%%:  132-block 11
+call   33 never executed
+branch 34 never executed (fallthrough)
+branch 35 never executed (throw)
+    %%%%%:  132-block 12
+call   36 never executed
+branch 37 never executed (fallthrough)
+branch 38 never executed (throw)
+    %%%%%:  132-block 13
+call   39 never executed
+branch 40 never executed (fallthrough)
+branch 41 never executed (throw)
+    %%%%%:  132-block 14
+call   42 never executed
+branch 43 never executed (fallthrough)
+branch 44 never executed (throw)
+    %%%%%:  132-block 15
+call   45 never executed
+branch 46 never executed (fallthrough)
+branch 47 never executed (throw)
+    %%%%%:  132-block 16
+call   48 never executed
+branch 49 never executed (fallthrough)
+branch 50 never executed (throw)
+    %%%%%:  132-block 17
+call   51 never executed
+branch 52 never executed (fallthrough)
+branch 53 never executed (throw)
+    %%%%%:  132-block 18
+call   54 never executed
+branch 55 never executed (fallthrough)
+branch 56 never executed (throw)
+    %%%%%:  132-block 19
+call   57 never executed
+call   58 never executed
+call   59 never executed
+call   60 never executed
+call   61 never executed
+call   62 never executed
+call   63 never executed
+    $$$$$:  132-block 20
+call   64 never executed
+    $$$$$:  132-block 21
+    $$$$$:  132-block 22
+call   65 never executed
+    $$$$$:  132-block 23
+call   66 never executed
+    $$$$$:  132-block 24
+    $$$$$:  132-block 25
+    $$$$$:  132-block 26
+call   67 never executed
+    $$$$$:  132-block 27
+call   68 never executed
+    $$$$$:  132-block 28
+    $$$$$:  132-block 29
+    $$$$$:  132-block 30
+call   69 never executed
+    $$$$$:  132-block 31
+call   70 never executed
+    $$$$$:  132-block 32
+    $$$$$:  132-block 33
+        -:  133:    }
+    #####:  134:    if (k==0) {
+    %%%%%:  134-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  135:        cout<<"Nu exista carti cu aceasta proprietate\n";
+    %%%%%:  135-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  136:    }
+    #####:  137:}
+    %%%%%:  137-block  0
+    %%%%%:  137-block  1
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    $$$$$:  137-block  2
+call    3 never executed
+        -:  138:
+function _ZN2UI10sortare_UIERK13VectorDinamicI5CarteE called 0 returned 0% blocks executed 0%
+    #####:  139:void UI::sortare_UI(const VectorDinamic<Carte>& carti) {
+    #####:  140:    int rez[1000]={};
+    #####:  141:    string prop;
+    %%%%%:  141-block  0
+call    0 never executed
+    #####:  142:    cin.ignore();
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  143:    cout<<"Introduceti proprietatea sortarii (titlu/autor/an aparitie si gen): ";
+    %%%%%:  143-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  144:    getline(cin,prop);
+    %%%%%:  144-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  145:    if (prop=="titlu" || prop=="autor" || prop=="an aparitie si gen") {
+    %%%%%:  145-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  145-block  1
+branch  3 never executed (fallthrough)
+branch  4 never executed
+    %%%%%:  145-block  2
+call    5 never executed
+branch  6 never executed (fallthrough)
+branch  7 never executed (throw)
+    %%%%%:  145-block  3
+branch  8 never executed (fallthrough)
+branch  9 never executed
+    %%%%%:  145-block  4
+call   10 never executed
+branch 11 never executed (fallthrough)
+branch 12 never executed (throw)
+    %%%%%:  145-block  5
+branch 13 never executed (fallthrough)
+branch 14 never executed
+    %%%%%:  145-block  6
+    %%%%%:  145-block  7
+    %%%%%:  145-block  8
+branch 15 never executed (fallthrough)
+branch 16 never executed
+    #####:  146:        serv.sortare(carti, rez, prop);
+    %%%%%:  146-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  147:    }
+        -:  148:    else {
+    #####:  149:        cout<<"Nu ati introdus o proprietate valida";
+    %%%%%:  149-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  150:        return;
+    %%%%%:  150-block  0
+        -:  151:    }
+    #####:  152:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:  152-block  0
+    %%%%%:  152-block  1
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:  153:        cout<<"["<<i+1<<"] Titlu = "<<carti.element(rez[i]).get_titlu()<<"; Autor = "<<carti.element(rez[i]).get_autor()<<"; Gen = "<<carti.element(rez[i]).get_gen()<<"; An aparitie = "<<carti.element(rez[i]).get_an_ap()<<'\n';
+    %%%%%:  153-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  153-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:  153-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:  153-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:  153-block  4
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    %%%%%:  153-block  5
+call   15 never executed
+branch 16 never executed (fallthrough)
+branch 17 never executed (throw)
+    %%%%%:  153-block  6
+call   18 never executed
+branch 19 never executed (fallthrough)
+branch 20 never executed (throw)
+    %%%%%:  153-block  7
+call   21 never executed
+branch 22 never executed (fallthrough)
+branch 23 never executed (throw)
+    %%%%%:  153-block  8
+call   24 never executed
+branch 25 never executed (fallthrough)
+branch 26 never executed (throw)
+    %%%%%:  153-block  9
+call   27 never executed
+branch 28 never executed (fallthrough)
+branch 29 never executed (throw)
+    %%%%%:  153-block 10
+call   30 never executed
+branch 31 never executed (fallthrough)
+branch 32 never executed (throw)
+    %%%%%:  153-block 11
+call   33 never executed
+branch 34 never executed (fallthrough)
+branch 35 never executed (throw)
+    %%%%%:  153-block 12
+call   36 never executed
+branch 37 never executed (fallthrough)
+branch 38 never executed (throw)
+    %%%%%:  153-block 13
+call   39 never executed
+branch 40 never executed (fallthrough)
+branch 41 never executed (throw)
+    %%%%%:  153-block 14
+call   42 never executed
+branch 43 never executed (fallthrough)
+branch 44 never executed (throw)
+    %%%%%:  153-block 15
+call   45 never executed
+branch 46 never executed (fallthrough)
+branch 47 never executed (throw)
+    %%%%%:  153-block 16
+call   48 never executed
+branch 49 never executed (fallthrough)
+branch 50 never executed (throw)
+    %%%%%:  153-block 17
+call   51 never executed
+branch 52 never executed (fallthrough)
+branch 53 never executed (throw)
+    %%%%%:  153-block 18
+call   54 never executed
+branch 55 never executed (fallthrough)
+branch 56 never executed (throw)
+    %%%%%:  153-block 19
+call   57 never executed
+call   58 never executed
+call   59 never executed
+call   60 never executed
+call   61 never executed
+call   62 never executed
+call   63 never executed
+    $$$$$:  153-block 20
+call   64 never executed
+    $$$$$:  153-block 21
+    $$$$$:  153-block 22
+call   65 never executed
+    $$$$$:  153-block 23
+call   66 never executed
+    $$$$$:  153-block 24
+    $$$$$:  153-block 25
+    $$$$$:  153-block 26
+call   67 never executed
+    $$$$$:  153-block 27
+call   68 never executed
+    $$$$$:  153-block 28
+    $$$$$:  153-block 29
+    $$$$$:  153-block 30
+call   69 never executed
+    $$$$$:  153-block 31
+call   70 never executed
+    $$$$$:  153-block 32
+    $$$$$:  153-block 33
+        -:  154:    }
+    #####:  155:}
+    %%%%%:  155-block  0
+    %%%%%:  155-block  1
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    $$$$$:  155-block  2
+call    3 never executed
+        -:  156:
+function _ZN2UI3runEv called 1 returned 100% blocks executed 22%
+        1:  157:void UI::run() {
+        1:  157-block  0
+        -:  158:    //serv.adaugare("z","z","z",9999);
+        -:  159:    //serv.adaugare("c","c","c",3333);
+        -:  160:    //serv.adaugare("h","h","h",4444);
+        -:  161:    while (true) {
+        1:  162:        meniu();
+        1:  162-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  163:        int op=8;
+        1:  164:        cin>>op;
+        1:  164-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        -:  165:        try {
+        1:  166:            switch (op) {
+        1:  166-block  0
+branch  0 taken 0
+branch  1 taken 0
+branch  2 taken 0
+branch  3 taken 0
+branch  4 taken 0
+branch  5 taken 0
+branch  6 taken 0
+branch  7 taken 1
+branch  8 taken 0
+    #####:  167:                case 1:
+    #####:  168:                    adaugare_UI();
+    %%%%%:  168-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  169:                    break;
+    %%%%%:  169-block  0
+    #####:  170:                case 2:
+    #####:  171:                    stergere_UI();
+    %%%%%:  171-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  172:                    break;
+    %%%%%:  172-block  0
+    #####:  173:                case 3:
+    #####:  174:                    modificare_UI();
+    %%%%%:  174-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:  175:                    break;
+    %%%%%:  175-block  0
+    #####:  176:                case 4:
+    #####:  177:                    cautare_UI(serv.get_all());
+    %%%%%:  177-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  177-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  178:                    break;
+    %%%%%:  178-block  0
+    #####:  179:                case 5:
+    #####:  180:                    filtrare_UI(serv.get_all());
+    %%%%%:  180-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  180-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  181:                    break;
+    %%%%%:  181-block  0
+    #####:  182:                case 6:
+    #####:  183:                    sortare_UI(serv.get_all());
+    %%%%%:  183-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  183-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  184:                    break;
+    %%%%%:  184-block  0
+    #####:  185:                case 7:
+    #####:  186:                    afisare_UI(serv.get_all());
+    %%%%%:  186-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:  186-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    #####:  187:                    break;
+    %%%%%:  187-block  0
+        1:  188:                case 8:
+        1:  189:                    cout<<"Iesire...";
+        1:  189-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0 (throw)
+        1:  190:                    return;
+        1:  190-block  0
+        1:  190-block  1
+    #####:  191:                default:
+    #####:  192:                    cout<<"Nu ati introdus o optiune valida\n";
+    %%%%%:  192-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  193:            }
+    #####:  194:            cout<<'\n';
+    %%%%%:  194-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+        -:  195:        }
+    =====:  196:        catch (std::exception& exceptie) {
+    $$$$$:  196-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    $$$$$:  196-block  1
+call    2 never executed
+    =====:  197:            cout<<&exceptie<<'\n';
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    $$$$$:  197-block  0
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    =====:  198:        }
+    $$$$$:  198-block  0
+call    0 never executed
+    $$$$$:  198-block  1
+call    1 never executed
+    #####:  199:    }
+    %%%%%:  199-block  0
+        -:  200:}

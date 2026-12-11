@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/MultimeApp.dir/App.cpp.o CMakeFiles/MultimeApp.dir/Multime.cpp.o CMakeFiles/MultimeApp.dir/IteratorMultime.cpp.o CMakeFiles/MultimeApp.dir/TestExtins.cpp.o CMakeFiles/MultimeApp.dir/TestScurt.cpp.o -o MultimeApp 

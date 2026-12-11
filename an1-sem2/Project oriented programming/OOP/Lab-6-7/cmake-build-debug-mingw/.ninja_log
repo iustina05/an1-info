@@ -1,0 +1,20 @@
+# ninja log v6
+3514	3743	7696110930529822	CMakeFiles/Lab_6_7.dir/test_contract.cpp.obj	f3c5e1bd6d68f148
+4505	9546	7702323069462417	CMakeFiles/Lab_6_7.dir/contract.cpp.obj	622cf5dc53bb5022
+4499	8326	7702323069392371	CMakeFiles/Lab_6_7.dir/Tests.cpp.obj	5e0959cdfc1c7b0d
+3472	5051	7696110930108061	CMakeFiles/Lab_6_7.dir/Disciplina.cpp.obj	27abda454602c3fa
+8799	10356	7702349744031018	Lab_6_7.exe	7c2d3edf144414f3
+2492	5664	7702349680966120	CMakeFiles/Lab_6_7.dir/Service.cpp.obj	c42df97344870705
+4481	13216	7702323069212375	CMakeFiles/Lab_6_7.dir/main.cpp.obj	2148ff15db7c192a
+4492	7973	7702323069332386	CMakeFiles/Lab_6_7.dir/UI.cpp.obj	2b655f3f26af24cd
+2497	8799	7702349681016131	CMakeFiles/Lab_6_7.dir/MainWindow.cpp.obj	d6f57b5e204c6327
+3492	6090	7696110930315201	CMakeFiles/Lab_6_7.dir/Repository.cpp.obj	859169994c1a086e
+4518	13111	7702323069592430	CMakeFiles/Lab_6_7.dir/SecondWindow.cpp.obj	fecdee9a9a869431
+15	2486	7702349679422117	Lab_6_7_autogen/timestamp	a8bf4089b9dca84e
+15	2486	7702349679422117	Lab_6_7_autogen/mocs_compilation.cpp	a8bf4089b9dca84e
+15	2486	7702349679422117	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/Lab_6_7_autogen/timestamp	a8bf4089b9dca84e
+15	2486	7702349679422117	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-mingw/Lab_6_7_autogen/mocs_compilation.cpp	a8bf4089b9dca84e
+2487	8116	7702349680906091	CMakeFiles/Lab_6_7.dir/Lab_6_7_autogen/mocs_compilation.cpp.obj	76a36c39f933394d
+266	6934	7702324654860189	CMakeFiles/Lab_6_7.dir/ContractReadOnlyGUI.cpp.obj	23d0de57d9e2eb15
+2503	7881	7702349681076140	CMakeFiles/Lab_6_7.dir/ContractCRUDGUI.cpp.obj	62256f8e44c4d28a
+7973	14090	7702323104142168	CMakeFiles/Lab_6_7.dir/ContractTableModel.cpp.obj	43cbfcdac371fe13

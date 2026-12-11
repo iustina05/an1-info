@@ -1,0 +1,71 @@
+﻿  main.cpp
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(58,30): warning C4458: declaration of 'e' hides class member
+  (compiling source file 'main.cpp')
+      C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(11,12):
+      see declaration of 'MyVector<Pet>::e'
+      C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(58,30):
+      the template instantiation context (the oldest one first) is
+          C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(91,2):
+          see reference to function template instantiation 'void testAll<MyVector<Pet>>(void)' being compiled
+          C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(86,2):
+          see reference to function template instantiation 'void testCreateCopyAssign<MyVector<Pet>>(void)' being compiled
+          C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(42,11):
+          see reference to class template instantiation 'MyVector<Pet>' being compiled
+          C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(58,10):
+          while compiling class template member function 'void MyVector<Pet>::adaugaSfarsit(TElem)'
+          with
+          [
+              TElem=Pet
+          ]
+              C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(32,18):
+              see the first reference to 'MyVector<Pet>::adaugaSfarsit' in 'addPets'
+              C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(43,2):
+              see the first reference to 'addPets' in 'testCreateCopyAssign'
+              C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\main.cpp(86,2):
+              see the first reference to 'testCreateCopyAssign' in 'testAll'
+  
+  VectorDinamicCPP.vcxproj -> C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\x64\Debug\VectorDinamicCPP.exe
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(105): warning C26432: If you define or delete any default operation in the type 'class MyVector<class Pet>', define or delete them all (c.21).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(47): warning C26440: Function 'MyVector<Pet>::dim' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(42): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(34): warning C26440: Function 'MyVector<Pet>::get' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(35): warning C26481: Don't use pointer arithmetic. Use span instead (bounds.1).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(29): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(24): warning C26455: Default constructor should not throw. Declare it 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(27): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(99): warning C26481: Don't use pointer arithmetic. Use span instead (bounds.1).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(92): warning C26440: Function 'MyVector<Pet>::begin' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(60): warning C26451: Arithmetic overflow: Using operator '*' on a 4 byte value and then casting the result to a 8 byte value. Cast the value to the wider type before calling operator '*' to avoid overflow (io.2).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(60): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\MyVector1.h(60): warning C26400: Do not assign the result of an allocation or a function call with an owner<T> return value to a raw pointer, use owner<T> instead (i.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(8): warning C26455: Default constructor should not throw. Declare it 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(8): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(17): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(37): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(60): warning C26439: This kind of function should not throw. Declare it 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(81): warning C26439: This kind of function should not throw. Declare it 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(104): warning C26440: Function 'VectDinNewDelete::get' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(105): warning C26481: Don't use pointer arithmetic. Use span instead (bounds.1).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(121): warning C26409: Avoid calling new and delete explicitly, use std::make_unique<T> instead (r.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(121): warning C26400: Do not assign the result of an allocation or a function call with an owner<T> return value to a raw pointer, use owner<T> instead (i.11).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(130): warning C26440: Function 'VectDinNewDelete::begin' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(135): warning C26440: Function 'VectDinNewDelete::end' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(148): warning C26481: Don't use pointer arithmetic. Use span instead (bounds.1).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(153): warning C26440: Function 'IteratorVector::operator*' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinNewDelete.cpp(156): warning C26440: Function 'IteratorVector::operator++' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(8): warning C26455: Default constructor should not throw. Declare it 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(13): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(13): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(23): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(23): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(32): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(36): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(35): warning C26440: Function 'VectDinSmartPointer::get' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(40): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(54): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(54): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(61): warning C26440: Function 'VectDinSmartPointer::begin' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(66): warning C26440: Function 'VectDinSmartPointer::end' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(79): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(84): warning C26440: Function 'IteratorVectorSP::operator*' can be declared 'noexcept' (f.6).
+C:\Users\ASUS\Downloads\VectorDinamicCPP\VectorDinamicCPP\VectorDinamicCPP\VectDinSmartPointer.cpp(87): warning C26440: Function 'IteratorVectorSP::operator++' can be declared 'noexcept' (f.6).

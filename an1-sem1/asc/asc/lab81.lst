@@ -1,0 +1,56 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit,scanf, printf               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                  import scanf msvcrt.dll
+    10                                  import printf msvcrt.dll   ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+    11                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    12                                  
+    13                                  ; our data is declared here (the variables needed by our program)
+    14                                  segment data use32 class=data
+    15                                      ; ...
+    16 00000000 00000000                    n dd 0
+    17 00000004 256400                     f db '%d', 0           
+    18 00000007 256400                     fp db '%d', 0  
+    19 0000000A 00000000                   max dd 0
+    20                                  ;Se citesc de la tastatura numere (in baza 10) pana cand se introduce cifra 0. Determinaţi şi afişaţi cel mai mare număr dintre cele citite.
+    21                                       
+    22                                  ; our code starts here
+    23                                  segment code use32 class=code
+    24                                      start:
+    25                                          ; ...
+    26                                      looop:
+    27 00000000 68[00000000]                push dword n                  ; Salvăm valoarea actuală a lui n pe stivă
+    28 00000005 68[04000000]                push dword f                  ; Formatul pentru citire "%d"
+    29 0000000A FF15[00000000]              call [scanf]                  ; Apelăm scanf pentru a citi numărul
+    30 00000010 83C408                      add esp, 8                    ; Eliberăm spațiul de pe stivă
+    31                                      
+    32                                      
+    33 00000013 833D[00000000]00            cmp dword [n], 0                    
+    34 0000001A 7416                        je done
+    35                                      
+    36                                      ;comparam numarul citit cu val max
+    37 0000001C 8B1D[00000000]              mov ebx, [n]                   ; Copiem numărul citit în ebx
+    38 00000022 3B1D[0A000000]              cmp ebx, [max]                 ; Compară cu valoarea maximă
+    39 00000028 7E06                        jle no_update_max              ; Dacă nu este mai mare, sărim peste actualizare
+    40                                  
+    41 0000002A 891D[0A000000]              mov [max], ebx                 ; Actualizăm valoarea maximă
+    42                                      
+    43                                      no_update_max:
+    44                                      ; Continuă citirea
+    45 00000030 EBCE                        jmp looop
+    46                                  
+    47                                      done:
+    48                                      ; Afișează rezultatul (valoarea maximă)
+    49 00000032 FF35[0A000000]              push dword [max]                ; Stocăm valoarea maximă pe stivă
+    50 00000038 68[07000000]                push dword fp                   ; Formatul pentru afișare
+    51 0000003D FF15[00000000]              call [printf]                   ; Apelăm printf pentru a afisa rezultatul
+    52 00000043 83C408                      add esp, 8                      ; Eliberăm spațiul de pe stivă
+    53                                  
+    54                                          ; exit(0)
+    55 00000046 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    56 00000048 FF15[00000000]                  call    [exit]       ; call exit to terminate the program

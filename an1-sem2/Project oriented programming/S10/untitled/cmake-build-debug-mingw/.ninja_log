@@ -1,0 +1,24 @@
+# ninja log v6
+12	2906	7690963793141105	untitled_autogen/timestamp	862b4315df7eb711
+2929	4310	7690963794041102	CMakeFiles/untitled.dir/Repository.cpp.obj	1e995b67cf0aa23b
+2911	6033	7690963793861595	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	57551bb1a52b13f9
+12	2906	7690963793141105	untitled_autogen/mocs_compilation.cpp	862b4315df7eb711
+12	2906	7690963793141105	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-debug-mingw/untitled_autogen/timestamp	862b4315df7eb711
+12	2906	7690963793141105	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-debug-mingw/untitled_autogen/mocs_compilation.cpp	862b4315df7eb711
+2939	3696	7690963794151110	CMakeFiles/untitled.dir/Biblioteca.cpp.obj	86717c982adf89af
+2934	4713	7690963794091089	CMakeFiles/untitled.dir/Controller.cpp.obj	75275fc3f6f0164a
+2915	6156	7690963793901118	CMakeFiles/untitled.dir/main.cpp.obj	8ecafb667acd10b6
+2924	6456	7690963794001120	CMakeFiles/untitled.dir/MainWindow.cpp.obj	960a3282a45771a1
+2919	7193	7690963793941106	CMakeFiles/untitled.dir/Console.cpp.obj	400f8385c188f51b
+15	2873	7690969332760738	untitled_autogen/timestamp	862b4315df7eb711
+15	2873	7690969332760738	untitled_autogen/mocs_compilation.cpp	862b4315df7eb711
+15	2873	7690969332760738	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-debug-mingw/untitled_autogen/timestamp	862b4315df7eb711
+15	2873	7690969332760738	C:/Users/Admin/Desktop/an1-sem2/Project oriented programming/S10/untitled/cmake-build-debug-mingw/untitled_autogen/mocs_compilation.cpp	862b4315df7eb711
+2921	3508	7690969333820754	CMakeFiles/untitled.dir/Biblioteca.cpp.obj	b1512602c47b6f2f
+2900	3982	7690969333620774	CMakeFiles/untitled.dir/Repository.cpp.obj	f6429254f725d293
+2912	4417	7690969333730767	CMakeFiles/untitled.dir/Controller.cpp.obj	9b3b9df383bf6ecb
+2875	5639	7690969333360723	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	fe2c876d2b0da4b2
+2879	5708	7690969333400714	CMakeFiles/untitled.dir/main.cpp.obj	771c0538fe5de91
+2891	5953	7690969333521345	CMakeFiles/untitled.dir/MainWindow.cpp.obj	cc9e726d5eb2360a
+2883	6605	7690969333440705	CMakeFiles/untitled.dir/Console.cpp.obj	f3018eb09d196c74
+6605	7242	7690969370657762	untitled.exe	c7e15c54deb6fed6

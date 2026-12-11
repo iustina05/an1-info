@@ -1,0 +1,7 @@
+# ninja log v6
+15	150	7646300574428730	CMakeFiles/Project_oriented_programming.dir/stock.c.obj	cdaa48488415360f
+28	175	7646302273352652	CMakeFiles/Project_oriented_programming.dir/tests.c.obj	262a178d95a7e805
+26	164	7646300574532753	CMakeFiles/Project_oriented_programming.dir/utils.c.obj	51f2e5438643d8a4
+23	126	7646302273303381	CMakeFiles/Project_oriented_programming.dir/product.c.obj	675ef768d1b806e0
+175	377	7646302274832212	Project_oriented_programming.exe	25254861b6324dca
+17	137	7646302273238233	CMakeFiles/Project_oriented_programming.dir/main.c.obj	287c695687d5f9bd

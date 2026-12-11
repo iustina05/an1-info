@@ -1,0 +1,262 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/Repository.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Repository.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/S07/S07/Lab_06/cmake-build-debug/CMakeFiles/Lab_06.dir/mnt/c/Users/Admin/Desktop/an1-sem2/Project_oriented_programming/S07/S07/Lab_06/Repository.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Repository.h"
+        -:    2:
+function _ZN4Repo8adaugareERK5Carte called 0 returned 0% blocks executed 0%
+    #####:    3:void Repo::adaugare(const Carte& carte) {
+    #####:    4:    if (exista(carte)) {
+    %%%%%:    4-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed
+    #####:    5:        throw std::invalid_argument("Exista deja aceasta carte\n");
+    %%%%%:    5-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:    5-block  1
+call    4 never executed
+    $$$$$:    5-block  2
+call    5 never executed
+        -:    6:    }
+    #####:    7:    carti.adaugaSfarsit(carte);
+    %%%%%:    7-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:    7-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:    7-block  2
+call    6 never executed
+    $$$$$:    7-block  3
+call    7 never executed
+    #####:    8:}
+        -:    9:
+function _ZN4Repo8stergereERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 0 returned 0% blocks executed 0%
+    #####:   10:void Repo::stergere(const string& titlu, const string& autor) {
+    #####:   11:    int poz=cautare_poz(titlu,autor);
+    %%%%%:   11-block  0
+call    0 never executed
+    #####:   12:    if (poz==-1) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   13:        throw std::invalid_argument("Nu exista carte cu titlul si autorul dat");
+    %%%%%:   13-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   13-block  1
+call    4 never executed
+    $$$$$:   13-block  2
+call    5 never executed
+        -:   14:    }
+    #####:   15:    carti.sterge(poz);
+    %%%%%:   15-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   15-block  1
+call    3 never executed
+    #####:   16:}
+        -:   17:
+function _ZN4Repo10modificareERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_RKi called 0 returned 0% blocks executed 0%
+    #####:   18:void Repo::modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap) {
+    #####:   19:    int poz=cautare_poz(titlu, autor);
+    %%%%%:   19-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   20:    if (poz==-1) {
+    %%%%%:   20-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   21:        throw std::invalid_argument("Nu exista aceasta carte");
+    %%%%%:   21-block  0
+call    0 never executed
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   21-block  1
+call    4 never executed
+    $$$$$:   21-block  2
+call    5 never executed
+        -:   22:    }
+    #####:   23:    Carte c=carti.element(poz);
+    %%%%%:   23-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   24:    c.set_gen(gen);
+    %%%%%:   24-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   25:    c.set_an_ap(an_ap);
+    %%%%%:   25-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    #####:   26:    carti.modifica(poz,c);
+    %%%%%:   26-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   26-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   26-block  2
+call    6 never executed
+call    7 never executed
+    $$$$$:   26-block  3
+call    8 never executed
+    $$$$$:   26-block  4
+    $$$$$:   26-block  5
+    #####:   27:}
+call    0 never executed
+    $$$$$:   27-block  0
+call    1 never executed
+        -:   28:
+function _ZN4Repo6existaERK5Carte called 0 returned 0% blocks executed 0%
+    #####:   29:bool Repo::exista(const Carte& carte) {
+    #####:   30:    int poz=cautare_poz(carte.get_titlu(),carte.get_autor());
+    %%%%%:   30-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   30-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   30-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed (throw)
+    %%%%%:   30-block  3
+call    9 never executed
+call   10 never executed
+    $$$$$:   30-block  4
+call   11 never executed
+    $$$$$:   30-block  5
+    $$$$$:   30-block  6
+call   12 never executed
+    #####:   31:    if (poz==-1) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   32:        return false;
+    %%%%%:   32-block  0
+        -:   33:    }
+    #####:   34:    return true;
+    %%%%%:   34-block  0
+        -:   35:}
+        -:   36:
+        -:   37:/*const Carte& Repo::cautare(const string& titlu, const string& autor) {
+        -:   38:    for (int i=0;i<carti.dim();i++) {
+        -:   39:        if (carti.element(i).get_titlu()==titlu && carti.element(i).get_autor()==autor) {
+        -:   40:            return carti.element(i);
+        -:   41:        }
+        -:   42:    }
+        -:   43:    throw std::invalid_argument("Nu exista aceasta carte");
+        -:   44:}*/
+        -:   45:
+function _ZNK4Repo11cautare_pozERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_ called 0 returned 0% blocks executed 0%
+    #####:   46:int Repo::cautare_poz(const string& titlu, const string& autor)const {
+    #####:   47:    for (int i=0;i<carti.dim();i++) {
+    %%%%%:   47-block  0
+    %%%%%:   47-block  1
+    %%%%%:   47-block  2
+call    0 never executed
+branch  1 never executed
+branch  2 never executed (fallthrough)
+    #####:   48:        if (carti.element(i).get_titlu()==titlu && carti.element(i).get_autor()==autor) {
+    %%%%%:   48-block  0
+call    0 never executed
+branch  1 never executed (fallthrough)
+branch  2 never executed (throw)
+    %%%%%:   48-block  1
+call    3 never executed
+branch  4 never executed (fallthrough)
+branch  5 never executed (throw)
+    %%%%%:   48-block  2
+call    6 never executed
+branch  7 never executed (fallthrough)
+branch  8 never executed
+    %%%%%:   48-block  3
+call    9 never executed
+branch 10 never executed (fallthrough)
+branch 11 never executed (throw)
+    %%%%%:   48-block  4
+call   12 never executed
+branch 13 never executed (fallthrough)
+branch 14 never executed (throw)
+    %%%%%:   48-block  5
+call   15 never executed
+branch 16 never executed (fallthrough)
+branch 17 never executed
+    %%%%%:   48-block  6
+    %%%%%:   48-block  7
+    %%%%%:   48-block  8
+branch 18 never executed (fallthrough)
+branch 19 never executed
+    %%%%%:   48-block  9
+call   20 never executed
+    %%%%%:   48-block 10
+branch 21 never executed (fallthrough)
+branch 22 never executed
+    %%%%%:   48-block 11
+call   23 never executed
+    %%%%%:   48-block 12
+branch 24 never executed (fallthrough)
+branch 25 never executed
+    %%%%%:   48-block 13
+call   26 never executed
+    %%%%%:   48-block 14
+branch 27 never executed (fallthrough)
+branch 28 never executed
+    %%%%%:   48-block 15
+call   29 never executed
+    %%%%%:   48-block 16
+branch 30 never executed (fallthrough)
+branch 31 never executed
+    $$$$$:   48-block 17
+branch 32 never executed (fallthrough)
+branch 33 never executed
+    $$$$$:   48-block 18
+call   34 never executed
+    $$$$$:   48-block 19
+    $$$$$:   48-block 20
+branch 35 never executed (fallthrough)
+branch 36 never executed
+    $$$$$:   48-block 21
+call   37 never executed
+    $$$$$:   48-block 22
+    $$$$$:   48-block 23
+branch 38 never executed (fallthrough)
+branch 39 never executed
+    $$$$$:   48-block 24
+call   40 never executed
+    $$$$$:   48-block 25
+    $$$$$:   48-block 26
+branch 41 never executed (fallthrough)
+branch 42 never executed
+    $$$$$:   48-block 27
+call   43 never executed
+    #####:   49:            return i;
+    %%%%%:   49-block  0
+        -:   50:        }
+        -:   51:    }
+    #####:   52:    return -1;
+    %%%%%:   52-block  0
+        -:   53:}
+        -:   54:
+function _ZNK4Repo7get_allEv called 0 returned 0% blocks executed 0%
+    #####:   55:const VectorDinamic<Carte>& Repo::get_all()const noexcept {
+    #####:   56:    return carti;
+    %%%%%:   56-block  0
+        -:   57:}

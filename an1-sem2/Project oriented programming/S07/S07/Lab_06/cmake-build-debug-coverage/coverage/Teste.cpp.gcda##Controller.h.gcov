@@ -1,0 +1,116 @@
+        -:    0:Source:/mnt/c/Users/ASUS/Downloads/Lab_06/Controller.h
+        -:    0:Graph:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcno
+        -:    0:Data:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef CONTROLLER_H
+        -:    2:#define CONTROLLER_H
+        -:    3:
+        -:    4:#include "Biblioteca.h"
+        -:    5:#include "Repository.h"
+        -:    6:#include<string>
+        -:    7:#include<vector>
+        -:    8:
+        -:    9:using std::vector;
+        -:   10:
+        -:   11:class Service {
+        -:   12:private:
+        -:   13:    Repo& repo;
+        -:   14:
+        -:   15:public:
+function _ZN7ServiceC2ER4Repo called 0 returned 0% blocks executed 0%
+    #####:   16:    Service(Repo& repository)noexcept:repo{repository}{}
+        -:   17:    Service(const Service& c)=delete;
+        -:   18:    void adaugare(const string& titlu, const string& autor, const string& gen, const int& an_ap)const;
+        -:   19:    /*
+        -:   20:    Adauga o carte la lista cartilor
+        -:   21:    param titlu: titlul cartii de tip string
+        -:   22:    param autor: autorul cartii de tip string
+        -:   23:    param gen: genul cartii de tip string
+        -:   24:    param an_ap: anul aparitiei cartii de tip int
+        -:   25:    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor
+        -:   26:    */
+        -:   27:
+        -:   28:    void stergere(const string& titlu, const string& autor)const;
+        -:   29:    /*
+        -:   30:    Sterge o carte din lista cartilor
+        -:   31:    param titlu: titlul cartii de tip string
+        -:   32:    param autor: autorul cartii de tip string
+        -:   33:    return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor
+        -:   34:    */
+        -:   35:
+        -:   36:    void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   37:    /*
+        -:   38:    Modifica o carte din lista cartilor
+        -:   39:    param titlu: titlul cartii de tip string
+        -:   40:    param autor: autorul cartii de tip string
+        -:   41:    param gen: noul gen al cartii de tip string
+        -:   42:    param an_ap: noul an al aparitiei cartii de tip int
+        -:   43:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+        -:   44:    */
+        -:   45:
+        -:   46:    int cautare(const string& titlu, const string& autor)const;
+        -:   47:    /*
+        -:   48:    Cauta o carte in lista cartilor
+        -:   49:    param titlu: titlul cartii de tip string
+        -:   50:    param autor: autorul cartii de tip string
+        -:   51:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+        -:   52:    */
+        -:   53:
+        -:   54:    const VectorDinamic<Carte>& get_all()const;
+        -:   55:    /*
+        -:   56:    Returneaza lista cartilor
+        -:   57:    return: lista cartilor
+        -:   58:    */
+        -:   59:
+        -:   60:    void filtrare_titlu(const VectorDinamic<Carte>& carti, const string& titlu, int rez[], int &k);
+        -:   61:    /*
+        -:   62:    Filtreaza lista cartilor dupa titlu
+        -:   63:    param titlu: titlul dupa care sa fie filtrata lista, de tip string
+        -:   64:    param rez: vectorul indicilor elementelor listei cartilor dupa filtrare, de tip int
+        -:   65:    param k: numarul elementelor vectorului rez, de tip int
+        -:   66:    return: none
+        -:   67:    */
+        -:   68:
+        -:   69:    void filtrare_an_ap(const VectorDinamic<Carte>& carti, const int& an_ap, int rez[], int &k);
+        -:   70:    /*
+        -:   71:    Filtreaza lista cartilor dupa anul aparitiei
+        -:   72:    param an_ap: anul aparitiei dupa care sa fie filtrata lista, de tip int
+        -:   73:    param rez: vectorul indicilor elementelor listei cartilor dupa filtrare, de tip int
+        -:   74:    param k: numarul elementelor vectorului rez, de tip int
+        -:   75:    return: none
+        -:   76:    */
+        -:   77:
+        -:   78:    void sortare(const VectorDinamic<Carte>& carti, int rez[], const string& prop);
+        -:   79:    /*
+        -:   80:    Sorteaza lista cartilor dupa tiitlu/autor/an aparitie si gen
+        -:   81:    precond: prop poate fi doar "titlu", "autor" sau "an aparitie si gen"
+        -:   82:    param prop: proprietatea dupa care sa fie sortata lista cartilor, de tip string
+        -:   83:    param rez: vectorul indicilor elementelor listei cartilor dupa sortare, de tip int
+        -:   84:    return: none
+        -:   85:
+        -:   86:    */
+        -:   87:    ~Service()=default;
+        -:   88:};
+        -:   89:
+        -:   90:bool cmp_titlu(const Carte& c1, const Carte &c2);
+        -:   91:/*
+        -:   92:Compara doua carti dupa titlu
+        -:   93:param c1: de tip Carte
+        -:   94:param c2: de tip Carte
+        -:   95:*/
+        -:   96:
+        -:   97:bool cmp_autor(const Carte& c1, const Carte &c2);
+        -:   98:/*
+        -:   99:Compara doua carti dupa autor
+        -:  100:param c1: de tip Carte
+        -:  101:param c2: de tip Carte
+        -:  102:*/
+        -:  103:
+        -:  104:bool cmp_an_gen(const Carte& c1, const Carte& c2);
+        -:  105:/*
+        -:  106:Compara doua carti dupa anul aparitiei si gen
+        -:  107:param c1: de tip Carte
+        -:  108:param c2: de tip Carte
+        -:  109:*/
+        -:  110:
+        -:  111:#endif //CONTROLLER_H

@@ -1,0 +1,465 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/Repository.cpp
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Repository.cpp.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/OOP/Lab-6-7/cmake-build-debug-coverage/CMakeFiles/Lab_6_7.dir/Repository.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#include "Repository.h"
+        -:    2:#include <fstream>
+        -:    3:#include <sstream>
+        -:    4:#include <stdexcept>
+        -:    5:#include <algorithm>
+        -:    6:#include <utility>
+        -:    7:
+        -:    8:#include "Exception.h"
+        -:    9:
+function _ZN20DisciplinaRepositoryC2ENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 3 returned 100% blocks executed 67%
+        3:   10:DisciplinaRepository::DisciplinaRepository(std::string  fileName) : fileName{std::move(fileName)} {
+        3:   10-block  0
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+        3:   11:    loadFromFile();
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   12:}
+        3:   12-block  0
+    $$$$$:   12-block  1
+call    0 never executed
+    $$$$$:   12-block  2
+call    1 never executed
+function _ZN20DisciplinaRepository12loadFromFileEv called 3 returned 100% blocks executed 73%
+        3:   13:void DisciplinaRepository::loadFromFile() {
+        3:   14:    discipline.clear();
+        3:   14-block  0
+call    0 returned 3
+        3:   15:    std::ifstream in(fileName);
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   16:    if (!in.is_open()) return;
+        3:   16-block  0
+call    0 returned 3
+branch  1 taken 1 (fallthrough)
+branch  2 taken 2
+        1:   16-block  1
+        -:   17:
+        2:   18:    std::string line;
+        2:   18-block  0
+call    0 returned 2
+        5:   19:    while (std::getline(in, line)) {
+        5:   19-block  0
+call    0 returned 5
+branch  1 taken 5 (fallthrough)
+branch  2 taken 0 (throw)
+        5:   19-block  1
+call    3 returned 5
+branch  4 taken 5 (fallthrough)
+branch  5 taken 0 (throw)
+        5:   19-block  2
+branch  6 taken 3
+branch  7 taken 2 (fallthrough)
+        3:   20:        std::istringstream iss(line);
+        3:   20-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   21:        std::string den, tip, cadru;
+        3:   21-block  0
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+        -:   22:        int ore;
+        -:   23:
+        3:   24:        std::getline(iss, den, ',');
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   25:        iss >> ore;
+        3:   25-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   26:        iss.ignore(1); // sărim peste ','
+        3:   26-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   27:        std::getline(iss, tip, ',');
+        3:   27-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   28:        std::getline(iss, cadru);
+        3:   28-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        -:   29:
+        -:   30:        // Check for duplicates before adding
+       3*:   31:        if (std::any_of(discipline.begin(), discipline.end(),
+        3:   31-block  0
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+branch  3 taken 3 (fallthrough)
+branch  4 taken 0 (throw)
+        3:   31-block  1
+branch  5 taken 0 (fallthrough)
+branch  6 taken 3
+function _ZZN20DisciplinaRepository12loadFromFileEvENKUlRK10DisciplinaE_clES2_ called 1 returned 100% blocks executed 100%
+        1:   32:                        [&den](const Disciplina& d) { return d.getDenumire() == den; })) {
+        1:   32-block  0
+call    0 returned 1
+call    1 returned 1
+    #####:   33:            continue; // Skip duplicate entries
+    %%%%%:   33-block  0
+        -:   34:                        }
+        -:   35:
+        3:   36:        discipline.emplace_back(den, ore, tip, cadru);
+        3:   36-block  0
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   37:    }
+        3:   37-block  0
+        3:   37-block  1
+call    0 returned 3
+branch  1 taken 3 (fallthrough)
+branch  2 taken 0
+        3:   37-block  2
+        3:   37-block  3
+call    3 returned 3
+branch  4 taken 3 (fallthrough)
+branch  5 taken 0
+        3:   37-block  4
+        3:   37-block  5
+call    6 returned 3
+branch  7 taken 3 (fallthrough)
+branch  8 taken 0
+        3:   37-block  6
+        3:   37-block  7
+call    9 returned 3
+branch 10 taken 3 (fallthrough)
+branch 11 taken 0
+    $$$$$:   37-block  8
+call   12 never executed
+    $$$$$:   37-block  9
+call   13 never executed
+    $$$$$:   37-block 10
+call   14 never executed
+    $$$$$:   37-block 11
+call   15 never executed
+        2:   38:    in.close();
+        2:   38-block  0
+call    0 returned 2
+branch  1 taken 2 (fallthrough)
+branch  2 taken 0 (throw)
+        3:   39:}
+        2:   39-block  0
+call    0 returned 2
+        3:   39-block  1
+call    1 returned 3
+branch  2 taken 2 (fallthrough)
+branch  3 taken 1
+    $$$$$:   39-block  2
+call    4 never executed
+    $$$$$:   39-block  3
+call    5 never executed
+        -:   40:
+function _ZN20DisciplinaRepository10saveToFileEv called 15 returned 100% blocks executed 88%
+       15:   41:void DisciplinaRepository::saveToFile()
+        -:   42:{
+       15:   43:    std::ofstream out(fileName);
+       15:   43-block  0
+call    0 returned 15
+branch  1 taken 15 (fallthrough)
+branch  2 taken 0 (throw)
+       33:   44:    for (const auto& d : discipline) {
+       15:   44-block  0
+call    0 returned 15
+call    1 returned 15
+       18:   44-block  1
+call    2 returned 18
+       18:   44-block  2
+call    3 returned 18
+       33:   44-block  3
+call    4 returned 33
+branch  5 taken 18
+branch  6 taken 15 (fallthrough)
+       18:   45:        out << d.getDenumire() << "," << d.getOrePeSaptamana() << ","
+call    0 returned 18
+call    1 returned 18
+branch  2 taken 18 (fallthrough)
+branch  3 taken 0 (throw)
+       18:   45-block  0
+call    4 returned 18
+branch  5 taken 18 (fallthrough)
+branch  6 taken 0 (throw)
+       18:   46:            << d.getTip() << "," << d.getCadruDidactic() << "\n";
+       18:   46-block  0
+call    0 returned 18
+call    1 returned 18
+branch  2 taken 18 (fallthrough)
+branch  3 taken 0 (throw)
+       18:   46-block  1
+call    4 returned 18
+branch  5 taken 18 (fallthrough)
+branch  6 taken 0 (throw)
+       18:   46-block  2
+call    7 returned 18
+call    8 returned 18
+branch  9 taken 18 (fallthrough)
+branch 10 taken 0 (throw)
+       18:   46-block  3
+call   11 returned 18
+branch 12 taken 18 (fallthrough)
+branch 13 taken 0 (throw)
+       18:   46-block  4
+call   14 returned 18
+call   15 returned 18
+branch 16 taken 18 (fallthrough)
+branch 17 taken 0 (throw)
+       18:   46-block  5
+call   18 returned 18
+branch 19 taken 18 (fallthrough)
+branch 20 taken 0 (throw)
+        -:   47:    }
+       15:   48:    out.close();
+       15:   48-block  0
+call    0 returned 15
+branch  1 taken 15 (fallthrough)
+branch  2 taken 0 (throw)
+       15:   49:}
+       15:   49-block  0
+call    0 returned 15
+    $$$$$:   49-block  1
+call    1 never executed
+        -:   50:
+function _ZN20DisciplinaRepository6adaugaERK10Disciplina called 6 returned 100% blocks executed 47%
+        6:   51:void DisciplinaRepository::adauga(const Disciplina& disc) {
+        9:   52:    for (const auto& d : discipline) {
+        6:   52-block  0
+call    0 returned 6
+call    1 returned 6
+        3:   52-block  1
+call    2 returned 3
+        3:   52-block  2
+call    3 returned 3
+        9:   52-block  3
+call    4 returned 9
+branch  5 taken 3
+branch  6 taken 6 (fallthrough)
+        3:   53:        if (d.getDenumire() == disc.getDenumire()) {
+call    0 returned 3
+call    1 returned 3
+call    2 returned 3
+branch  3 taken 0 (fallthrough)
+branch  4 taken 3
+    #####:   54:            throw RepoException("Disciplina cu această denumire există deja!");
+    %%%%%:   54-block  0
+call    0 never executed
+    %%%%%:   54-block  1
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   54-block  2
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    %%%%%:   54-block  3
+call    7 never executed
+    %%%%%:   54-block  4
+call    8 never executed
+    $$$$$:   54-block  5
+call    9 never executed
+    $$$$$:   54-block  6
+    $$$$$:   54-block  7
+    $$$$$:   54-block  8
+call   10 never executed
+        -:   55:        }
+        -:   56:    }
+        6:   57:    discipline.push_back(disc);
+        6:   57-block  0
+call    0 returned 6
+        6:   58:    saveToFile();
+call    0 returned 6
+        6:   59:}
+        -:   60:
+function _ZN20DisciplinaRepository6stergeERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 6 returned 83% blocks executed 68%
+        6:   61:void DisciplinaRepository::sterge(const std::string& denumire) {
+        6:   62:    auto it = std::find_if(discipline.begin(), discipline.end(),
+        6:   62-block  0
+call    0 returned 6
+call    1 returned 6
+call    2 returned 6
+branch  3 taken 6 (fallthrough)
+branch  4 taken 0 (throw)
+function _ZZN20DisciplinaRepository6stergeERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRK10DisciplinaE_clESA_ called 8 returned 100% blocks executed 100%
+        8:   63:        [&denumire](const Disciplina& d) {
+        8:   64:            return d.getDenumire() == denumire;
+        8:   64-block  0
+call    0 returned 8
+call    1 returned 8
+        -:   65:        });
+        -:   66:
+        6:   67:    if (it == discipline.end()) {
+        6:   67-block  0
+call    0 returned 6
+call    1 returned 6
+branch  2 taken 1 (fallthrough)
+branch  3 taken 5
+        3:   68:        throw RepoException("Disciplina nu există!");
+        1:   68-block  0
+call    0 returned 1
+        1:   68-block  1
+call    1 returned 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 0 (throw)
+        1:   68-block  2
+call    4 returned 1
+branch  5 taken 1 (fallthrough)
+branch  6 taken 0 (throw)
+        1:   68-block  3
+call    7 returned 1
+        1:   68-block  4
+call    8 returned 1
+    $$$$$:   68-block  5
+call    9 never executed
+    $$$$$:   68-block  6
+    $$$$$:   68-block  7
+    $$$$$:   68-block  8
+call   10 never executed
+        -:   69:    }
+        -:   70:
+        5:   71:    discipline.erase(it);
+        5:   71-block  0
+call    0 returned 5
+call    1 returned 5
+branch  2 taken 5 (fallthrough)
+branch  3 taken 0 (throw)
+    $$$$$:   71-block  1
+        5:   72:    saveToFile();
+        5:   72-block  0
+call    0 returned 5
+branch  1 taken 5 (fallthrough)
+branch  2 taken 0 (throw)
+        5:   73:}
+        5:   73-block  0
+        -:   74:
+function _ZN20DisciplinaRepository8modificaERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERK10Disciplina called 4 returned 100% blocks executed 41%
+        4:   75:void DisciplinaRepository::modifica(const std::string& denumire, const Disciplina& disciplinaNoua) {
+        4:   76:    auto it = std::find_if(discipline.begin(), discipline.end(),
+        4:   76-block  0
+call    0 returned 4
+call    1 returned 4
+call    2 returned 4
+branch  3 taken 4 (fallthrough)
+branch  4 taken 0 (throw)
+function _ZZN20DisciplinaRepository8modificaERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERK10DisciplinaENKUlSA_E_clESA_ called 5 returned 100% blocks executed 100%
+        5:   77:        [&denumire](const Disciplina& d) {
+        5:   78:            return d.getDenumire() == denumire;
+        5:   78-block  0
+call    0 returned 5
+call    1 returned 5
+        -:   79:        });
+        -:   80:
+        4:   81:    if (it == discipline.end()) {
+        4:   81-block  0
+call    0 returned 4
+call    1 returned 4
+branch  2 taken 0 (fallthrough)
+branch  3 taken 4
+    #####:   82:        throw  RepoException("Disciplina nu există!");
+    %%%%%:   82-block  0
+call    0 never executed
+    %%%%%:   82-block  1
+call    1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed (throw)
+    %%%%%:   82-block  2
+call    4 never executed
+branch  5 never executed (fallthrough)
+branch  6 never executed (throw)
+    %%%%%:   82-block  3
+call    7 never executed
+    %%%%%:   82-block  4
+call    8 never executed
+    $$$$$:   82-block  5
+call    9 never executed
+    $$$$$:   82-block  6
+    $$$$$:   82-block  7
+    $$$$$:   82-block  8
+call   10 never executed
+        -:   83:    }
+        -:   84:
+        4:   85:    *it = disciplinaNoua;
+        4:   85-block  0
+call    0 returned 4
+call    1 returned 4
+branch  2 taken 4 (fallthrough)
+branch  3 taken 0 (throw)
+        4:   86:    saveToFile();
+        4:   86-block  0
+call    0 returned 4
+branch  1 taken 4 (fallthrough)
+branch  2 taken 0 (throw)
+        4:   87:}
+        4:   87-block  0
+        -:   88:
+function _ZN20DisciplinaRepository5cautaERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 8 returned 62% blocks executed 69%
+        8:   89:Disciplina& DisciplinaRepository::cauta(const std::string& denumire) {
+        8:   90:    auto it = std::find_if(discipline.begin(), discipline.end(),
+        8:   90-block  0
+call    0 returned 8
+call    1 returned 8
+call    2 returned 8
+branch  3 taken 8 (fallthrough)
+branch  4 taken 0 (throw)
+function _ZZN20DisciplinaRepository5cautaERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRK10DisciplinaE_clESA_ called 10 returned 100% blocks executed 100%
+       10:   91:        [&denumire](const Disciplina& d) {
+       10:   92:            return d.getDenumire() == denumire;
+       10:   92-block  0
+call    0 returned 10
+call    1 returned 10
+        -:   93:        });
+        -:   94:
+        8:   95:    if (it == discipline.end()) {
+        8:   95-block  0
+call    0 returned 8
+call    1 returned 8
+branch  2 taken 3 (fallthrough)
+branch  3 taken 5
+        9:   96:        throw RepoException("Disciplina nu a fost găsită!");
+        3:   96-block  0
+call    0 returned 3
+        3:   96-block  1
+call    1 returned 3
+branch  2 taken 3 (fallthrough)
+branch  3 taken 0 (throw)
+        3:   96-block  2
+call    4 returned 3
+branch  5 taken 3 (fallthrough)
+branch  6 taken 0 (throw)
+        3:   96-block  3
+call    7 returned 3
+        3:   96-block  4
+call    8 returned 3
+    $$$$$:   96-block  5
+call    9 never executed
+    $$$$$:   96-block  6
+    $$$$$:   96-block  7
+    $$$$$:   96-block  8
+call   10 never executed
+        -:   97:    }
+        -:   98:
+       10:   99:    return *it;
+        5:   99-block  0
+call    0 returned 5
+        5:   99-block  1
+        -:  100:}
+        -:  101:
+function _ZNK20DisciplinaRepository6getAllEv called 23 returned 100% blocks executed 100%
+       23:  102:const std::vector<Disciplina>& DisciplinaRepository::getAll() const noexcept {
+       23:  103:    return discipline;
+       23:  103-block  0
+        -:  104:}

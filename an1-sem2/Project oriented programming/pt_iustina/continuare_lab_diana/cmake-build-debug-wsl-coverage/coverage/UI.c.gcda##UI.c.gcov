@@ -1,0 +1,785 @@
+        -:    0:Source:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/UI.c
+        -:    0:Graph:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl-coverage/CMakeFiles/Project1.dir/UI.c.gcno
+        -:    0:Data:/mnt/c/Users/Admin/Desktop/an1-sem2/Project oriented programming/pt_iustina/continuare_lab_diana/cmake-build-debug-wsl-coverage/CMakeFiles/Project1.dir/UI.c.gcda
+        -:    0:Runs:1
+        -:    1:#include "UI.h"
+        -:    2:#include <stdio.h>
+        -:    3:#include <stdlib.h>
+        -:    4:#include<string.h>
+        -:    5:
+        -:    6://-----------Implementare undo-redo--------------------
+        -:    7:#define MAX_UNDO_STACK 100
+        -:    8:
+        -:    9:typedef struct {
+        -:   10:    RepoCheltuieli* data[MAX_UNDO_STACK];
+        -:   11:    int top;
+        -:   12:} UndoStack;
+        -:   13:
+        -:   14:typedef struct {
+        -:   15:    RepoCheltuieli* data[MAX_UNDO_STACK];
+        -:   16:    int top;
+        -:   17:} RedoStack;
+        -:   18:
+function copiaza_repo called 5 returned 100% blocks executed 100%
+        5:   19:static RepoCheltuieli* copiaza_repo(const RepoCheltuieli* original) {
+        5:   20:    RepoCheltuieli* copie = creeaza_repo();
+        5:   20-block  0
+call    0 returned 5
+       11:   21:    for (int i = 0; i < original->nr_cheltuieli; i++) {
+       11:   21-block  0
+branch  0 taken 6
+branch  1 taken 5 (fallthrough)
+        6:   22:        Cheltuiala* c = original->lista[i];
+        6:   23:        adaugare(copie, c->nr_ap, c->suma, c->tip);  // Adaugă fiecare cheltuială
+        6:   23-block  0
+call    0 returned 6
+        -:   24:    }
+        5:   25:    return copie;
+        5:   25-block  0
+        -:   26:}
+        -:   27:static UndoStack undo_stack = { .top = -1 };
+        -:   28:static RedoStack redo_stack = { .top = -1 };
+        -:   29:
+function push_undo called 3 returned 100% blocks executed 38%
+        3:   30:static void push_undo(RepoCheltuieli* repo) {
+        3:   31:    if (undo_stack.top >= MAX_UNDO_STACK - 1) {
+        3:   31-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 3
+        -:   32:        // Dacă stiva e plină, elimină cea mai veche stare
+    #####:   33:        elibereaza_repo(undo_stack.data[0]);
+    %%%%%:   33-block  0
+call    0 never executed
+    #####:   34:        for (int i = 0; i < undo_stack.top; i++) {
+    %%%%%:   34-block  0
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:   35:            undo_stack.data[i] = undo_stack.data[i + 1];
+    %%%%%:   35-block  0
+        -:   36:        }
+    #####:   37:        undo_stack.top--;
+    %%%%%:   37-block  0
+        -:   38:    }
+        3:   39:    undo_stack.data[++undo_stack.top] = copiaza_repo(repo);
+        3:   39-block  0
+call    0 returned 3
+        3:   40:}
+        -:   41:
+function push_redo called 2 returned 100% blocks executed 80%
+        2:   42:static void push_redo(RepoCheltuieli* repo) {
+       2*:   43:    if (redo_stack.top >= MAX_UNDO_STACK - 1) return;
+        2:   43-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 2
+    %%%%%:   43-block  1
+        2:   44:    redo_stack.data[++redo_stack.top] = copiaza_repo(repo);
+        2:   44-block  0
+call    0 returned 2
+        -:   45:}
+        -:   46:
+function pop_undo called 2 returned 100% blocks executed 75%
+        2:   47:static RepoCheltuieli* pop_undo() {
+       2*:   48:    if (undo_stack.top < 0) return NULL;
+        2:   48-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 2
+    %%%%%:   48-block  1
+        2:   49:    return undo_stack.data[undo_stack.top--];
+        2:   49-block  0
+        -:   50:}
+        -:   51:
+function pop_redo called 1 returned 100% blocks executed 75%
+        1:   52:static RepoCheltuieli* pop_redo() {
+       1*:   53:    if (redo_stack.top < 0) return NULL;
+        1:   53-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    %%%%%:   53-block  1
+        1:   54:    return redo_stack.data[redo_stack.top--];
+        1:   54-block  0
+        -:   55:}
+function save_state called 3 returned 100% blocks executed 100%
+        3:   56:void save_state(RepoCheltuieli* repo) {
+        3:   57:    push_undo(repo);
+        3:   57-block  0
+call    0 returned 3
+        -:   58:    // Golește stiva redo la fiecare nouă operație
+        4:   59:    while (redo_stack.top >= 0) {
+        4:   59-block  0
+branch  0 taken 1
+branch  1 taken 3 (fallthrough)
+        1:   60:        elibereaza_repo(pop_redo());
+        1:   60-block  0
+call    0 returned 1
+call    1 returned 1
+        -:   61:    }
+        3:   62:}
+        -:   63:
+function creeaza_repo called 7 returned 100% blocks executed 50%
+        7:   64:RepoCheltuieli* creeaza_repo() {
+        7:   65:    RepoCheltuieli* repo = malloc(sizeof(RepoCheltuieli));
+        7:   66:    if (!repo) {
+        7:   66-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 7
+    #####:   67:        printf("Eroare la alocarea repo-ului!\n");
+    %%%%%:   67-block  0
+call    0 never executed
+    #####:   68:        exit(1);
+call    0 never executed
+        -:   69:    }
+        7:   70:    repo->capacitate = 2;
+        7:   71:    repo->nr_cheltuieli = 0;
+        7:   72:    repo->lista = (Cheltuiala**)malloc(repo->capacitate * sizeof(Cheltuiala*));
+        7:   73:    if (!repo->lista) {
+        7:   73-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 7
+    #####:   74:        printf("Eroare la alocarea listei!\n");
+    %%%%%:   74-block  0
+call    0 never executed
+    #####:   75:        free(repo);
+    #####:   76:        exit(1);
+call    0 never executed
+        -:   77:    }
+        7:   78:    return repo;
+        7:   78-block  0
+        -:   79:}
+        -:   80:
+        -:   81:
+function elibereaza_repo called 5 returned 100% blocks executed 89%
+        5:   82:void elibereaza_repo(RepoCheltuieli* repo) {
+       5*:   83:    if (!repo) return;
+        5:   83-block  0
+branch  0 taken 0 (fallthrough)
+branch  1 taken 5
+    %%%%%:   83-block  1
+        -:   84:
+       10:   85:    for (int i = 0; i < repo->nr_cheltuieli; i++) {
+        5:   85-block  0
+        5:   85-block  1
+       10:   85-block  2
+branch  0 taken 5
+branch  1 taken 5 (fallthrough)
+        5:   86:        if (repo->lista[i]) {
+        5:   86-block  0
+branch  0 taken 5 (fallthrough)
+branch  1 taken 0
+        5:   87:            distrugeCheltuiala(repo->lista[i]);
+        5:   87-block  0
+call    0 returned 5
+        -:   88:        }
+        -:   89:    }
+        5:   90:    free(repo->lista);
+        5:   91:    free(repo);
+        5:   91-block  0
+        -:   92:}
+        -:   93:
+function undo called 4 returned 100% blocks executed 100%
+        4:   94:int undo(RepoCheltuieli** repo) {
+        4:   95:    if (undo_stack.top <= 0) return 0; // Nu putem anula mai mult
+        4:   95-block  0
+branch  0 taken 2 (fallthrough)
+branch  1 taken 2
+        2:   95-block  1
+        -:   96:
+        -:   97:    // Salvează starea curentă pentru redo
+        2:   98:    push_redo(*repo);
+        2:   98-block  0
+call    0 returned 2
+        -:   99:
+        -:  100:    // Restaurează starea anterioară
+        2:  101:    elibereaza_repo(*repo);
+call    0 returned 2
+        2:  102:    *repo = pop_undo();
+call    0 returned 2
+        2:  103:    return 1;
+        -:  104:}
+function redo called 0 returned 0% blocks executed 0%
+    #####:  105:int redo(RepoCheltuieli** repo) {
+    #####:  106:    if (redo_stack.top < 0) return 0;
+    %%%%%:  106-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    %%%%%:  106-block  1
+        -:  107:
+        -:  108:    // Salvează starea curentă pentru undo
+    #####:  109:    push_undo(*repo);
+    %%%%%:  109-block  0
+call    0 never executed
+        -:  110:
+        -:  111:    // Restaurează starea următoare
+    #####:  112:    elibereaza_repo(*repo);
+call    0 never executed
+    #####:  113:    *repo = pop_redo();
+call    0 never executed
+    #####:  114:    return 1;
+        -:  115:}
+        -:  116://functia de redo nu este pusa sa fie apelata
+        -:  117://este implementata pentru organizarea codului si continuitatea acestuia
+function adaugare_UI called 1 returned 100% blocks executed 71%
+        1:  118:void adaugare_UI(RepoCheltuieli *repo) {
+        1:  119:    save_state(repo);
+        1:  119-block  0
+call    0 returned 1
+        -:  120:    /*Adauga o cheltuiala la lista cheltuielilor
+        -:  121:    return: None
+        -:  122:    */
+        -:  123:    int nr_ap;
+        -:  124:    float suma;
+        -:  125:    char tip[15];
+        1:  126:    printf("Introduceti numarul apartamentului: ");
+call    0 returned 1
+        1:  127:    scanf("%d", &nr_ap);
+call    0 returned 1
+        1:  128:    printf("Introduceti suma cheltuielii: ");
+call    0 returned 1
+        1:  129:    scanf("%f", &suma);
+call    0 returned 1
+        1:  130:    printf("Introduceti tipul cheltuielii (apa/canal/incalzire/gaz): ");
+call    0 returned 1
+        1:  131:    scanf("%s", tip);
+call    0 returned 1
+       1*:  132:    if (strcmp(tip,"apa")!=0 && strcmp(tip,"canal")!=0 && strcmp(tip,"incalzire")!=0 && strcmp(tip,"gaz")!=0) {
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    %%%%%:  132-block  0
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    %%%%%:  132-block  1
+branch  4 never executed (fallthrough)
+branch  5 never executed
+    %%%%%:  132-block  2
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    #####:  133:        printf("Nu ati introdus un tip valid");
+    %%%%%:  133-block  0
+call    0 never executed
+    #####:  134:        return;
+        -:  135:    }
+        1:  136:    adaugare(repo,nr_ap,suma,tip);
+        1:  136-block  0
+call    0 returned 1
+        1:  137:    printf("Cheltuiala a fost adaugata cu succes");
+call    0 returned 1
+        -:  138:}
+        -:  139:
+function modificare_UI called 0 returned 0% blocks executed 0%
+    #####:  140:void modificare_UI(RepoCheltuieli *repo) {
+        -:  141:    /*Modifica suma si tipul unei cheltuieli
+        -:  142:    return: None
+        -:  143:    */
+    #####:  144:    save_state(repo);
+    %%%%%:  144-block  0
+call    0 never executed
+        -:  145:    int nr_ap,rez;
+        -:  146:    float suma, new_suma;
+        -:  147:    char tip[15], new_tip[15];
+    #####:  148:    printf("Introduceti numarul apartamentului: ");
+call    0 never executed
+    #####:  149:    scanf("%d", &nr_ap);
+call    0 never executed
+    #####:  150:    printf("Introduceti vechea suma a cheltuielii: ");
+call    0 never executed
+    #####:  151:    scanf("%f", &suma);
+call    0 never executed
+    #####:  152:    printf("Introduceti vechiul tip al cheltuielii: ");
+call    0 never executed
+    #####:  153:    scanf("%s", tip);
+call    0 never executed
+    #####:  154:    if (strcmp(tip,"apa")==0 && strcmp(tip,"canal")==0 && strcmp(tip,"incalzire")==0 && strcmp(tip,"gaz")==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    %%%%%:  154-block  0
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    %%%%%:  154-block  1
+branch  4 never executed (fallthrough)
+branch  5 never executed
+    %%%%%:  154-block  2
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    #####:  155:        printf("Nu ati introdus un tip valid");
+    %%%%%:  155-block  0
+call    0 never executed
+    #####:  156:        return;
+    %%%%%:  156-block  0
+        -:  157:    }
+    #####:  158:    printf("Introduceti noua suma a cheltuielii: ");
+    %%%%%:  158-block  0
+call    0 never executed
+    #####:  159:    scanf("%f", &new_suma);
+call    0 never executed
+    #####:  160:    printf("Introduceti noul tip al cheltuielii: ");
+call    0 never executed
+    #####:  161:    scanf("%s", new_tip);
+call    0 never executed
+    #####:  162:    if (strcmp(new_tip,"apa")==0 && strcmp(new_tip,"canal")==0 && strcmp(new_tip,"incalzire")==0 && strcmp(new_tip,"gaz")==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    %%%%%:  162-block  0
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    %%%%%:  162-block  1
+branch  4 never executed (fallthrough)
+branch  5 never executed
+    %%%%%:  162-block  2
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    #####:  163:        printf("Nu ati introdus un tip valid");
+    %%%%%:  163-block  0
+call    0 never executed
+    #####:  164:        return;
+        -:  165:    }
+    #####:  166:    rez=modificare(repo,nr_ap,suma,tip,new_suma,new_tip);
+    %%%%%:  166-block  0
+call    0 never executed
+    #####:  167:    if (rez==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  168:        printf("Nu exista aceasta cheltuiala");
+    %%%%%:  168-block  0
+call    0 never executed
+        -:  169:    }
+        -:  170:    else {
+    #####:  171:        printf("Cheltuiala a fost modificata cu succes");
+    %%%%%:  171-block  0
+call    0 never executed
+        -:  172:    }
+        -:  173:}
+        -:  174:
+function stergere_UI called 0 returned 0% blocks executed 0%
+    #####:  175:void stergere_UI(RepoCheltuieli *repo) {
+    #####:  176:    save_state(repo);
+    %%%%%:  176-block  0
+call    0 never executed
+        -:  177:    /*Sterge o cheltuiala din lista cheltuielilor
+        -:  178:    return: None
+        -:  179:    */
+        -:  180:    int nr_ap,rez;
+        -:  181:    float suma;
+        -:  182:    char tip[15];
+    #####:  183:    printf("Introduceti numarul apartamentului: ");
+call    0 never executed
+    #####:  184:    scanf("%d", &nr_ap);
+call    0 never executed
+    #####:  185:    printf("Introduceti suma cheltuielii: ");
+call    0 never executed
+    #####:  186:    scanf("%f", &suma);
+call    0 never executed
+    #####:  187:    printf("Introduceti tipul cheltuielii: ");
+call    0 never executed
+    #####:  188:    scanf("%s", tip);
+call    0 never executed
+    #####:  189:    if (strcmp(tip,"apa")==0 && strcmp(tip,"canal")==0 && strcmp(tip,"incalzire")==0 && strcmp(tip,"gaz")==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    %%%%%:  189-block  0
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    %%%%%:  189-block  1
+branch  4 never executed (fallthrough)
+branch  5 never executed
+    %%%%%:  189-block  2
+branch  6 never executed (fallthrough)
+branch  7 never executed
+    #####:  190:        printf("Nu ati introdus un tip valid");
+    %%%%%:  190-block  0
+call    0 never executed
+    #####:  191:        return;
+        -:  192:    }
+    #####:  193:    rez=stergere(repo,nr_ap,suma,tip);
+    %%%%%:  193-block  0
+call    0 never executed
+    #####:  194:    if (rez==1) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  195:        printf("Cheltuiala a fost stearsa cu succes");
+    %%%%%:  195-block  0
+call    0 never executed
+        -:  196:    }
+        -:  197:    else {
+    #####:  198:        printf("Stergerea nu a fost efectuata");
+    %%%%%:  198-block  0
+call    0 never executed
+        -:  199:    }
+        -:  200:}
+        -:  201:
+function afisare called 1 returned 100% blocks executed 44%
+        1:  202:void afisare(RepoCheltuieli* repo) {
+        -:  203:    /*Afiseaza lista cheltuielilor
+        -:  204:    return: None
+        -:  205:    */
+        1:  206:    if (repo->nr_cheltuieli ==0) {
+        1:  206-block  0
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        1:  207:        printf("Nu exista cheltuieli inregistrate\n");
+        1:  207-block  0
+call    0 returned 1
+        1:  208:        return;
+        -:  209:    }
+    #####:  210:    printf("\nLista cheltuielilor:\n");
+    %%%%%:  210-block  0
+call    0 never executed
+    #####:  211:    for (int i = 0; i < repo->nr_cheltuieli; i++) {
+    %%%%%:  211-block  0
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  212:        printf("Apartament: %d, Suma: %.2f, Tip: %s\n",
+    #####:  213:               repo->lista[i]->nr_ap, repo->lista[i]->suma, repo->lista[i]->tip);
+    %%%%%:  213-block  0
+call    0 never executed
+        -:  214:    }
+        -:  215:}
+        -:  216:
+function filtrare_prop_UI called 0 returned 0% blocks executed 0%
+    #####:  217:void filtrare_prop_UI(RepoCheltuieli* repo) {
+        -:  218:    /*Filtreaza cheltuielile dupa suma, tip sau numarul apartamentului
+        -:  219:    return: None
+        -:  220:    */
+        -:  221:    int prop,rez[MAX_CHELTUIELI],k;
+        -:  222:    char citire[15];
+        -:  223:    float equal;
+    #####:  224:    printf("Introduceti proprietatea pentru filtrare (suma/tip/apartament): ");
+    %%%%%:  224-block  0
+call    0 never executed
+    #####:  225:    scanf("%s", citire);
+call    0 never executed
+    #####:  226:    if (strcmp(citire,"suma")==0){
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  227:        prop=1;
+    #####:  228:        printf("Introduceti suma: ");
+    %%%%%:  228-block  0
+call    0 never executed
+    #####:  229:        scanf("%f", &equal);
+call    0 never executed
+    #####:  230:        k=filtrare_prop(repo,prop,equal,rez);
+call    0 never executed
+        -:  231:    }
+    #####:  232:    else if (strcmp(citire,"tip")==0) {
+    %%%%%:  232-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  233:        prop=2;
+    #####:  234:        printf("Introduceti tipul: ");
+    %%%%%:  234-block  0
+call    0 never executed
+    #####:  235:        scanf("%s", citire);
+call    0 never executed
+    #####:  236:        if (strcmp(citire,"apa")==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  237:            equal=1;
+    %%%%%:  237-block  0
+        -:  238:        }
+    #####:  239:        else if (strcmp(citire,"canal")==0) {
+    %%%%%:  239-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  240:            equal=2;
+    %%%%%:  240-block  0
+        -:  241:        }
+    #####:  242:        else if (strcmp(citire,"incalzire")==0) {
+    %%%%%:  242-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  243:            equal=3;
+    %%%%%:  243-block  0
+        -:  244:        }
+    #####:  245:        else if (strcmp(citire,"gaz")==0) {
+    %%%%%:  245-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  246:            equal=4;
+    %%%%%:  246-block  0
+        -:  247:        }
+    #####:  248:        k=filtrare_prop(repo,prop,equal,rez);
+    %%%%%:  248-block  0
+call    0 never executed
+        -:  249:    }
+    #####:  250:    else if (strcmp(citire,"apartament")==0) {
+    %%%%%:  250-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  251:        prop=3;
+    #####:  252:        printf("Introduceti apartamentul: ");
+    %%%%%:  252-block  0
+call    0 never executed
+    #####:  253:        scanf("%f", &equal);
+call    0 never executed
+    #####:  254:        k=filtrare_prop(repo,prop,equal,rez);
+call    0 never executed
+        -:  255:    }
+        -:  256:    else {
+    #####:  257:        printf("Nu ati introdus o proprietate valida");
+    %%%%%:  257-block  0
+call    0 never executed
+        -:  258:    }
+    #####:  259:    if (k==-1) {
+    %%%%%:  259-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  260:        printf("Nu exista cheltuieli cu aceasta proprietate");
+    %%%%%:  260-block  0
+call    0 never executed
+        -:  261:    }
+        -:  262:    else {
+    #####:  263:        for (int i=0;i<=k;i++) {
+    %%%%%:  263-block  0
+    %%%%%:  263-block  1
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  264:            printf("Apartament: %d, Suma: %.2f, Tip: %s\n",repo->lista[rez[i]]->nr_ap,repo->lista[rez[i]]->suma,repo->lista[rez[i]]->tip);
+    %%%%%:  264-block  0
+call    0 never executed
+        -:  265:        }
+        -:  266:    }
+    #####:  267:}
+        -:  268:
+function filtrare_sortata_UI called 0 returned 0% blocks executed 0%
+    #####:  269:void filtrare_sortata_UI(RepoCheltuieli* repo) {
+        -:  270:    /*Ordoneaza lista cheltuielilor dupa suma sau tip, in ordine crescatoare sau descrescatoare
+        -:  271:    return: None
+        -:  272:    */
+        -:  273:    char citire[15];
+        -:  274:    int tip,ord[MAX_CHELTUIELI];
+    #####:  275:    if (repo->nr_cheltuieli==0) {
+    %%%%%:  275-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  276:        printf("Nu exista cheltuieli inregistrate\n");
+    %%%%%:  276-block  0
+call    0 never executed
+    #####:  277:        return;
+    %%%%%:  277-block  0
+        -:  278:    }
+    #####:  279:    printf("Introduceti criteriul de filtrare (suma/tip): ");
+    %%%%%:  279-block  0
+call    0 never executed
+    #####:  280:    scanf("%s",citire);
+call    0 never executed
+    #####:  281:    if (strcmp(citire,"suma")==0) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  282:        tip=1;
+    %%%%%:  282-block  0
+        -:  283:    }
+    #####:  284:    else if (strcmp(citire,"tip")==0) {
+    %%%%%:  284-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  285:        tip=2;
+    %%%%%:  285-block  0
+        -:  286:    }
+        -:  287:    else {
+    #####:  288:        printf("Nu ati introdus un criteriu valid");
+    %%%%%:  288-block  0
+call    0 never executed
+    #####:  289:        return;
+        -:  290:    }
+    #####:  291:    printf("Introduceti ordinea sortarii (crescator/descrescator): ");
+    %%%%%:  291-block  0
+call    0 never executed
+    #####:  292:    scanf("%s",citire);
+call    0 never executed
+        -:  293:    // if (strcmp(citire,"crescator")==0) {
+        -:  294:    //     ord=1;
+        -:  295:    // }
+        -:  296:    // else if (strcmp(citire,"descrescator")==0) {
+        -:  297:    //     ord=2;
+        -:  298:    // }
+        -:  299:    // else {
+        -:  300:    //     printf("Nu ati introdus o ordine valida");
+        -:  301:    //     return;
+        -:  302:    // }
+        -:  303:    //filtrare_sortata(repo,tip,ord,rez);
+    #####:  304:    if (tip==1) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  305:        if (strcmp(citire,"crescator")==0) {
+    %%%%%:  305-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  306:            sortare(repo,ord,cmp_suma_cresc);
+    %%%%%:  306-block  0
+call    0 never executed
+        -:  307:        }
+    #####:  308:        else if (strcmp(citire,"descrescator")==0){
+    %%%%%:  308-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  309:            sortare(repo,ord,cmp_suma_desc);
+    %%%%%:  309-block  0
+call    0 never executed
+        -:  310:        }
+        -:  311:        else {
+    #####:  312:            printf("Nu ati introdus o ordine valida");
+    %%%%%:  312-block  0
+call    0 never executed
+        -:  313:        }
+        -:  314:    }
+        -:  315:    else {
+    #####:  316:        if (strcmp(citire,"crescator")==0) {
+    %%%%%:  316-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  317:            sortare(repo,ord,cmp_tip_cresc);
+    %%%%%:  317-block  0
+call    0 never executed
+        -:  318:        }
+    #####:  319:        else if (strcmp(citire,"descrescator")==0){
+    %%%%%:  319-block  0
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  320:            sortare(repo,ord,cmp_tip_desc);
+    %%%%%:  320-block  0
+call    0 never executed
+        -:  321:        }
+        -:  322:        else {
+    #####:  323:            printf("Nu ati introdus o ordine valida");
+    %%%%%:  323-block  0
+call    0 never executed
+        -:  324:        }
+        -:  325:    }
+    #####:  326:    for (int i=0;i<repo->nr_cheltuieli;i++) {
+    %%%%%:  326-block  0
+    %%%%%:  326-block  1
+branch  0 never executed
+branch  1 never executed (fallthrough)
+    #####:  327:        printf("Apartament: %d, Suma: %.2f, Tip: %s\n",repo->lista[ord[i]]->nr_ap,repo->lista[ord[i]]->suma,repo->lista[ord[i]]->tip);
+    %%%%%:  327-block  0
+call    0 never executed
+        -:  328:    }
+        -:  329:}
+        -:  330:
+function run_tests called 1 returned 100% blocks executed 100%
+        1:  331:void run_tests() {
+        1:  332:    test_adaugare();
+        1:  332-block  0
+call    0 returned 1
+        1:  333:    test_cautare();
+call    0 returned 1
+        1:  334:    test_modificare();
+call    0 returned 1
+        1:  335:    test_stergere();
+call    0 returned 1
+        1:  336:    test_filtrare_prop();
+call    0 returned 1
+        1:  337:    test_filtrare_sortata();
+call    0 returned 1
+        1:  338:    test_sortare();
+call    0 returned 1
+        -:  339:   // test_cmp();
+        1:  340:    test_undo_redo();
+call    0 returned 1
+        1:  341:    test_filtrare_id();
+call    0 returned 1
+        1:  342:}
+        -:  343:
+function run called 1 returned 100% blocks executed 74%
+        1:  344:void run() {
+        1:  345:    RepoCheltuieli* repo = creeaza_repo();
+        1:  345-block  0
+call    0 returned 1
+        -:  346:    int optiune;
+        -:  347:
+        -:  348:    do {
+        4:  349:        printf("\nMeniu:\n");
+        4:  349-block  0
+call    0 returned 4
+        4:  350:        printf("1. Adauga cheltuiala\n");
+call    0 returned 4
+        4:  351:        printf("2. Modifica cheltuiala\n");
+call    0 returned 4
+        4:  352:        printf("3. Sterge cheltuiala\n");
+call    0 returned 4
+        4:  353:        printf("4. Vizualizeaza lista filtrata dupa proprietate\n");
+call    0 returned 4
+        4:  354:        printf("5. Vizualizeaza lista ordonata\n");
+call    0 returned 4
+        4:  355:        printf("6. Afiseaza toate cheltuielile\n");
+call    0 returned 4
+        4:  356:        printf("7. Undo\n");
+call    0 returned 4
+        4:  357:        printf("8. Iesire\n");
+call    0 returned 4
+        4:  358:        printf("Introduceti optiunea: ");
+call    0 returned 4
+        4:  359:        scanf("%d", &optiune);
+call    0 returned 4
+        -:  360:
+        4:  361:        switch (optiune) {
+branch  0 taken 1
+branch  1 taken 0
+branch  2 taken 0
+branch  3 taken 0
+branch  4 taken 0
+branch  5 taken 1
+branch  6 taken 1
+branch  7 taken 1
+branch  8 taken 0
+        1:  362:        case 1:
+        1:  363:            adaugare_UI(repo);
+        1:  363-block  0
+call    0 returned 1
+        1:  364:            break;
+    #####:  365:        case 2:
+    #####:  366:            modificare_UI(repo);
+    %%%%%:  366-block  0
+call    0 never executed
+    #####:  367:            break;
+    #####:  368:        case 3:
+    #####:  369:            stergere_UI(repo);
+    %%%%%:  369-block  0
+call    0 never executed
+    #####:  370:            break;
+    #####:  371:        case 4:
+    #####:  372:            filtrare_prop_UI(repo);
+    %%%%%:  372-block  0
+call    0 never executed
+    #####:  373:            break;
+    #####:  374:        case 5:
+    #####:  375:            filtrare_sortata_UI(repo);
+    %%%%%:  375-block  0
+call    0 never executed
+    #####:  376:            break;
+        1:  377:        case 6:
+        1:  378:            afisare(repo);
+        1:  378-block  0
+call    0 returned 1
+        1:  379:            break;
+        1:  380:        case 7:
+        1:  381:            if (undo(&repo)) {
+        1:  381-block  0
+call    0 returned 1
+branch  1 taken 1 (fallthrough)
+branch  2 taken 0
+        1:  382:                printf("Undo realizat cu succes!\n");
+        1:  382-block  0
+call    0 returned 1
+        -:  383:            } else {
+    #####:  384:                printf("Nu exista operatii pentru undo!\n");
+    %%%%%:  384-block  0
+call    0 never executed
+        -:  385:            }
+        1:  386:            break;
+        1:  386-block  0
+        1:  387:        case 8:
+        1:  388:            printf("Iesire...\n");
+        1:  388-block  0
+call    0 returned 1
+        1:  389:            elibereaza_repo(repo);
+call    0 returned 1
+        1:  390:            break;
+    #####:  391:        default:
+    #####:  392:            printf("Optiune invalida!\n");
+    %%%%%:  392-block  0
+call    0 never executed
+        -:  393:        }
+        4:  394:    } while (optiune != 8);
+        4:  394-block  0
+branch  0 taken 3 (fallthrough)
+branch  1 taken 1
+        1:  395:}

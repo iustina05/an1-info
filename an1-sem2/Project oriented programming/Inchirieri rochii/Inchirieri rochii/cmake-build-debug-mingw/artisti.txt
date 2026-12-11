@@ -1,0 +1,10 @@
+ART001;Pink Floyd;rock;Main Stage
+ART002;Daft Punk;electronică;Electro Dome
+ART003;Beethoven Ensemble;clasică;Sala Mare
+ART004;Adele;pop;River Stage
+ART005;Miles Davis Tribute;jazz;Jazz Garden
+ART006;Arctic Monkeys;rock;Main Stage
+ART007;Calvin Harris;electronică;Electro Dome
+ART008;Norah Jones;jazz;Jazz Garden
+ART009;Enescu Ensemble;clasică;Sala Mare
+ART010;Imagine Dragons;pop;River Stage

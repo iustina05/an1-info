@@ -1,0 +1,92 @@
+        -:    0:Source:/mnt/c/Users/ASUS/Downloads/Lab_06/Repository.h
+        -:    0:Graph:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcno
+        -:    0:Data:/mnt/c/Users/ASUS/Downloads/Lab_06/cmake-build-debug-coverage/CMakeFiles/Lab_06.dir/Teste.cpp.gcda
+        -:    0:Runs:1
+        -:    1:#ifndef REPOSITORY_H
+        -:    2:#define REPOSITORY_H
+        -:    3:
+        -:    4:#include<vector>
+        -:    5:#include<string>
+        -:    6:
+        -:    7:#include "Biblioteca.h"
+        -:    8:#include "Lista.h"
+        -:    9:
+        -:   10:using std::vector;
+        -:   11:using std::ostream;
+        -:   12:
+        -:   13:class Repo{
+        -:   14:private:
+        -:   15:    VectorDinamic<Carte> carti;
+        -:   16:    bool exista(const Carte& carte);
+        -:   17:
+        -:   18:public:
+function _ZN4RepoC2Ev called 0 returned 0% blocks executed 0%
+    #####:   19:    Repo()=default;
+    %%%%%:   19-block  0
+call    0 never executed
+        -:   20:    Repo(const Repo& r)=delete;
+        -:   21:    void adaugare(const Carte& c);
+        -:   22:    /*
+        -:   23:    Adauga o carte la lista cartilor
+        -:   24:    param c: cartea care va fi adaugata, de tip Carte
+        -:   25:    return: none, arunca exceptie daca exista deja o carte cu titlul si autorul introdus in lista cartilor
+        -:   26:    */
+        -:   27:
+        -:   28:    void stergere(const string& titlu, const string& autor);
+        -:   29:    /*
+        -:   30:    Sterge o carte din lista cartilor
+        -:   31:    param titlu: titlul cartii de tip string
+        -:   32:    param autor: autorul cartii de tip string
+        -:   33:    return: none, arunca exceptie daca nu exista carte cu titlu si autorul dat in lista cartilor
+        -:   34:    */
+        -:   35:
+        -:   36:    void modificare(const string& titlu, const string& autor, const string& gen, const int& an_ap);
+        -:   37:    /*
+        -:   38:    Modifica o carte din lista cartilor
+        -:   39:    param titlu: titlul cartii de tip string
+        -:   40:    param autor: autorul cartii de tip string
+        -:   41:    param gen: noul gen al cartii de tip string
+        -:   42:    param an_ap: noul an al aparitiei cartii de tip int
+        -:   43:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+        -:   44:    */
+        -:   45:
+        -:   46:    const Carte& cautare(const string& titlu, const string& autor);
+        -:   47:    /*
+        -:   48:    Cauta o carte in lista cartilor
+        -:   49:    param titlu: titlul cartii de tip string
+        -:   50:    param autor: autorul cartii de tip string
+        -:   51:    return: none, arunca exceptie daca nu exista carte cu tuitlul si autorul introdus
+        -:   52:    */
+        -:   53:
+        -:   54:    int cautare_poz(const string& titlu, const string& autor)const;
+        -:   55:    /*
+        -:   56:    Returneaa pozitia unei carti din lista cartilor
+        -:   57:    param titlu: titlul cartii de tip string
+        -:   58:    param autor: autorul cartii de tip string
+        -:   59:    return: pozitia cartii i lista cartilor daca aceasta exista, -1 altfel
+        -:   60:    */
+        -:   61:
+        -:   62:    const VectorDinamic<Carte>&get_all() const noexcept;
+        -:   63:    /*
+        -:   64:   Returneaza lista cartilor
+        -:   65:   return: lista cartilor
+        -:   66:   */
+function _ZN4RepoD2Ev called 0 returned 0% blocks executed 0%
+    #####:   67:    ~Repo()=default;
+    %%%%%:   67-block  0
+call    0 never executed
+        -:   68:};
+        -:   69:
+        -:   70:class ExceptieRepo {
+        -:   71:    string mesajEroare;
+        -:   72:
+        -:   73:public:
+        -:   74:    ExceptieRepo(string mesaj) :mesajEroare{ mesaj } {}
+        -:   75:    friend ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+        -:   76:    string getMesaj() { return this->mesajEroare; }
+        -:   77:    ~ExceptieRepo()=default;
+        -:   78:};
+        -:   79:
+        -:   80:ostream& operator<<(ostream& out, const ExceptieRepo& exceptie);
+        -:   81:
+        -:   82:#endif //REPOSITORY_H

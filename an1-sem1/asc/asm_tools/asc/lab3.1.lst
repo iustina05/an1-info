@@ -1,0 +1,49 @@
+     1                                  bits 32 ; assembling for the 32 bits architecture
+     2                                  
+     3                                  ; declare the EntryPoint (a label defining the very first instruction of the program)
+     4                                  global start        
+     5                                  
+     6                                  ; declare external functions needed by our program
+     7                                  extern exit               ; tell nasm that exit exists even if we won't be defining it
+     8                                  import exit msvcrt.dll    ; exit is a function that ends the calling process. It is defined in msvcrt.dll
+     9                                                            ; msvcrt.dll contains exit, printf and all the other important C-runtime specific functions
+    10                                  
+    11                                  ; our data is declared here (the variables needed by our program)
+    12                                  segment data use32 class=data
+    13                                      ;c+d-a-b+(c-a) ...
+    14 00000000 FB                          a db -5        ; a este un byte (8 biți, cu semn)
+    15 00000001 FEFF                        b dw -2          ; b este un word (16 biți, cu semn)
+    16 00000003 32000000                    c dd 50      ; c este un doubleword (32 biți, cu semn)
+    17 00000007 0F00000000000000            d dq 15        ; d este un quadword (64 biți, cu semn)
+    18                                  
+    19                                  ; our code starts here
+    20                                  segment code use32 class=code
+    21                                      start:
+    22                                          ; ...
+    23 00000000 A0[00000000]                mov al ,[a]
+    24 00000005 6698                        cbw
+    25 00000007 98                          cwde; apare in eax acuma 
+    26 00000008 8B1D[03000000]              mov ebx ,[c]
+    27 0000000E 29C3                        sub ebx,eax ;ebx=c-a
+    28 00000010 53                          push ebx
+    29 00000011 B900000000                  mov ecx , 0
+    30 00000016 8B0D[03000000]              mov ecx ,[c]
+    31 0000001C 99                          cdq
+    32 0000001D 030D[07000000]              add ecx, [d] ;ecx=c+d 65
+    33 00000023 1315[0B000000]              adc edx, [d+4]  ;edx:ecx avem rezultatulw
+    34 00000029 A0[00000000]                mov  al,[a]
+    35 0000002E 6698                        cbw
+    36 00000030 98                          cwde 
+    37 00000031 29C1                        sub ecx, eax ; 70
+    38 00000033 B800000000                  mov eax ,0    
+    39 00000038 66A1[01000000]              mov ax ,[b]
+    40 0000003E 98                          cwde
+    41 0000003F 29C1                        sub ecx, eax
+    42 00000041 5B                          pop ebx
+    43 00000042 01D9                        add ecx,ebx
+    44                                      
+    45                                      
+    46                                      
+    47                                          ; exit(0)
+    48 00000044 6A00                            push    dword 0      ; push the parameter for exit onto the stack
+    49 00000046 FF15[00000000]                  call    [exit]       ; call exit to terminate the program
